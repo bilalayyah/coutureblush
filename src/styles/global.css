@@ -15,7 +15,7 @@
 
 body {
   margin: 0;
-  background: var(--cream);
+  background: #ffffff;
   color: var(--ink);
   font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
   line-height: 1.65;
