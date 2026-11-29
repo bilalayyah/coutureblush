@@ -2,9 +2,11 @@ backend:
   name: github
   repo: bilalayyah/coutureblush
   branch: main
-  # NOTE: GitHub OAuth for Decap needs a GitHub OAuth App + a small
-  # Cloudflare Worker as the OAuth proxy (or Netlify Identity / git-gateway).
-  # Wire that up when the repo is created; the CMS itself needs no code change.
+  base_url: https://coutureblush-decap-auth.bilalayyah.workers.dev
+  auth_endpoint: auth
+  # OAuth proxy: Cloudflare Worker coutureblush-decap-auth (live 2026-11-30);
+  # GitHub OAuth App "CoutureBlush Decap CMS", callback
+  # https://coutureblush-decap-auth.bilalayyah.workers.dev/callback
 
 media_folder: "public/images/uploads"
 public_folder: "/images/uploads"
