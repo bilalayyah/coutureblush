@@ -1,0 +1,58 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { categories } from '../lib/categories';
+import { getCollection } from 'astro:content';
+
+const articles = (await getCollection('articles')).sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
+const latest = articles.slice(0, 6);
+---
+
+<BaseLayout
+  title="CoutureBlush — Fashion & Beauty Blog"
+  description="CoutureBlush is a fashion and beauty blog: nail art, hairstyles, mehndi designs, colors, trends, makeup and skincare — simple ideas you can try at home."
+  path="/"
+>
+  <section class="hero">
+    <img src="/logo.webp" alt="CoutureBlush — Fashion & Beauty Blog" width="560" height="187" />
+    <p class="tagline">Fashion &amp; Beauty Blog</p>
+    <p class="lead">
+      Nail art, hairstyles, mehndi designs, colors and trends — simple, beautiful ideas
+      you can try at home.
+    </p>
+  </section>
+
+  <div class="wrap">
+    <h2 class="section-title">Browse by Category</h2>
+    <p class="section-sub">Pick a topic and start exploring.</p>
+    <div class="cards">
+      {categories.map((c) => (
+        <a class="card" href={`/category/${c.slug}/`}>
+          <h3>{c.name}</h3>
+          <p>{c.blurb}</p>
+          <span class="arrow">Explore {c.name} &rarr;</span>
+        </a>
+      ))}
+    </div>
+
+    {latest.length > 0 && (
+      <>
+        <h2 class="section-title">Latest Articles</h2>
+        <p class="section-sub">Fresh from the blog.</p>
+        <ul class="article-list">
+          {latest.map((a) => (
+            <li>
+              <h3><a href={`/articles/${a.id.replace(/\.md$/, '')}/`}>{a.data.title}</a></h3>
+              <p>{a.data.description}</p>
+              <span class="meta">
+                <span class="cat">{a.data.category}</span> &middot;{' '}
+                {a.data.pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
+              </span>
+            </li>
+          ))}
+        </ul>
+      </>
+    )}
+  </div>
+</BaseLayout>

@@ -1,0 +1,75 @@
+---
+import '../styles/global.css';
+import { categories } from '../lib/categories';
+
+interface Props {
+  title: string;
+  description: string;
+  path?: string;
+  image?: string;
+  jsonLd?: Record<string, unknown>;
+}
+
+const { title, description, path = '/', image = '/logo.webp', jsonLd } = Astro.props;
+const canonical = new URL(path, Astro.site).toString();
+const ogImage = new URL(image, Astro.site).toString();
+const defaultJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Blog',
+  name: 'CoutureBlush',
+  url: 'https://coutureblush.com',
+  description: 'Fashion & Beauty Blog — nail art, hairstyles, mehndi designs, colors and trends.',
+  inLanguage: 'en',
+};
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:site_name" content="CoutureBlush" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    <link rel="icon" type="image/webp" href="/logo.webp" />
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd ?? defaultJsonLd)} />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="logo-link" href="/" aria-label="CoutureBlush — home">
+          <img src="/logo.webp" alt="CoutureBlush" width="560" height="187" />
+        </a>
+        <nav class="main-nav" aria-label="Categories">
+          {categories.map((c) => (
+            <a href={`/category/${c.slug}/`}>{c.name}</a>
+          ))}
+          <a href="/blog/">All Articles</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <span>CoutureBlush — Fashion &amp; Beauty Blog</span>
+        <span>
+          <a href="/blog/">All Articles</a> &middot; <a href="/admin/">Admin</a>
+        </span>
+      </div>
+    </footer>
+  </body>
+</html>

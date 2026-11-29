@@ -1,0 +1,35 @@
+backend:
+  name: github
+  repo: bilalayyah/coutureblush
+  branch: main
+  # NOTE: GitHub OAuth for Decap needs a GitHub OAuth App + a small
+  # Cloudflare Worker as the OAuth proxy (or Netlify Identity / git-gateway).
+  # Wire that up when the repo is created; the CMS itself needs no code change.
+
+media_folder: "public/images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "articles"
+    label: "Articles"
+    folder: "src/content/articles"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Description", name: "description", widget: "text" }
+      - label: "Category"
+        name: "category"
+        widget: "select"
+        options:
+          - { label: "Nail Art", value: "nail-art" }
+          - { label: "Hairstyles", value: "hairstyles" }
+          - { label: "Mehndi Designs", value: "mehndi-designs" }
+          - { label: "Colors", value: "colors" }
+          - { label: "Trends", value: "trends" }
+          - { label: "Makeup", value: "makeup" }
+          - { label: "Skincare", value: "skincare" }
+      - { label: "Publish Date", name: "pubDate", widget: "datetime" }
+      - { label: "Featured Image", name: "image", widget: "image", required: false }
+      - { label: "Tags", name: "tags", widget: "list", required: false }
+      - { label: "Body", name: "body", widget: "markdown" }

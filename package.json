@@ -1,0 +1,1 @@
+{"dependencies":{"astro":"^5.0.0"},"devDependencies":{"@astrojs/sitemap":"^3.0.0"},"name":"coutureblush","private":true,"scripts":{"build":"astro build","dev":"astro dev","preview":"astro preview"},"type":"module","version":"1.0.0"}
