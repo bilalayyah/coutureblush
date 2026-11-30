@@ -5,6 +5,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="noindex" />
     <title>Content Manager — CoutureBlush</title>
+    <script>
+      // OAuth fallback (2026-11-30): some browsers open the GitHub login popup
+      // as a standalone tab with no window.opener, so the worker cannot hand
+      // the token back with postMessage. In that case the worker redirects
+      // here with #access_token=... — store it as Decap's session
+      // (localStorage key 'decap-cms-user', backendName 'github') BEFORE the
+      // Decap bundle below boots, so the CMS opens already logged in.
+      // Then strip the token from the address bar.
+      (function () {
+        var m = location.hash.match(/access_token=([^&]+)/);
+        if (!m || !m[1]) return;
+        try {
+          localStorage.setItem(
+            'decap-cms-user',
+            JSON.stringify({ token: decodeURIComponent(m[1]), backendName: 'github' }),
+          );
+        } catch (e) {}
+        history.replaceState(null, '', location.pathname + location.search + '#/');
+      })();
+    </script>
   </head>
   <body>
     <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
