@@ -38,34 +38,48 @@ a:hover { text-decoration: underline; }
 .main-nav a:hover { color: var(--sage-dark); }
 
 /* Hero */
-.hero { text-align: center; padding: 56px 20px 36px; }
+.hero { text-align: center; padding: 72px 20px 48px; }
 .hero img { max-width: 560px; width: 100%; height: auto; }
 .hero .tagline { font-family: Georgia, serif; font-size: 22px; color: var(--sage-dark); margin: 8px 0 4px; letter-spacing: 2px; text-transform: uppercase; }
 .hero p.lead { color: var(--muted); max-width: 640px; margin: 12px auto 0; font-size: 17px; }
 
-/* Category cards */
-.section-title { font-size: 26px; margin: 36px 0 4px; border-bottom: 2px solid var(--blush); padding-bottom: 8px; }
-.section-sub { color: var(--muted); margin: 0 0 20px; }
-.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; padding-bottom: 48px; }
-.card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 22px; display: block; color: var(--ink); }
-.card:hover { text-decoration: none; border-color: var(--sage); }
-.card h3 { margin: 0 0 8px; font-size: 20px; color: var(--sage-dark); }
-.card p { margin: 0; color: var(--muted); font-size: 15px; }
-.card .arrow { display: inline-block; margin-top: 12px; color: var(--blush-dark); font-weight: 600; font-size: 14px; }
+/* Section headings */
+.section-title { font-size: 26px; margin: 56px 0 4px; border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+.section-sub { color: var(--muted); margin: 0 0 28px; }
 
-/* Article list */
+/* Category photo grid — flat, no borders */
+.photo-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 36px 28px; padding-bottom: 24px; }
+.photo-card { display: block; color: var(--ink); }
+.photo-card:hover { text-decoration: none; }
+.photo-card img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.photo-card h3 { margin: 14px 0 4px; font-size: 21px; color: var(--sage-dark); }
+.photo-card p { margin: 0; color: var(--muted); font-size: 15px; }
+.photo-card .arrow { display: inline-block; margin-top: 10px; color: var(--blush-dark); font-weight: 600; font-size: 14px; }
+
+/* Featured article — flat, no borders */
+.featured { padding-bottom: 8px; }
+.featured img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.featured h3 { margin: 18px 0 6px; font-size: 28px; }
+.featured h3 a { color: var(--ink); }
+.featured p { margin: 0 0 8px; color: var(--muted); }
+
+/* Article list — hairline rows, no boxes */
 .article-list { list-style: none; padding: 0 0 48px; margin: 0; }
-.article-list li { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px 22px; margin-bottom: 14px; }
+.article-list li { padding: 24px 0; border-bottom: 1px solid var(--border); }
+.article-list li:first-child { border-top: 1px solid var(--border); }
 .article-list h3 { margin: 0 0 6px; font-size: 21px; }
 .article-list p { margin: 0 0 8px; color: var(--muted); }
 .meta { font-size: 13px; color: var(--muted); }
 .meta .cat { color: var(--sage-dark); font-weight: 600; }
 
-/* Article */
-.article { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 32px; margin: 32px 0 48px; }
-.article h1 { font-size: 32px; margin: 0 0 8px; }
-.article h2 { font-size: 24px; margin-top: 32px; color: var(--sage-dark); }
-.article img { max-width: 100%; height: auto; border-radius: 8px; }
+/* Article — flat, no box, no borders */
+.article { padding: 32px 0 48px; margin: 0; }
+.article h1 { font-size: 34px; margin: 0 0 8px; }
+.article h2 { font-size: 24px; margin-top: 36px; color: var(--sage-dark); }
+.article > img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; margin: 24px 0 8px; }
+.article figure { margin: 28px 0; }
+.article figure img { display: block; width: 100%; height: auto; }
+.article figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; }
 
 /* Footer */
 .site-footer { border-top: 1px solid var(--border); background: var(--card); padding: 28px 0; color: var(--muted); font-size: 14px; }
@@ -88,3 +102,9 @@ a:hover { text-decoration: underline; }
 .contact-form button { margin-top: 18px; padding: 12px 26px; border: none; border-radius: 8px; background: var(--sage-dark); color: #fff; font: inherit; font-weight: 600; cursor: pointer; align-self: flex-start; }
 .contact-form button:hover { background: var(--sage); }
 .form-note { font-size: 14px; color: var(--muted); margin: 14px 0 0; }
+
+@media (max-width: 640px) {
+  .photo-grid { grid-template-columns: 1fr; gap: 28px; }
+  .article h1 { font-size: 28px; }
+  .featured h3 { font-size: 24px; }
+}

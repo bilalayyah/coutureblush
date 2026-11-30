@@ -3,10 +3,16 @@ title: "10 Simple Nail Art Ideas for Beginners You Can Do at Home"
 description: "No salon needed. Ten easy nail art designs for beginners — dots, French tips, ombre and more — using polish you already own."
 category: nail-art
 pubDate: 2026-11-29
+image: /images/nail-art.jpg
 tags: ["nail art", "beginners", "manicure", "DIY nails"]
 ---
 
 A pretty manicure does not need a salon appointment or expensive tools. With a few bottles of polish, a toothpick and a little patience, you can create nail art that looks like you spent far more time on it than you did. These ten ideas are all beginner friendly — if you can paint a straight line, you can do most of them.
+
+<figure>
+  <img src="/images/manicure-at-home.jpg" alt="Painting nails at home with a soft pink polish" />
+  <figcaption>All you need is a quiet half hour at home — no salon visit required.</figcaption>
+</figure>
 
 ## Before You Start
 

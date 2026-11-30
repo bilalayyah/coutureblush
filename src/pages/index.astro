@@ -7,6 +7,8 @@ const articles = (await getCollection('articles')).sort(
   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
 );
 const latest = articles.slice(0, 6);
+const featured = latest[0];
+const rest = latest.slice(1);
 ---
 
 <BaseLayout
@@ -26,9 +28,10 @@ const latest = articles.slice(0, 6);
   <div class="wrap">
     <h2 class="section-title">Browse by Category</h2>
     <p class="section-sub">Pick a topic and start exploring.</p>
-    <div class="cards">
+    <div class="photo-grid">
       {categories.map((c) => (
-        <a class="card" href={`/category/${c.slug}/`}>
+        <a class="photo-card" href={`/category/${c.slug}/`}>
+          <img src={c.image} alt={c.name} loading="lazy" />
           <h3>{c.name}</h3>
           <p>{c.blurb}</p>
           <span class="arrow">Explore {c.name} &rarr;</span>
@@ -36,22 +39,37 @@ const latest = articles.slice(0, 6);
       ))}
     </div>
 
-    {latest.length > 0 && (
+    {featured && (
       <>
         <h2 class="section-title">Latest Articles</h2>
         <p class="section-sub">Fresh from the blog.</p>
-        <ul class="article-list">
-          {latest.map((a) => (
-            <li>
-              <h3><a href={`/articles/${a.id.replace(/\.md$/, '')}/`}>{a.data.title}</a></h3>
-              <p>{a.data.description}</p>
-              <span class="meta">
-                <span class="cat">{a.data.category}</span> &middot;{' '}
-                {a.data.pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
-              </span>
-            </li>
-          ))}
-        </ul>
+        <article class="featured">
+          {featured.data.image && (
+            <a href={`/articles/${featured.id.replace(/\.md$/, '')}/`}>
+              <img src={featured.data.image} alt={featured.data.title} />
+            </a>
+          )}
+          <h3><a href={`/articles/${featured.id.replace(/\.md$/, '')}/`}>{featured.data.title}</a></h3>
+          <p>{featured.data.description}</p>
+          <span class="meta">
+            <span class="cat">{featured.data.category}</span> &middot;{' '}
+            {featured.data.pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
+          </span>
+        </article>
+        {rest.length > 0 && (
+          <ul class="article-list">
+            {rest.map((a) => (
+              <li>
+                <h3><a href={`/articles/${a.id.replace(/\.md$/, '')}/`}>{a.data.title}</a></h3>
+                <p>{a.data.description}</p>
+                <span class="meta">
+                  <span class="cat">{a.data.category}</span> &middot;{' '}
+                  {a.data.pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
+                </span>
+              </li>
+            ))}
+          </ul>
+        )}
       </>
     )}
   </div>
