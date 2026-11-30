@@ -288,11 +288,11 @@ Paint in thin layers. Two thin coats always look better than one thick one, and 
 
 At home, start simple: sheer nude, dots, a single line. French tips and ombré are harder without practice — tape guides help with French tips, and a makeup sponge helps with ombré. At the salon, bring a photo and ask how long it will take; detailed art like marble and half-moons adds time.
 
-When it is time to remove polish, use remover and cotton rather than peeling it off — peeling takes layers of the nail with it. For gel, soak it off instead of pulling. Give your nails a break between manicures: a few days bare, with cuticle oil, keeps them strong. For more beginner-friendly ideas, our [simple nail art ideas for beginners](/articles/simple-nail-art-ideas-beginners/) cover ten easy designs you can do at home.
+When it is time to remove polish, use remover and cotton rather than peeling it off — peeling takes layers of the nail with it. For gel, soak it off instead of pulling. Give your nails a break between manicures: a few days bare, with cuticle oil, keeps them strong.
 
 ## Related Inspiration
 
-If you liked these classy nail designs, browse the rest of our [Nail Art](/category/nail-art/) collection for more ideas. And if you are just starting out, our [10 simple nail art ideas for beginners](/articles/simple-nail-art-ideas-beginners/) show you how to do dots, French tips, and ombré with polish you already own.
+If you liked these classy nail designs, browse the rest of our [Nail Art](/category/nail-art/) collection for more ideas.
 
 ## Frequently Asked Questions
 
