@@ -20,17 +20,83 @@ const dateStr = entry.data.pubDate.toLocaleDateString('en-US', {
   day: 'numeric',
 });
 
-const articleUrl = `https://coutureblush.com/articles/${entry.id.replace(/\.md$/, '')}/`;
+const slug = entry.id.replace(/\.md$/, '');
+const articleUrl = `https://coutureblush.com/articles/${slug}/`;
+
+// H-05: brand suffix only when the combined title stays within ~60 chars.
+const pageTitle =
+  `${entry.data.title} — CoutureBlush`.length <= 60
+    ? `${entry.data.title} — CoutureBlush`
+    : entry.data.title;
+
+// L-06 / M-10 / M-07: optional frontmatter with fallbacks to existing fields.
+const heroAlt = entry.data.heroAlt ?? entry.data.title;
+const standfirst = entry.data.standfirst ?? entry.data.description;
+const modifiedDate = entry.data.updatedDate ?? entry.data.pubDate;
+
+// Hero absolute URL, responsive variants and Pinterest Save link (H-09, L-14, H-14).
+const heroAbs = entry.data.image
+  ? new URL(entry.data.image, 'https://coutureblush.com').toString()
+  : undefined;
+const heroSrcset = entry.data.image
+  ? `${entry.data.image.replace(/\.webp$/, '')}-520.webp 520w, ${entry.data.image} 1000w`
+  : undefined;
+const heroPinUrl = heroAbs
+  ? `https://pinterest.com/pin/create/button/?url=${encodeURIComponent(articleUrl)}&media=${encodeURIComponent(heroAbs)}&description=${encodeURIComponent(heroAlt)}`
+  : undefined;
+
+// M-07: parse the visible FAQ section from the body so FAQPage JSON-LD
+// matches it exactly. Each answer is a single paragraph; only the first
+// paragraph after each ### question is used, so a trailing closing
+// paragraph after the last FAQ never leaks into the last answer.
+function parseFaqs(body: string): { question: string; answer: string }[] {
+  const heading = body.match(/^## Frequently Asked Questions\s*$/m);
+  if (!heading || heading.index === undefined) return [];
+  const section = body.slice(heading.index + heading[0].length);
+  return section
+    .split(/^###\s+/m)
+    .slice(1)
+    .map((part) => {
+      const nl = part.indexOf('\n');
+      if (nl === -1) return null;
+      const question = part.slice(0, nl).trim();
+      const rest = part.slice(nl + 1);
+      const firstPara =
+        rest
+          .split(/\n\s*\n/)
+          .map((s) => s.trim())
+          .filter(Boolean)[0] ?? '';
+      const answer = firstPara
+        .split(/\n##\s/)[0]
+        .trim()
+        .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+        .replace(/\*\*([^*]+)\*\*/g, '$1')
+        .replace(/`([^`]+)`/g, '$1');
+      return question && answer ? { question, answer } : null;
+    })
+    .filter((f): f is { question: string; answer: string } => f !== null);
+}
+const faqs = parseFaqs(entry.body);
 
 const blogPosting = {
   '@type': 'BlogPosting',
   headline: entry.data.title,
   description: entry.data.description,
-  image: entry.data.image ? new URL(entry.data.image, 'https://coutureblush.com').toString() : undefined,
+  image: heroAbs,
   datePublished: entry.data.pubDate.toISOString(),
-  dateModified: entry.data.pubDate.toISOString(),
+  dateModified: modifiedDate.toISOString(),
   author: { '@type': 'Organization', name: 'CoutureBlush', url: 'https://coutureblush.com' },
-  publisher: { '@type': 'Organization', name: 'CoutureBlush', url: 'https://coutureblush.com' },
+  publisher: {
+    '@type': 'Organization',
+    name: 'CoutureBlush',
+    url: 'https://coutureblush.com',
+    logo: {
+      '@type': 'ImageObject',
+      url: 'https://coutureblush.com/logo.webp?v=2',
+      width: 460,
+      height: 73,
+    },
+  },
   mainEntityOfPage: articleUrl,
 };
 
@@ -43,19 +109,41 @@ const breadcrumbList = {
   ],
 };
 
+const faqPage =
+  faqs.length > 0
+    ? {
+        '@type': 'FAQPage',
+        mainEntity: faqs.map((f) => ({
+          '@type': 'Question',
+          name: f.question,
+          acceptedAnswer: { '@type': 'Answer', text: f.answer },
+        })),
+      }
+    : null;
+
 const jsonLd = {
   '@context': 'https://schema.org',
-  '@graph': [blogPosting, breadcrumbList],
+  '@graph': [blogPosting, breadcrumbList, ...(faqPage ? [faqPage] : [])],
 };
 ---
 
 <BaseLayout
-  title={`${entry.data.title} — CoutureBlush`}
+  title={pageTitle}
   description={entry.data.description}
-  path={`/articles/${entry.id.replace(/\.md$/, '')}/`}
+  path={`/articles/${slug}/`}
   image={entry.data.image ?? '/logo.webp'}
   ogType="article"
   jsonLd={jsonLd}
+  preloadImage={entry.data.image}
+  ogImageWidth={1000}
+  ogImageHeight={1500}
+  ogImageAlt={heroAlt}
+  ogLocale="en_US"
+  articlePublishedTime={entry.data.pubDate.toISOString()}
+  articleModifiedTime={modifiedDate.toISOString()}
+  articleAuthor="CoutureBlush"
+  articleSection={category?.name ?? entry.data.category}
+  articleTags={entry.data.tags ?? []}
 >
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb">
@@ -68,16 +156,24 @@ const jsonLd = {
         <span class="cat">{category?.name ?? entry.data.category}</span> &nbsp;&middot;&nbsp; {dateStr}
       </p>
       <h1>{entry.data.title}</h1>
-      <p class="standfirst">{entry.data.description}</p>
+      <p class="standfirst">{standfirst}</p>
       <div class="article-rule" aria-hidden="true"></div>
       <p class="article-actions">
         <button class="share-btn" id="shareBtn" type="button">Share this article</button>
       </p>
 
       {entry.data.image && entry.data.heroPortrait ? (
-        <img class="hero-photo portrait" src={entry.data.image} alt={entry.data.title} width="1000" height="1500" />
+        <figure class="hero-figure" style="position: relative; margin: 0 auto; max-width: 520px;">
+          <img class="hero-photo portrait" src={entry.data.image} srcset={heroSrcset} sizes="(max-width: 560px) 100vw, 520px" alt={heroAlt} width="1000" height="1500" data-pin-media={heroAbs} data-pin-description={heroAlt} data-pin-url={articleUrl} />
+          <a class="pin-save" href={heroPinUrl} target="_blank" rel="noopener" aria-label={`Save ${heroAlt} to Pinterest`}>Save</a>
+        </figure>
       ) : (
-        entry.data.image && <img class="hero-photo" src={entry.data.image} alt={entry.data.title} />
+        entry.data.image && (
+          <figure class="hero-figure" style="position: relative; margin: 0;">
+            <img class="hero-photo" src={entry.data.image} srcset={heroSrcset} sizes="(max-width: 560px) 100vw, 520px" alt={heroAlt} data-pin-media={heroAbs} data-pin-description={heroAlt} data-pin-url={articleUrl} />
+            <a class="pin-save" href={heroPinUrl} target="_blank" rel="noopener" aria-label={`Save ${heroAlt} to Pinterest`}>Save</a>
+          </figure>
+        )
       )}
 
       <Content />
@@ -92,28 +188,6 @@ const jsonLd = {
 
   <script is:inline define:vars={{ articleUrl, articleTitle: entry.data.title }}>
     (function () {
-      /* ---- Pinterest Save buttons on gallery figures ---- */
-      document.querySelectorAll('figure.design-photo').forEach(function (fig) {
-        var img = fig.querySelector('img');
-        var cap = fig.querySelector('figcaption');
-        if (!img) return;
-        var media = new URL(img.getAttribute('src'), 'https://coutureblush.com').toString();
-        var desc = (cap ? cap.textContent.trim() : articleTitle) + ' — CoutureBlush';
-        var a = document.createElement('a');
-        a.className = 'pin-save';
-        a.target = '_blank';
-        a.rel = 'noopener';
-        a.textContent = 'Save';
-        a.href =
-          'https://www.pinterest.com/pin/create/button/?url=' +
-          encodeURIComponent(articleUrl) +
-          '&media=' +
-          encodeURIComponent(media) +
-          '&description=' +
-          encodeURIComponent(desc);
-        fig.appendChild(a);
-      });
-
       /* ---- native share with clipboard fallback ---- */
       var shareBtn = document.getElementById('shareBtn');
       if (shareBtn) {

@@ -14,16 +14,34 @@ if (!category) return Astro.redirect('/blog/');
 const articles = (await getCollection('articles'))
   .filter((a) => a.data.category === slug)
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+
+const breadcrumbList = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://coutureblush.com/' },
+    { '@type': 'ListItem', position: 2, name: category.name, item: `https://coutureblush.com/category/${category.slug}/` },
+  ],
+};
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [breadcrumbList],
+};
 ---
 
 <BaseLayout
   title={`${category.name} — CoutureBlush`}
   description={category.blurb}
   path={`/category/${category.slug}/`}
+  image={category.image}
+  jsonLd={jsonLd}
 >
   <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a><span aria-hidden="true">&nbsp;&rsaquo;&nbsp;</span><span aria-current="page">{category.name}</span>
+    </nav>
     <section class="block">
-      <h2 class="block-title">{category.name}</h2>
+      <h1 class="block-title">{category.name}</h1>
       <div class="block-rule" aria-hidden="true"></div>
       <p class="standfirst">{category.blurb}</p>
       {articles.length === 0 ? (
@@ -33,7 +51,7 @@ const articles = (await getCollection('articles'))
           <article class="post">
             {a.data.image && (
               <a class="photo-link" href={`/articles/${a.id.replace(/\.md$/, '')}/`}>
-                <img class="post-photo" src={a.data.image} alt={a.data.title} />
+                <img class="post-photo" src={a.data.image} srcset={`${a.data.image.replace(/\.webp$/, '')}-520.webp 520w, ${a.data.image} 1000w`} sizes="(max-width: 560px) 100vw, 520px" alt={a.data.title} width="1000" height="1500" loading="lazy" />
               </a>
             )}
             <p class="meta">

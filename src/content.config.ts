@@ -11,6 +11,9 @@ const articles = defineCollection({
     image: z.string().optional(),
     heroPortrait: z.boolean().optional(),
     tags: z.array(z.string()).optional(),
+    heroAlt: z.string().optional(),
+    standfirst: z.string().optional(),
+    updatedDate: z.coerce.date().optional(),
   }),
 });
 

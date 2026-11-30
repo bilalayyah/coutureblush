@@ -6,16 +6,33 @@ import { getCategory } from '../../lib/categories';
 const articles = (await getCollection('articles')).sort(
   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
 );
+
+const breadcrumbList = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://coutureblush.com/' },
+    { '@type': 'ListItem', position: 2, name: 'All Articles', item: 'https://coutureblush.com/blog/' },
+  ],
+};
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [breadcrumbList],
+};
 ---
 
 <BaseLayout
   title="All Articles — CoutureBlush"
   description="Browse every article on CoutureBlush: nail art, hairstyles, mehndi designs and earrings & jewelry."
   path="/blog/"
+  jsonLd={jsonLd}
 >
   <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a><span aria-hidden="true">&nbsp;&rsaquo;&nbsp;</span><span aria-current="page">All Articles</span>
+    </nav>
     <section class="block">
-      <h2 class="block-title">All Articles</h2>
+      <h1 class="block-title">All Articles</h1>
       <div class="block-rule" aria-hidden="true"></div>
       {articles.length === 0 ? (
         <p style="text-align: center;">New articles are coming soon. Check back shortly.</p>
@@ -26,7 +43,7 @@ const articles = (await getCollection('articles')).sort(
             <article class="post">
               {a.data.image && (
                 <a class="photo-link" href={`/articles/${a.id.replace(/\.md$/, '')}/`}>
-                  <img class="post-photo" src={a.data.image} alt={a.data.title} />
+                  <img class="post-photo" src={a.data.image} srcset={`${a.data.image.replace(/\.webp$/, '')}-520.webp 520w, ${a.data.image} 1000w`} sizes="(max-width: 560px) 100vw, 520px" alt={a.data.title} width="1000" height="1500" loading="lazy" />
                 </a>
               )}
               <p class="meta">

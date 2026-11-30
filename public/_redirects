@@ -1,5 +1,19 @@
 # Retired categories (site now has 4 topics: Nail Art, Hairstyles, Mehndi Designs, Earrings & Jewelry)
+# Slash-terminated rules (original) + slash-less rules (C-02): Cloudflare Pages
+# _redirects matching is exact-path, so the slash-less form never matched the
+# slash-terminated rule and fell through to the homepage fallback.
 /category/colors/ /blog/ 301
+/category/colors /blog/ 301
 /category/trends/ /blog/ 301
+/category/trends /blog/ 301
 /category/makeup/ /blog/ 301
+/category/makeup /blog/ 301
 /category/skincare/ /blog/ 301
+/category/skincare /blog/ 301
+
+# NOTE (M-03, double slash): no /blog// rule here on purpose. Cloudflare Pages
+# applies URI normalisation BEFORE _redirects matching, so a rule whose source
+# contains "//" can never match — the request is already normalised to /blog/.
+# Fixing /blog// needs a zone-level Single Redirect rule matching the raw URI
+# (raw.http.request.uri.path contains "//") or Pages Functions middleware;
+# that is a Cloudflare dashboard step, not a repo change. Verify live after deploy.

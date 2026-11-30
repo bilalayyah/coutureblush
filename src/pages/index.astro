@@ -14,6 +14,7 @@ const latest = articles.slice(0, 6);
   description="CoutureBlush is a fashion and beauty blog: nail art, hairstyles, mehndi designs and earrings & jewelry — simple ideas you can try at home."
   path="/"
 >
+  <h1 class="visually-hidden">CoutureBlush — Fashion &amp; Beauty Blog</h1>
   <div class="wrap">
     <p class="intro">Pick a topic and start exploring.</p>
 
@@ -25,7 +26,7 @@ const latest = articles.slice(0, 6);
           <article class="post">
             {a.data.image && (
               <a class="photo-link" href={`/articles/${a.id.replace(/\.md$/, '')}/`}>
-                <img class="post-photo" src={a.data.image} alt={a.data.title} />
+                <img class="post-photo" src={a.data.image} srcset={`${a.data.image.replace(/\.webp$/, '')}-520.webp 520w, ${a.data.image} 1000w`} sizes="(max-width: 560px) 100vw, 520px" alt={a.data.title} width="1000" height="1500" loading="lazy" />
               </a>
             )}
             <p class="meta">
@@ -46,7 +47,7 @@ const latest = articles.slice(0, 6);
       <div class="cat-grid">
         {categories.map((c) => (
           <a class="cat-card" href={`/category/${c.slug}/`}>
-            <img src={c.image} alt={c.name} loading="lazy" />
+            <img src={c.image} alt={c.name} width="1000" height="1250" loading="lazy" />
             <span class="cat-name">{c.name} <span class="go" aria-hidden="true">&rarr;</span></span>
           </a>
         ))}

@@ -1,0 +1,41 @@
+# CoutureBlush security + cache headers (Cloudflare Pages _headers format).
+# Single source of truth for headers; the same headers were previously set only
+# in the Cloudflare dashboard (x-content-type-options, referrer-policy) and are
+# now version-controlled here. CSP enforcement needs a live-browser check after
+# deploy (see report): if anything breaks, the CSP lines below are the suspect.
+#
+# Site CSP allow-list (mapped from what the site actually loads):
+# - Google Fonts: fonts.googleapis.com (CSS), fonts.gstatic.com (font files)
+# - AdSense: pagead2.googlesyndication.com, googleads.g.doubleclick.net,
+#   tpc.googlesyndication.com, *.googlesyndication.com (script + ad iframes)
+# - Inline <script>/<style> blocks: 'unsafe-inline' (static build, no nonces)
+# - Images: 'self', data:, https: (article/category images, logo, ad images)
+# - Form posts: 'self' + https://formsubmit.co (contact form)
+# - No framing anywhere: frame-ancestors 'none' (+ X-Frame-Options: DENY)
+
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.googlesyndication.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://*.googlesyndication.com; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.googlesyndication.com; form-action 'self' https://formsubmit.co; frame-ancestors 'none'; base-uri 'self'; object-src 'none'
+
+# Decap admin (public/admin/index.html loads ONLY these — read 2026-12-01):
+# - inline <script> (OAuth #access_token fallback, needs 'unsafe-inline')
+# - https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js (script + styles + fonts)
+# - https://coutureblush-decap-auth.bilalayyah.workers.dev (OAuth worker, base_url)
+# - https://api.github.com (Decap GitHub backend API calls)
+# The admin CSP below is deliberately separate from the site CSP: the site CSP
+# would block unpkg.com and the worker/API hosts and break the CMS login.
+/admin/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://unpkg.com; style-src 'self' 'unsafe-inline' https://unpkg.com; font-src 'self' data: https://unpkg.com; img-src 'self' data: https:; connect-src 'self' https://coutureblush-decap-auth.bilalayyah.workers.dev https://api.github.com https://unpkg.com; form-action 'self'; frame-ancestors 'none'; base-uri 'self'; object-src 'none'
+
+# Hashed Astro assets: immutable, cache for a year (L-21).
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
