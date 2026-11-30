@@ -166,8 +166,9 @@ section.block { padding: 14px 0 8px; }
 /* ---------- photos ---------- */
 .photo-link { display: block; margin: 0 0 30px; }
 .post-photo {
-  display: block; width: 100%; height: auto;
-  aspect-ratio: 4 / 3; object-fit: cover; object-position: center 38%;
+  display: block; width: 100%; max-width: 520px; height: auto;
+  aspect-ratio: 2 / 3; object-fit: cover; object-position: center;
+  margin: 0 auto;
 }
 
 .cat-grid {
