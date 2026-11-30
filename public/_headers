@@ -19,22 +19,16 @@
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.googlesyndication.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://*.googlesyndication.com; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.googlesyndication.com; form-action 'self' https://formsubmit.co; frame-ancestors 'none'; base-uri 'self'; object-src 'none'
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.googlesyndication.com https://unpkg.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src 'self' https://fonts.gstatic.com https://unpkg.com; img-src 'self' data: https:; connect-src 'self' https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://*.googlesyndication.com https://coutureblush-decap-auth.bilalayyah.workers.dev https://api.github.com https://unpkg.com; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.googlesyndication.com; form-action 'self' https://formsubmit.co; frame-ancestors 'none'; base-uri 'self'; object-src 'none'
 
-# Decap admin (public/admin/index.html loads ONLY these — read 2026-12-01):
-# - inline <script> (OAuth #access_token fallback, needs 'unsafe-inline')
-# - https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js (script + styles + fonts)
-# - https://coutureblush-decap-auth.bilalayyah.workers.dev (OAuth worker, base_url)
-# - https://api.github.com (Decap GitHub backend API calls)
-# The admin CSP below is deliberately separate from the site CSP: the site CSP
-# would block unpkg.com and the worker/API hosts and break the CMS login.
-/admin/*
-  Strict-Transport-Security: max-age=31536000; includeSubDomains
-  X-Frame-Options: DENY
-  X-Content-Type-Options: nosniff
-  Referrer-Policy: strict-origin-when-cross-origin
-  Permissions-Policy: camera=(), microphone=(), geolocation=()
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://unpkg.com; style-src 'self' 'unsafe-inline' https://unpkg.com; font-src 'self' data: https://unpkg.com; img-src 'self' data: https:; connect-src 'self' https://coutureblush-decap-auth.bilalayyah.workers.dev https://api.github.com https://unpkg.com; form-action 'self'; frame-ancestors 'none'; base-uri 'self'; object-src 'none'
+# NOTE (2026-12-01): this is ONE unified CSP on purpose. Cloudflare Pages
+# applies EVERY _headers rule whose path matches, and browsers enforce the
+# INTERSECTION of multiple CSP headers — so a separate /admin/* CSP that
+# allowed unpkg.com was still blocked by this /* CSP, and /admin/ loaded
+# blank (Decap's unpkg script never ran). Decap admin needs unpkg.com
+# (script/style/font), the OAuth worker
+# (coutureblush-decap-auth.bilalayyah.workers.dev) and api.github.com, so
+# they live in this single policy. Do NOT split the CSP into per-path rules.
 
 # Hashed Astro assets: immutable, cache for a year (L-21).
 /_astro/*

@@ -41,6 +41,11 @@ const searchIndex = [
     title: a.data.title,
     description: a.data.description ?? '',
     tags: (a.data.tags ?? []).join(' '),
+    heads: (a.body ?? '')
+      .split('\n')
+      .filter((l) => l.startsWith('## '))
+      .map((l) => l.replace(/^#+\s*/, '').replace(/^\d+\.\s*/, ''))
+      .join(' '),
     cat: getCategory(a.data.category)?.name ?? '',
     url: `/articles/${a.id.replace(/\.md$/, '')}/`,
     img: a.data.image ?? getCategory(a.data.category)?.image ?? '/logo.webp?v=2',
@@ -243,7 +248,7 @@ const searchIndex = [
           var q = input.value.trim().toLowerCase();
           if (!q) { closeSearch(); searchStatus.textContent = ''; return; }
           var hits = searchIndex.filter(function (item) {
-            var hay = (item.title + ' ' + (item.cat || '') + ' ' + (item.description || '') + ' ' + (item.tags || '')).toLowerCase();
+            var hay = (item.title + ' ' + (item.cat || '') + ' ' + (item.description || '') + ' ' + (item.tags || '') + ' ' + (item.heads || '')).toLowerCase();
             return hay.indexOf(q) !== -1;
           });
           results.innerHTML = '';
