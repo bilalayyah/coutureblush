@@ -41,7 +41,7 @@ a:hover { color: var(--blush-dark); }
 .h-menu-wrap { flex: 1 1 0; display: flex; justify-content: flex-start; }
 .h-logo { flex: 0 0 auto; text-align: center; }
 .h-search { flex: 1 1 0; display: flex; justify-content: flex-end; min-width: 0; }
-.h-logo img { width: 150px; max-width: 100%; height: auto; margin: 0 auto; display: block; }
+.h-logo img { width: 230px; max-width: 100%; height: auto; margin: 0 auto; display: block; }
 
 .menu-btn {
   width: 44px; height: 44px; display: flex; align-items: center; justify-content: center;
@@ -254,7 +254,7 @@ footer.site .fine { margin-top: 14px; font-size: 12.5px; color: var(--ink-soft);
 [hidden] { display: none !important; }
 
 @media (max-width: 560px) {
-  .h-logo img { width: 110px; }
+  .h-logo img { width: 180px; }
   .intro { padding-top: 6px; font-size: 19px; }
   .post h3 { font-size: 25px; }
   .cat-grid { gap: 26px 14px; }
