@@ -31,11 +31,11 @@ A note on the photos: the images in this gallery are AI-generated inspiration ph
 
 French tips look harder than they are. The trick is not a steadier hand — it is a guide. Start with clean, shaped nails and a base coat, then paint the whole nail sheer pink or nude and let it dry completely. Stick a French tip guide — a curved sticker, or a strip of tape — just below the tip, leaving only the edge exposed. Paint the exposed tip white in two thin coats, let it dry, and peel the guide off while the polish is still slightly soft, for the cleanest line. Finish with a glossy top coat to melt the edge between white and base.
 
-Without guides, a thin liner brush works: paint the smile line freehand, then fill in to the edge. If you want softer, dressier versions of the same idea, our [timeless French tips](/articles/classy-nail-designs/#timeless-french-tips) show the classic with rose tones and gold lines. Fix mistakes with an angled brush dipped in remover, run along the smile line to sharpen it. Practice on one nail first — your first French will not be perfect; your fifth will be close.
+Without guides, a thin liner brush works: paint the smile line freehand, then fill in to the edge. If you want softer, dressier versions of the same idea, our [timeless French tips](/articles/classy-nail-designs/#timeless-french-tips) show the classic with rose tones and gold lines. Fix mistakes with an angled brush dipped in remover, run along the smile line to sharpen it.
 
 ## Classic French Tips, Done Right
 
-The classics are classics for a reason. A white tip on a sheer base suits every skin tone, every occasion, and every length from short to long. What separates an elegant French from a dated one is the tip itself: thin, even, and curved with the nail, never a thick straight band.
+A white tip on a sheer base suits every skin tone, every occasion, and every length from short to long. What separates an elegant French from a dated one is the tip itself: thin, even, and curved with the nail, never a thick straight band.
 
 ### 1. Classic White French Tip
 
@@ -305,7 +305,7 @@ Sheer milky-white tips on a milky base, on oval nails. The whole nail is one sof
 
 ## How to Choose a French Tip for You
 
-The best French is the one that fits your hands and your life, not the one that photographs best. A few things to consider before you decide.
+The best French is the one that fits your hands and your life. A few things to consider before you decide.
 
 **Skin tone.** Treat these as starting points, not rules — wear whatever color you love. Soft pink and milky white often flatter fair skin; red and gold flatter medium skin; black and silver chrome look rich on deep skin. If you are unsure, try the tip color on one nail in daylight first. For more on matching shades to skin tone, see [how to choose a classy design](/articles/classy-nail-designs/#how-to-choose-a-classy-design-for-you).
 
