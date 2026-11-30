@@ -131,7 +131,18 @@ const searchIndex = [
         <a href="/contact/">Contact Us</a>
       </nav>
       <p class="fine">CoutureBlush — fashion &amp; beauty blog &middot; coutureblush.com</p>
+      <p class="fine"><a href="#" id="cookieSettings">Cookie Settings</a></p>
     </footer>
+
+    <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent" hidden>
+      <div class="cb-inner">
+        <p>We use cookies to keep the site working and to show ads. Accept or decline — the choice is yours. See our <a href="/cookie-policy/">Cookie Policy</a>.</p>
+        <div class="cb-actions">
+          <button class="cb-accept" id="cookieAccept" type="button">Accept</button>
+          <button class="cb-decline" id="cookieDecline" type="button">Decline</button>
+        </div>
+      </div>
+    </div>
 
     <script is:inline define:vars={{ searchIndex }}>
       (function () {
@@ -198,6 +209,27 @@ const searchIndex = [
         });
         document.addEventListener('keydown', function (e) {
           if (e.key === 'Escape') { closeDrawer(); closeSearchPanel(); }
+        });
+
+        /* ---- cookie consent ---- */
+        var banner = document.getElementById('cookieBanner');
+        function showBanner() { banner.hidden = false; document.body.classList.add('cb-shown'); }
+        function hideBanner() { banner.hidden = true; document.body.classList.remove('cb-shown'); }
+        try {
+          if (!localStorage.getItem('cb-cookie-consent')) showBanner();
+        } catch (e) { showBanner(); }
+        function setConsent(v) {
+          try { localStorage.setItem('cb-cookie-consent', v); } catch (e) {}
+          hideBanner();
+        }
+        document.getElementById('cookieAccept').addEventListener('click', function () { setConsent('accepted'); });
+        document.getElementById('cookieDecline').addEventListener('click', function () { setConsent('declined'); });
+        var cs = document.getElementById('cookieSettings');
+        if (cs) cs.addEventListener('click', function (e) {
+          e.preventDefault();
+          try { localStorage.removeItem('cb-cookie-consent'); } catch (err) {}
+          showBanner();
+          window.scrollTo(0, document.body.scrollHeight);
         });
       })();
     </script>
