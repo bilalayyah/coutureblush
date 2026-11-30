@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
-import { categories } from '../lib/categories';
+import { categories, getCategory } from '../lib/categories';
+import { getCollection } from 'astro:content';
 
 interface Props {
   title: string;
@@ -21,6 +22,24 @@ const defaultJsonLd = {
   description: 'Fashion & Beauty Blog — nail art, hairstyles, mehndi designs, colors and trends.',
   inLanguage: 'en',
 };
+
+// Build-time search index: every article + every category.
+const searchIndex = [
+  ...(await getCollection('articles')).map((a) => ({
+    kind: 'Article',
+    title: a.data.title,
+    cat: getCategory(a.data.category)?.name ?? '',
+    url: `/articles/${a.id.replace(/\.md$/, '')}/`,
+    img: a.data.image ?? getCategory(a.data.category)?.image ?? '/logo.webp',
+  })),
+  ...categories.map((c) => ({
+    kind: 'Topic',
+    title: c.name,
+    cat: '',
+    url: `/category/${c.slug}/`,
+    img: c.image,
+  })),
+];
 ---
 
 <!doctype html>
@@ -52,26 +71,54 @@ const defaultJsonLd = {
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd ?? defaultJsonLd)} />
   </head>
   <body>
-    <header class="site">
-      <a href="/" aria-label="CoutureBlush — home">
-        <img class="logo" src="/logo.webp" alt="CoutureBlush" width="560" height="187" />
-      </a>
-      <p class="tagline">fashion &amp; beauty, simply</p>
-      <nav class="cats" aria-label="Categories">
-        <ul>
-          {categories.map((c) => (
-            <li><a href={`/category/${c.slug}/`}>{c.name}</a></li>
-          ))}
-        </ul>
-      </nav>
+    <header class="site-header">
+      <div class="wrap">
+        <div class="header-row">
+          <div class="h-menu-wrap">
+            <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-haspopup="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6" /><line x1="3" y1="12" x2="21" y2="12" /><line x1="3" y1="18" x2="21" y2="18" /></svg>
+            </button>
+          </div>
+          <a class="h-logo" href="/" aria-label="CoutureBlush home">
+            <img src="/logo.webp" alt="CoutureBlush" width="560" height="140" />
+          </a>
+          <div class="h-search">
+            <button class="menu-btn" id="searchBtn" type="button" aria-label="Open search" aria-expanded="false" aria-controls="searchPanel">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7" /><line x1="21" y1="21" x2="16.65" y2="16.65" /></svg>
+            </button>
+          </div>
+        </div>
+        <div class="search-panel" id="searchPanel">
+          <div class="search-box">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7" /><line x1="21" y1="21" x2="16.65" y2="16.65" /></svg>
+            <input id="searchInput" type="search" placeholder="Search articles and topics…" aria-label="Search articles and topics" autocomplete="off" />
+          </div>
+          <div class="search-results" id="searchResults" role="listbox"></div>
+        </div>
+      </div>
     </header>
+
+    <div class="overlay" id="overlay"></div>
+    <aside class="drawer" id="drawer" aria-label="Menu">
+      <div class="drawer-head">
+        <span>Menu</span>
+        <button class="drawer-close" id="drawerClose" type="button" aria-label="Close menu">✕</button>
+      </div>
+      <nav>
+        <a href="/">Home <span class="arr">&rarr;</span></a>
+        {categories.map((c) => (
+          <a href={`/category/${c.slug}/`}>{c.name} <span class="arr">&rarr;</span></a>
+        ))}
+      </nav>
+      <p class="drawer-foot">fashion &amp; beauty, simply</p>
+    </aside>
 
     <main>
       <slot />
     </main>
 
     <footer class="site">
-      <img class="flogo" src="/logo.webp" alt="CoutureBlush" width="560" height="187" />
+      <img class="flogo" src="/logo.webp" alt="CoutureBlush" width="560" height="140" />
       <nav aria-label="Legal and contact">
         <a href="/privacy-policy/">Privacy Policy</a>
         <a href="/terms/">Terms</a>
@@ -81,5 +128,74 @@ const defaultJsonLd = {
       </nav>
       <p class="fine">CoutureBlush — fashion &amp; beauty blog &middot; coutureblush.com</p>
     </footer>
+
+    <script is:inline define:vars={{ searchIndex }}>
+      (function () {
+        /* ---- drawer ---- */
+        var drawer = document.getElementById('drawer');
+        var overlay = document.getElementById('overlay');
+        function openDrawer() { drawer.classList.add('open'); overlay.classList.add('show'); }
+        function closeDrawer() { drawer.classList.remove('open'); overlay.classList.remove('show'); }
+        document.getElementById('menuBtn').addEventListener('click', openDrawer);
+        document.getElementById('drawerClose').addEventListener('click', closeDrawer);
+        overlay.addEventListener('click', closeDrawer);
+
+        /* ---- search ---- */
+        var input = document.getElementById('searchInput');
+        var results = document.getElementById('searchResults');
+        var searchPanel = document.getElementById('searchPanel');
+        var searchBtn = document.getElementById('searchBtn');
+        function closeSearch() { results.classList.remove('open'); results.innerHTML = ''; }
+        function openSearchPanel() {
+          searchPanel.classList.add('open');
+          searchBtn.setAttribute('aria-expanded', 'true');
+          searchBtn.setAttribute('aria-label', 'Close search');
+          input.focus();
+          runSearch();
+        }
+        function closeSearchPanel() {
+          searchPanel.classList.remove('open');
+          searchBtn.setAttribute('aria-expanded', 'false');
+          searchBtn.setAttribute('aria-label', 'Open search');
+          closeSearch();
+        }
+        searchBtn.addEventListener('click', function () {
+          if (searchPanel.classList.contains('open')) closeSearchPanel();
+          else openSearchPanel();
+        });
+        function runSearch() {
+          var q = input.value.trim().toLowerCase();
+          if (!q) { closeSearch(); return; }
+          var hits = searchIndex.filter(function (item) {
+            return (item.title + ' ' + (item.cat || '')).toLowerCase().indexOf(q) !== -1;
+          });
+          results.innerHTML = '';
+          if (!hits.length) {
+            var empty = document.createElement('div');
+            empty.className = 'sr-empty';
+            empty.textContent = 'Nothing found for \u201C' + input.value.trim() + '\u201D';
+            results.appendChild(empty);
+          } else {
+            hits.forEach(function (item) {
+              var a = document.createElement('a');
+              a.className = 'sr-item';
+              a.href = item.url;
+              a.setAttribute('role', 'option');
+              a.innerHTML = '<img src="' + item.img + '" alt="" /><span><span class="sr-kind">' + item.kind + '</span><br /><span class="sr-title">' + item.title + '</span></span>';
+              results.appendChild(a);
+            });
+          }
+          results.classList.add('open');
+        }
+        input.addEventListener('input', runSearch);
+        input.addEventListener('focus', runSearch);
+        document.addEventListener('click', function (e) {
+          if (!e.target.closest('.search-panel') && !e.target.closest('#searchBtn')) closeSearch();
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape') { closeDrawer(); closeSearchPanel(); }
+        });
+      })();
+    </script>
   </body>
 </html>
