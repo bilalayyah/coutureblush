@@ -292,7 +292,7 @@ When it is time to remove polish, use remover and cotton rather than peeling it 
 
 ## Related Inspiration
 
-If you liked these classy nail designs, browse the rest of our [Nail Art](/category/nail-art/) collection for more ideas.
+If you liked these classy nail designs, see our [French Tip Nails: 25 Designs, Ideas and How to Do Them](/articles/french-tip-nails/) for the full French tip collection — or browse the rest of our [Nail Art](/category/nail-art/) collection for more ideas.
 
 ## Frequently Asked Questions
 
