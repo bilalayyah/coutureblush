@@ -40,17 +40,22 @@ const jsonLd = {
   jsonLd={jsonLd}
 >
   <div class="wrap">
-    <article class="article">
-      <h1>{entry.data.title}</h1>
+    <a class="backlink" href="/blog/">&larr; All articles</a>
+
+    <article class="post-full">
       <p class="meta">
-        <a class="cat" href={`/category/${entry.data.category}/`}>{category?.name ?? entry.data.category}</a>
-        &middot; {dateStr}
+        <span class="cat">{category?.name ?? entry.data.category}</span> &nbsp;&middot;&nbsp; {dateStr}
       </p>
-      {entry.data.image && <img src={entry.data.image} alt={entry.data.title} />}
+      <h1>{entry.data.title}</h1>
+      <p class="standfirst">{entry.data.description}</p>
+      <div class="article-rule" aria-hidden="true"></div>
+
+      {entry.data.image && <img class="hero-photo" src={entry.data.image} alt={entry.data.title} />}
+
       <Content />
-      <p class="meta" style="margin-top: 32px;">
-        More in <a href={`/category/${entry.data.category}/`}>{category?.name ?? entry.data.category}</a>
-        &middot; <a href="/blog/">All articles</a>
+
+      <p class="more-links">
+        <a href={`/category/${entry.data.category}/`}>More in {category?.name ?? entry.data.category}</a><span class="dot" aria-hidden="true">&middot;</span><a href="/blog/">All articles</a>
       </p>
     </article>
   </div>

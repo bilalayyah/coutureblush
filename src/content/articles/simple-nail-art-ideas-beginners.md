@@ -9,9 +9,9 @@ tags: ["nail art", "beginners", "manicure", "DIY nails"]
 
 A pretty manicure does not need a salon appointment or expensive tools. With a few bottles of polish, a toothpick and a little patience, you can create nail art that looks like you spent far more time on it than you did. These ten ideas are all beginner friendly — if you can paint a straight line, you can do most of them.
 
-<figure>
-  <img src="/images/manicure-at-home.jpg" alt="Painting nails at home with a soft pink polish" />
-  <figcaption>All you need is a quiet half hour at home — no salon visit required.</figcaption>
+<figure class="inline-photo">
+  <img src="/images/manicure-at-home.jpg" alt="A woman painting her nails with pale pink polish at a table at home" />
+  <figcaption>Everything on this list can be done at your own table, with polish you already own.</figcaption>
 </figure>
 
 ## Before You Start

@@ -42,34 +42,43 @@ const defaultJsonLd = {
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
     <link rel="icon" type="image/webp" href="/logo.webp" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd ?? defaultJsonLd)} />
   </head>
   <body>
-    <header class="site-header">
-      <div class="wrap">
-        <a class="logo-link" href="/" aria-label="CoutureBlush — home">
-          <img src="/logo.webp" alt="CoutureBlush" width="560" height="187" />
-        </a>
-        <nav class="main-nav" aria-label="Categories">
+    <header class="site">
+      <a href="/" aria-label="CoutureBlush — home">
+        <img class="logo" src="/logo.webp" alt="CoutureBlush" width="560" height="187" />
+      </a>
+      <p class="tagline">fashion &amp; beauty, simply</p>
+      <nav class="cats" aria-label="Categories">
+        <ul>
           {categories.map((c) => (
-            <a href={`/category/${c.slug}/`}>{c.name}</a>
+            <li><a href={`/category/${c.slug}/`}>{c.name}</a></li>
           ))}
-          <a href="/blog/">All Articles</a>
-        </nav>
-      </div>
+        </ul>
+      </nav>
     </header>
 
     <main>
       <slot />
     </main>
 
-    <footer class="site-footer">
-      <div class="wrap">
-        <span>CoutureBlush — Fashion &amp; Beauty Blog</span>
-        <span>
-          <a href="/blog/">All Articles</a> &middot; <a href="/contact/">Contact Us</a> &middot; <a href="/privacy-policy/">Privacy Policy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/cookie-policy/">Cookie Policy</a> &middot; <a href="/disclaimer/">Disclaimer</a> &middot; <a href="/admin/">Admin</a>
-        </span>
-      </div>
+    <footer class="site">
+      <img class="flogo" src="/logo.webp" alt="CoutureBlush" width="560" height="187" />
+      <nav aria-label="Legal and contact">
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/terms/">Terms</a>
+        <a href="/cookie-policy/">Cookie Policy</a>
+        <a href="/disclaimer/">Disclaimer</a>
+        <a href="/contact/">Contact Us</a>
+      </nav>
+      <p class="fine">CoutureBlush — fashion &amp; beauty blog &middot; coutureblush.com</p>
     </footer>
   </body>
 </html>

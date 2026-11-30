@@ -4,7 +4,7 @@ export const categories = [
   { slug: 'mehndi-designs', name: 'Mehndi Designs', blurb: 'Beautiful henna patterns for hands and feet, from simple to bridal.', image: '/images/mehndi.jpg' },
   { slug: 'colors', name: 'Colors', blurb: 'Colour palettes, shade guides and colour combinations for fashion and beauty.', image: '/images/colors.jpg' },
   { slug: 'trends', name: 'Trends', blurb: 'What is new in fashion and beauty right now, explained simply.', image: '/images/trends.jpg' },
-  { slug: 'makeup', name: 'Makeup', blurb: 'Makeup looks, techniques and product guides for beginners and beyond.', image: '/images/makeup.webp' },
+  { slug: 'makeup', name: 'Makeup', blurb: 'Makeup looks, techniques and product guides for beginners and beyond.', image: '/images/makeup.jpg' },
   { slug: 'skincare', name: 'Skincare', blurb: 'Simple skincare routines, skin care tips and honest product guidance.', image: '/images/skincare.jpg' },
 ];
 
