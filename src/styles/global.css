@@ -28,6 +28,11 @@ a:hover { color: var(--blush-dark); }
 
 .wrap { max-width: 660px; margin: 0 auto; padding: 0 24px; }
 
+/* Wider column on wide screens (desktop mode): less empty space left/right. */
+@media (min-width: 900px) {
+  .wrap { max-width: 880px; }
+}
+
 /* ---------- site header (sticky, menu left / logo center / search right) ---------- */
 .site-header {
   position: sticky; top: 0; z-index: 50;
