@@ -27,10 +27,7 @@ collections:
           - { label: "Nail Art", value: "nail-art" }
           - { label: "Hairstyles", value: "hairstyles" }
           - { label: "Mehndi Designs", value: "mehndi-designs" }
-          - { label: "Colors", value: "colors" }
-          - { label: "Trends", value: "trends" }
-          - { label: "Makeup", value: "makeup" }
-          - { label: "Skincare", value: "skincare" }
+          - { label: "Earrings & Jewelry", value: "earrings-jewelry" }
       - { label: "Publish Date", name: "pubDate", widget: "datetime" }
       - { label: "Featured Image", name: "image", widget: "image", required: false }
       - { label: "Tags", name: "tags", widget: "list", required: false }
