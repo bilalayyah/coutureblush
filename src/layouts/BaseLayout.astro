@@ -11,7 +11,7 @@ interface Props {
   jsonLd?: Record<string, unknown>;
 }
 
-const { title, description, path = '/', image = '/logo.webp', jsonLd } = Astro.props;
+const { title, description, path = '/', image = '/logo.webp?v=2', jsonLd } = Astro.props;
 const canonical = new URL(path, Astro.site).toString();
 const ogImage = new URL(image, Astro.site).toString();
 const defaultJsonLd = {
@@ -30,7 +30,7 @@ const searchIndex = [
     title: a.data.title,
     cat: getCategory(a.data.category)?.name ?? '',
     url: `/articles/${a.id.replace(/\.md$/, '')}/`,
-    img: a.data.image ?? getCategory(a.data.category)?.image ?? '/logo.webp',
+    img: a.data.image ?? getCategory(a.data.category)?.image ?? '/logo.webp?v=2',
   })),
   ...categories.map((c) => ({
     kind: 'Topic',
@@ -60,7 +60,7 @@ const searchIndex = [
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
-    <link rel="icon" type="image/webp" href="/logo.webp" />
+    <link rel="icon" type="image/webp" href="/logo.webp?v=2" />
     <meta name="p:domain_verify" content="4a2f6a9b53b156c6def8847335a3ad04" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -80,7 +80,7 @@ const searchIndex = [
             </button>
           </div>
           <a class="h-logo" href="/" aria-label="CoutureBlush home">
-            <img src="/logo.webp" alt="CoutureBlush" width="560" height="88" />
+            <img src="/logo.webp?v=2" alt="CoutureBlush" width="560" height="88" />
           </a>
           <div class="h-search">
             <button class="menu-btn" id="searchBtn" type="button" aria-label="Open search" aria-expanded="false" aria-controls="searchPanel">
@@ -118,7 +118,7 @@ const searchIndex = [
     </main>
 
     <footer class="site">
-      <img class="flogo" src="/logo.webp" alt="CoutureBlush" width="560" height="88" />
+      <img class="flogo" src="/logo.webp?v=2" alt="CoutureBlush" width="560" height="88" />
       <nav aria-label="Legal and contact">
         <a href="/privacy-policy/">Privacy Policy</a>
         <a href="/terms/">Terms</a>
