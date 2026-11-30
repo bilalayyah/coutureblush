@@ -1,0 +1,80 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: 'Cookie Policy — CoutureBlush',
+  url: 'https://coutureblush.com/cookie-policy/',
+  description: 'Which cookies CoutureBlush uses and how to control them. No advertising or tracking cookies are used.',
+  inLanguage: 'en',
+};
+---
+
+<BaseLayout
+  title="Cookie Policy — CoutureBlush"
+  description="Which cookies CoutureBlush uses and how to control them. No advertising or tracking cookies are used."
+  path="/cookie-policy/"
+  jsonLd={jsonLd}
+>
+  <div class="wrap">
+    <article class="article">
+      <h1>Cookie Policy</h1>
+      <p class="meta">Last updated: 30 November 2026</p>
+
+      <p>
+        A cookie is a small file a website asks your browser to store on your device. This page
+        explains which cookies coutureblush.com uses — and, just as importantly, which ones it
+        does not use.
+      </p>
+
+      <h2>Cookies we do not use</h2>
+      <p>
+        We do not set advertising cookies, tracking cookies or analytics cookies. There is no
+        advertising on this site at present, and we do not run Google Analytics or any similar
+        service.
+      </p>
+
+      <h2>Cookies our host sets</h2>
+      <p>
+        The site is hosted on Cloudflare Pages, which protects it from bots and abuse. Cloudflare
+        may set a security cookie in your browser, such as:
+      </p>
+      <ul>
+        <li>
+          <strong>__cf_bm</strong> — helps Cloudflare tell real visitors apart from bots. It
+          usually lasts about 30 minutes.
+        </li>
+        <li>
+          <strong>cf_clearance</strong> — set only if you are shown a bot check and pass it, so
+          you are not checked again on every page.
+        </li>
+      </ul>
+      <p>
+        These cookies are set by Cloudflare, not by us, and we cannot read them. They are used
+        only for security, not for advertising or tracking you across websites.
+      </p>
+
+      <h2>Local storage (not cookies)</h2>
+      <p>
+        The admin area (used only by the site owner to publish articles) stores a login session
+        in your browser's local storage. This does not apply to ordinary visitors, who never see
+        the admin area.
+      </p>
+
+      <h2>How to control cookies</h2>
+      <p>
+        You can block or delete cookies in your browser settings — every modern browser (Chrome,
+        Safari, Firefox, Edge) has a cookies section in its settings. Please note that blocking
+        Cloudflare's security cookies may cause the site to show you a bot check more often, or
+        in rare cases to block a page load.
+      </p>
+
+      <h2>Changes to this policy</h2>
+      <p>
+        If we add analytics, advertising or any other cookies in the future, this page will be
+        updated first and the date above will change.
+      </p>
+    </article>
+  </div>
+</BaseLayout>

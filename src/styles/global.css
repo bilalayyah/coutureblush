@@ -71,3 +71,20 @@ a:hover { text-decoration: underline; }
 .site-footer { border-top: 1px solid var(--border); background: var(--card); padding: 28px 0; color: var(--muted); font-size: 14px; }
 .site-footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 .site-footer a { color: var(--muted); }
+
+/* Legal pages */
+.article ul { padding-left: 22px; }
+.article li { margin-bottom: 6px; }
+.article code { background: var(--cream); padding: 2px 6px; border-radius: 4px; font-size: 14px; }
+
+/* Contact form */
+.notice { background: #eef5ec; border: 1px solid var(--sage); color: var(--sage-dark); border-radius: 8px; padding: 14px 18px; margin: 0 0 20px; font-weight: 600; }
+.contact-form { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+.contact-form label { font-weight: 600; margin-top: 10px; }
+.contact-form input,
+.contact-form textarea { font: inherit; padding: 11px 13px; border: 1px solid var(--border); border-radius: 8px; background: #fff; color: var(--ink); }
+.contact-form input:focus,
+.contact-form textarea:focus { outline: 2px solid var(--sage); border-color: var(--sage); }
+.contact-form button { margin-top: 18px; padding: 12px 26px; border: none; border-radius: 8px; background: var(--sage-dark); color: #fff; font: inherit; font-weight: 600; cursor: pointer; align-self: flex-start; }
+.contact-form button:hover { background: var(--sage); }
+.form-note { font-size: 14px; color: var(--muted); margin: 14px 0 0; }

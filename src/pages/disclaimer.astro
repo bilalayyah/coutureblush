@@ -1,0 +1,79 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: 'Disclaimer — CoutureBlush',
+  url: 'https://coutureblush.com/disclaimer/',
+  description: 'Please read this before following any beauty, skincare or hair advice on CoutureBlush.',
+  inLanguage: 'en',
+};
+---
+
+<BaseLayout
+  title="Disclaimer — CoutureBlush"
+  description="Please read this before following any beauty, skincare or hair advice on CoutureBlush."
+  path="/disclaimer/"
+  jsonLd={jsonLd}
+>
+  <div class="wrap">
+    <article class="article">
+      <h1>Disclaimer</h1>
+      <p class="meta">Last updated: 30 November 2026</p>
+
+      <p>
+        Please read this before following any advice on CoutureBlush. Our articles are written to
+        inspire and inform — they are general information, not professional advice.
+      </p>
+
+      <h2>Beauty, skincare and hair</h2>
+      <p>
+        Every person's skin, hair and nails are different. A product, ingredient or technique that
+        works for one person may irritate another. Before trying a new product — especially on
+        your face, scalp or nails — do a patch test on a small area first, follow the product's
+        own instructions, and stop using it if you notice redness, itching, swelling or any other
+        reaction.
+      </p>
+      <p>
+        If you have a skin condition, allergy, or any medical concern, please speak to a doctor or
+        a qualified professional before following beauty or skincare advice from this or any other
+        blog.
+      </p>
+
+      <h2>Results vary</h2>
+      <p>
+        Photos and results shown in our articles are examples, not guarantees. Your results will
+        depend on your own hair, skin, tools, products and skill, and may look different from
+        what you see here.
+      </p>
+
+      <h2>Products, prices and availability</h2>
+      <p>
+        Product names, shades, prices and availability change over time and differ by country.
+        Please check the seller's own page before buying. We are not responsible for a product
+        being out of stock, a shade looking different in person, or a price having changed.
+      </p>
+
+      <h2>Affiliate links</h2>
+      <p>
+        We do not currently use affiliate links. If we add links in the future that earn us a
+        small commission when you buy something, they will be clearly marked on the page, and
+        they will never cost you extra.
+      </p>
+
+      <h2>External links</h2>
+      <p>
+        Our articles may link to other websites. We do not control those sites and are not
+        responsible for their content or advice.
+      </p>
+
+      <h2>Accuracy</h2>
+      <p>
+        We do our best to keep articles accurate and up to date, but mistakes happen and
+        information changes. If you spot an error, please tell us through the
+        <a href="/contact/">contact form</a> and we will correct it.
+      </p>
+    </article>
+  </div>
+</BaseLayout>

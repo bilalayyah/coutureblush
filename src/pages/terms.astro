@@ -1,0 +1,88 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: 'Terms of Service — CoutureBlush',
+  url: 'https://coutureblush.com/terms/',
+  description: 'The terms for using CoutureBlush — what you may do with our content and what we expect from visitors.',
+  inLanguage: 'en',
+};
+---
+
+<BaseLayout
+  title="Terms of Service — CoutureBlush"
+  description="The terms for using CoutureBlush — what you may do with our content and what we expect from visitors."
+  path="/terms/"
+  jsonLd={jsonLd}
+>
+  <div class="wrap">
+    <article class="article">
+      <h1>Terms of Service</h1>
+      <p class="meta">Last updated: 30 November 2026</p>
+
+      <p>
+        By using coutureblush.com you agree to these terms. If you do not agree, please do not use
+        the site.
+      </p>
+
+      <h2>What CoutureBlush is</h2>
+      <p>
+        CoutureBlush is a fashion and beauty blog. Our articles share ideas, inspiration and
+        how-to guidance about nail art, hairstyles, mehndi designs, colours, trends, makeup and
+        skincare. Everything here is general information, not professional advice — please see our
+        <a href="/disclaimer/">Disclaimer</a>.
+      </p>
+
+      <h2>Using our content</h2>
+      <p>
+        Our articles, images and designs belong to CoutureBlush unless stated otherwise. You may:
+      </p>
+      <ul>
+        <li>Read and share links to our articles freely.</li>
+        <li>Quote short passages with credit and a link back to the original article.</li>
+      </ul>
+      <p>Please do not:</p>
+      <ul>
+        <li>Republish full articles or our images on another website without permission.</li>
+        <li>Present our content as your own work.</li>
+        <li>Use the site in a way that harms it, overloads it, or tries to access parts of it you are not meant to reach (including the admin area).</li>
+      </ul>
+
+      <h2>Messages you send us</h2>
+      <p>
+        If you write to us through the <a href="/contact/">contact form</a>, please be polite and
+        do not send anything unlawful, abusive or misleading. We may use your suggestion (for
+        example, an article idea) without owing you payment, and we are not obliged to reply to
+        every message.
+      </p>
+
+      <h2>Links to other websites</h2>
+      <p>
+        Our articles may link to other websites for reference or shopping. We do not control those
+        sites and are not responsible for their content, prices or policies.
+      </p>
+
+      <h2>Affiliate links</h2>
+      <p>
+        We do not currently use affiliate links. If we add them in the future, they will be
+        clearly disclosed on the page where they appear.
+      </p>
+
+      <h2>The site is provided “as is”</h2>
+      <p>
+        We work hard to keep CoutureBlush accurate and available, but we make no guarantees: the
+        site may be unavailable from time to time, and articles may contain mistakes. We are not
+        liable for any loss that comes from using the site or following its suggestions — please
+        use your own judgement, and read our <a href="/disclaimer/">Disclaimer</a>.
+      </p>
+
+      <h2>Changes to these terms</h2>
+      <p>
+        We may update these terms from time to time. The date at the top of this page shows the
+        latest version. Continued use of the site after a change means you accept the new terms.
+      </p>
+    </article>
+  </div>
+</BaseLayout>

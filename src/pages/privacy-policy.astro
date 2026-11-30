@@ -1,0 +1,87 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: 'Privacy Policy — CoutureBlush',
+  url: 'https://coutureblush.com/privacy-policy/',
+  description: 'How CoutureBlush collects, uses and protects your information.',
+  inLanguage: 'en',
+};
+---
+
+<BaseLayout
+  title="Privacy Policy — CoutureBlush"
+  description="How CoutureBlush collects, uses and protects your information. We collect very little: only what you send us through the contact form."
+  path="/privacy-policy/"
+  jsonLd={jsonLd}
+>
+  <div class="wrap">
+    <article class="article">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Last updated: 30 November 2026</p>
+
+      <p>
+        CoutureBlush (coutureblush.com) is a fashion and beauty blog. This page explains what
+        information we collect and what we do with it. In short: we collect very little, we do not
+        sell anything, and we do not run advertising or analytics tracking on this site at present.
+      </p>
+
+      <h2>Information you send us</h2>
+      <p>
+        If you write to us through the <a href="/contact/">contact form</a>, we receive the name,
+        email address and message you type in. We use that only to read and reply to your message.
+        Messages are delivered to us by our form provider (FormSubmit) and are not shared with
+        anyone else. If you would like us to delete a message you sent, just ask through the same
+        form and we will remove it.
+      </p>
+
+      <h2>Information collected automatically</h2>
+      <p>
+        The site is hosted on Cloudflare Pages. Like most websites, our host keeps standard server
+        logs for security and reliability (for example, the pages requested, the browser type and
+        an IP address). We do not use these logs to identify individual visitors, and we do not
+        combine them with any other data about you.
+      </p>
+      <p>
+        We do not run Google Analytics or any other analytics service on this site at present, and
+        we do not run advertising. If that changes, this policy will be updated first.
+      </p>
+
+      <h2>Cookies</h2>
+      <p>
+        We do not set advertising or tracking cookies. Cloudflare, our hosting and security
+        provider, may set a security cookie (such as <code>__cf_bm</code>) to protect the site
+        from bots and abuse. Details are in our <a href="/cookie-policy/">Cookie Policy</a>.
+      </p>
+
+      <h2>Accounts and comments</h2>
+      <p>
+        There are no user accounts on this site and no public comment section. The only way to
+        send us personal information is the contact form.
+      </p>
+
+      <h2>Children</h2>
+      <p>
+        Our content is written for a general audience. We do not knowingly collect information
+        from children under 13. If you are under 13, please use the site with a parent or
+        guardian and do not send us personal information.
+      </p>
+
+      <h2>Your choices</h2>
+      <p>
+        You can ask us what information we hold about a message you sent, or ask us to delete it,
+        by writing to us through the <a href="/contact/">contact form</a>. You can also block
+        cookies in your browser settings, though blocking security cookies may cause Cloudflare to
+        show you a bot check.
+      </p>
+
+      <h2>Changes to this policy</h2>
+      <p>
+        If we change how we collect or use information — for example, if we add analytics or
+        advertising — we will update this page and change the date above.
+      </p>
+    </article>
+  </div>
+</BaseLayout>
