@@ -36,7 +36,7 @@ header.site .tagline {
   color: var(--ink-soft); text-transform: lowercase;
 }
 nav.cats {
-  margin-top: 44px; padding: 6px 0;
+  max-width: 660px; margin: 44px auto 0; padding: 6px 0;
   border-top: 1px solid var(--hairline);
   border-bottom: 1px solid var(--hairline);
 }

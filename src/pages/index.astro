@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { categories } from '../lib/categories';
+import { categories, getCategory } from '../lib/categories';
 import { getCollection } from 'astro:content';
 
 const articles = (await getCollection('articles')).sort(
@@ -29,7 +29,7 @@ const latest = articles.slice(0, 6);
               </a>
             )}
             <p class="meta">
-              <span class="cat">{a.data.category}</span> &nbsp;&middot;&nbsp;{' '}
+              <span class="cat">{getCategory(a.data.category)?.name ?? a.data.category}</span> &nbsp;&middot;&nbsp;{' '}
               {a.data.pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
             </p>
             <h3><a href={`/articles/${a.id.replace(/\.md$/, '')}/`}>{a.data.title}</a></h3>
