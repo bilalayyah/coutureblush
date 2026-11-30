@@ -1,0 +1,70 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: 'Affiliate Disclosure — CoutureBlush',
+  url: 'https://coutureblush.com/affiliate-disclosure/',
+  description: 'CoutureBlush participates in affiliate programs. When you buy through an affiliate link, we may earn a commission at no extra cost to you.',
+  inLanguage: 'en',
+};
+---
+
+<BaseLayout
+  title="Affiliate Disclosure — CoutureBlush"
+  description="CoutureBlush participates in affiliate programs, including Amazon Associates. When you buy through an affiliate link, we may earn a commission at no extra cost to you."
+  path="/affiliate-disclosure/"
+  jsonLd={jsonLd}
+>
+  <div class="wrap">
+    <article class="post-full">
+      <h1>Affiliate Disclosure</h1>
+      <p class="meta">Last updated: 30 November 2026</p>
+
+      <p>
+        CoutureBlush participates in affiliate programs, including the Amazon Associates
+        Program. This page explains what that means for you.
+      </p>
+
+      <h2>What an affiliate link is</h2>
+      <p>
+        Some links on CoutureBlush are affiliate links. When you click one and buy something
+        from the seller, we may earn a small commission. The price you pay is exactly the same
+        — a commission never costs you extra.
+      </p>
+
+      <h2>Our recommendations are independent</h2>
+      <p>
+        We recommend products and ideas because we genuinely think they are useful or
+        beautiful, not because of the commission. A commission never decides what we write
+        about, which products we mention, or how we describe them. If we do not like
+        something, we say so — or we do not write about it at all.
+      </p>
+
+      <h2>How links are marked</h2>
+      <p>
+        Affiliate links are clearly marked where they appear, and articles that contain them
+        carry a short disclosure near the top. If you are ever unsure whether a link is an
+        affiliate link, treat it as one.
+      </p>
+
+      <h2>Prices and availability change</h2>
+      <p>
+        Product names, shades, prices and availability change over time and differ by country.
+        Please always check the seller's own page before buying. We are not responsible for a
+        product being out of stock, a shade looking different in person, or a price having
+        changed since we wrote about it.
+      </p>
+
+      <h2>Your privacy</h2>
+      <p>
+        Affiliate partners may set cookies in your browser to track that a visit came from
+        our site, so they can pay the commission if you buy. How that data is used is
+        described in our <a href="/privacy-policy/">Privacy Policy</a> and
+        <a href="/cookie-policy/">Cookie Policy</a>. If you prefer not to use affiliate
+        links, you can search for the product by name instead — we will never mind.
+      </p>
+    </article>
+  </div>
+</BaseLayout>

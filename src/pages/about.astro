@@ -1,0 +1,82 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebPage',
+      name: 'About — CoutureBlush',
+      url: 'https://coutureblush.com/about/',
+      description: 'About CoutureBlush — a fashion and beauty blog about nail art, hairstyles, mehndi designs and earrings & jewelry.',
+      inLanguage: 'en',
+    },
+    {
+      '@type': 'Person',
+      name: 'Muhammad Bilal',
+      jobTitle: 'Founder & Editor',
+      url: 'https://coutureblush.com/about/',
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title="About — CoutureBlush"
+  description="About CoutureBlush — a fashion and beauty blog about nail art, hairstyles, mehndi designs and earrings & jewelry, run by Muhammad Bilal."
+  path="/about/"
+  jsonLd={jsonLd}
+>
+  <div class="wrap">
+    <article class="post-full">
+      <h1>About CoutureBlush</h1>
+      <p class="meta">Last updated: 30 November 2026</p>
+
+      <p>
+        CoutureBlush is a fashion and beauty blog. We write about the things that make everyday
+        style feel a little more special: nail art, hairstyles, mehndi designs, and earrings
+        &amp; jewelry. Every article is written to be genuinely useful — ideas you can actually
+        try, explained simply, with plenty of photos to show you how each look comes together.
+      </p>
+
+      <h2>Who runs CoutureBlush</h2>
+      <p>
+        CoutureBlush is run by Muhammad Bilal, its founder and editor. He chooses the topics,
+        writes and edits the articles, and publishes new ideas every day. The blog grew out of
+        a love of beauty and fashion shared with friends and family — including Shaheen, who
+        inspired it.
+      </p>
+
+      <h2>How our articles are made</h2>
+      <p>
+        We choose our topics with keyword research, looking for the questions people are really
+        asking about nails, hair, henna and jewelry. Each article is written in a friendly
+        magazine voice and covers one topic properly — usually 2,500 to 3,500 words, with
+        step-by-step ideas, colours, shapes, occasions and practical tips. We do not invent
+        tests, experts or claims, and we do not publish anything we would not recommend to a
+        friend.
+      </p>
+      <p>
+        The photos in our articles are AI-generated photorealistic images, created specially
+        for each design. We say so openly: they are illustrations of the ideas, not photographs
+        of real customers and not proof that a look was tested. Our full approach is described
+        in our <a href="/editorial-policy/">Editorial Policy</a>.
+      </p>
+
+      <h2>How CoutureBlush is funded</h2>
+      <p>
+        CoutureBlush is free to read. It is supported by advertising and by affiliate links:
+        when you buy something through a link on our site, we may earn a small commission at
+        no extra cost to you. Our recommendations are always independent — a commission never
+        decides what we write about or what we recommend. Full details are on our
+        <a href="/affiliate-disclosure/">Affiliate Disclosure</a> page.
+      </p>
+
+      <h2>Talk to us</h2>
+      <p>
+        If you have an article idea, spotted a mistake, or just want to say hello, please write
+        to us through the <a href="/contact/">contact form</a>. We read every message.
+      </p>
+    </article>
+  </div>
+</BaseLayout>

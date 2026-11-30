@@ -1,0 +1,87 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: 'Editorial Policy — CoutureBlush',
+  url: 'https://coutureblush.com/editorial-policy/',
+  description: 'How CoutureBlush chooses topics, writes articles, checks facts and handles corrections, sponsored content and affiliate links.',
+  inLanguage: 'en',
+};
+---
+
+<BaseLayout
+  title="Editorial Policy — CoutureBlush"
+  description="How CoutureBlush chooses topics, writes articles, checks facts and handles corrections, sponsored content and affiliate links."
+  path="/editorial-policy/"
+  jsonLd={jsonLd}
+>
+  <div class="wrap">
+    <article class="post-full">
+      <h1>Editorial Policy</h1>
+      <p class="meta">Last updated: 30 November 2026</p>
+
+      <p>
+        CoutureBlush is a small, independent fashion and beauty blog. This page explains how we
+        choose what to write, how we write it, and how we handle mistakes, advertising and
+        affiliate links. Our rule is simple: if we would not recommend it to a friend, we do
+        not publish it.
+      </p>
+
+      <h2>How we choose topics</h2>
+      <p>
+        We choose topics with keyword research, using Semrush to find the questions people are
+        really asking — low-difficulty, informational keywords, mainly in the United States —
+        about nail art, hairstyles, mehndi designs and earrings &amp; jewelry. We publish
+        about the topics our readers are searching for, not about whatever a brand asks us
+        to cover.
+      </p>
+
+      <h2>How we write articles</h2>
+      <p>
+        Each major article is 2,500 to 3,500 words, written in a friendly magazine voice. We
+        describe each idea properly: its name, colours, shape, length, occasion and how to do
+        it at home or ask for it at a salon. We do not fabricate tests, experts, statistics or
+        claims, and we do not present opinions as facts. When a statement needs a reliable
+        source — for example, health or safety advice — we rely on established guidance and
+        say so.
+      </p>
+
+      <h2>Images</h2>
+      <p>
+        The photos in our articles are AI-generated photorealistic images, created specially
+        for each design we describe. We disclose this in our articles and on our
+        <a href="/about/">About</a> page. The images are illustrations of the ideas, not
+        photographs of real customers, and they are never presented as proof that a look was
+        tested or that a result is guaranteed.
+      </p>
+
+      <h2>Fact-checking and corrections</h2>
+      <p>
+        We check our articles before publishing and review them when information changes. If
+        you spot an error — a wrong shade name, a misleading step, a broken link — please tell
+        us through the <a href="/contact/">contact form</a>. We will check it and correct it
+        promptly. Significant corrections are noted in the article.
+      </p>
+
+      <h2>Sponsored content and affiliate links</h2>
+      <p>
+        We do not publish paid-for rankings or paid-for recommendations. If we ever publish
+        sponsored content, it will be clearly labelled as sponsored. Some articles contain
+        affiliate links: when you buy through one, we may earn a small commission at no extra
+        cost to you. Affiliate links are always disclosed where they appear, and a commission
+        never influences what we write about or what we recommend. Full details are on our
+        <a href="/affiliate-disclosure/">Affiliate Disclosure</a> page.
+      </p>
+
+      <h2>General information, not professional advice</h2>
+      <p>
+        Our articles are general information and inspiration, not professional advice. Beauty
+        products and techniques affect everyone differently — please read our
+        <a href="/disclaimer/">Disclaimer</a> before trying something new, and speak to a
+        qualified professional if you have a skin condition, allergy or medical concern.
+      </p>
+    </article>
+  </div>
+</BaseLayout>
