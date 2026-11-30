@@ -23,6 +23,7 @@ A note on the photos: the images in this gallery are AI-generated inspiration ph
 - [Modern & Minimal](#modern--minimal)
 - [Mehndi for Every Occasion](#mehndi-for-every-occasion)
 - [How to Make Henna Darker and Last Longer](#how-to-make-henna-darker-and-last-longer)
+- [Related Inspiration](#related-inspiration)
 - [Frequently Asked Questions](#frequently-asked-questions)
 
 ## How to Apply Mehndi on the Back Hand
