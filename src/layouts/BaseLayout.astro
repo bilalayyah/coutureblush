@@ -43,7 +43,7 @@ const searchIndex = [
     tags: (a.data.tags ?? []).join(' '),
     heads: (a.body ?? '')
       .split('\n')
-      .filter((l) => l.startsWith('## '))
+      .filter((l) => /^#{2,3}\s/.test(l))
       .map((l) => l.replace(/^#+\s*/, '').replace(/^\d+\.\s*/, ''))
       .join(' '),
     cat: getCategory(a.data.category)?.name ?? '',
