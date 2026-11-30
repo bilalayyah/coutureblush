@@ -205,6 +205,22 @@ article.post-full h1 {
   display: block; width: 100%; height: auto; margin: 0 0 10px;
   aspect-ratio: 4 / 3; object-fit: cover; object-position: center 38%;
 }
+.hero-photo.portrait {
+  aspect-ratio: 2 / 3; max-width: 520px; margin: 0 auto 10px; object-position: center;
+}
+figure.design-photo { margin: 32px auto; max-width: 520px; }
+figure.design-photo img {
+  display: block; width: 100%; height: auto;
+  aspect-ratio: 2 / 3; object-fit: cover;
+}
+figure.design-photo figcaption {
+  margin-top: 12px; text-align: center;
+  font-family: var(--serif); font-style: italic; font-size: 15.5px; color: var(--ink-soft);
+}
+article.post-full h3 {
+  font-family: var(--serif); font-weight: 600; font-size: 21px;
+  color: var(--ink); margin: 38px 0 6px;
+}
 figure.inline-photo { margin: 40px 0; }
 figure.inline-photo img {
   display: block; width: 100%; height: auto;

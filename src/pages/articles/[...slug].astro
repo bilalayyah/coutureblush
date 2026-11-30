@@ -25,7 +25,9 @@ const jsonLd = {
   '@type': 'BlogPosting',
   headline: entry.data.title,
   description: entry.data.description,
+  image: entry.data.image ? new URL(entry.data.image, 'https://coutureblush.com').toString() : undefined,
   datePublished: entry.data.pubDate.toISOString(),
+  dateModified: entry.data.pubDate.toISOString(),
   author: { '@type': 'Organization', name: 'CoutureBlush', url: 'https://coutureblush.com' },
   publisher: { '@type': 'Organization', name: 'CoutureBlush', url: 'https://coutureblush.com' },
   mainEntityOfPage: `https://coutureblush.com/articles/${entry.id.replace(/\.md$/, '')}/`,
@@ -37,6 +39,7 @@ const jsonLd = {
   description={entry.data.description}
   path={`/articles/${entry.id.replace(/\.md$/, '')}/`}
   image={entry.data.image ?? '/logo.webp'}
+  ogType="article"
   jsonLd={jsonLd}
 >
   <div class="wrap">
@@ -50,7 +53,11 @@ const jsonLd = {
       <p class="standfirst">{entry.data.description}</p>
       <div class="article-rule" aria-hidden="true"></div>
 
-      {entry.data.image && <img class="hero-photo" src={entry.data.image} alt={entry.data.title} />}
+      {entry.data.image && entry.data.heroPortrait ? (
+        <img class="hero-photo portrait" src={entry.data.image} alt={entry.data.title} width="1000" height="1500" />
+      ) : (
+        entry.data.image && <img class="hero-photo" src={entry.data.image} alt={entry.data.title} />
+      )}
 
       <Content />
 

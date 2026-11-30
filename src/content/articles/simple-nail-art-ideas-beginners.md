@@ -69,3 +69,5 @@ Always finish with a clear top coat, and add a fresh layer of top coat every two
 Pick one idea from this list and try it on a single nail first. Your first attempt does not need to be perfect — nail art is a skill that improves quickly with practice, and polish remover means every mistake is temporary. Once you are comfortable with dots and lines, you can combine them: dots on a French tip, glitter over an ombré base, or a small flower on a colour-blocked nail.
 
 The best nail art is the kind you enjoy wearing. Start simple, practise a little, and your hands will do the talking.
+
+If you like timeless styles, take a look at our [25 classy nail designs that never go out of style](/articles/classy-nail-designs/) — French tips, nude shades, black and gold accents, and minimal details for every occasion.

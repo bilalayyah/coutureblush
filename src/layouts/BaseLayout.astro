@@ -8,10 +8,11 @@ interface Props {
   description: string;
   path?: string;
   image?: string;
+  ogType?: string;
   jsonLd?: Record<string, unknown>;
 }
 
-const { title, description, path = '/', image = '/logo.webp?v=2', jsonLd } = Astro.props;
+const { title, description, path = '/', image = '/logo.webp?v=2', ogType = 'website', jsonLd } = Astro.props;
 const canonical = new URL(path, Astro.site).toString();
 const ogImage = new URL(image, Astro.site).toString();
 const defaultJsonLd = {
@@ -50,7 +51,7 @@ const searchIndex = [
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={ogType} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />

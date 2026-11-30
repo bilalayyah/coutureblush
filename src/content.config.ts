@@ -9,6 +9,7 @@ const articles = defineCollection({
     category: z.string(),
     pubDate: z.coerce.date(),
     image: z.string().optional(),
+    heroPortrait: z.boolean().optional(),
     tags: z.array(z.string()).optional(),
   }),
 });
