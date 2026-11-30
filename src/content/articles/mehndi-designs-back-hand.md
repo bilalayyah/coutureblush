@@ -205,7 +205,7 @@ Clean geometric shapes — triangles, diamonds, straight lines — arranged acro
   <figcaption>Jewellery Style — a design that mimics a bracelet and ring.</figcaption>
 </figure>
 
-A design that mimics jewellery: a bracelet band around the wrist, a chain running across the back of the hand, and a ring motif on one finger. It looks like henna worn as an accessory, and it is the cleverest idea on this list — the mehndi does the job of jewellery for an evening. It takes about thirty minutes and suits parties and weddings as a guest. Keep the chain thin and the bracelet band even, or it reads as a heavy pattern instead of a delicate one.
+A design that mimics jewellery: a bracelet band around the wrist and a ring motif on one finger. It looks like henna worn as an accessory, and it is the cleverest idea on this list — the mehndi does the job of jewellery for an evening. It takes about thirty minutes and suits parties and weddings as a guest. Keep the bracelet band even and the ring motif small, or it reads as a heavy pattern instead of a delicate one.
 
 ### 19. Negative Space
 
