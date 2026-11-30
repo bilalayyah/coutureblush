@@ -1,5 +1,5 @@
 ---
-title: "Classy Nail Designs That Never Go Out of Style"
+title: "25 Classy Nail Designs That Never Go Out of Style"
 description: "25 classy nail designs that never go out of style — French tips, nude shades, black and gold accents, and minimal details, with tips for choosing yours."
 category: nail-art
 pubDate: 2026-11-30

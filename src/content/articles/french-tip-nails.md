@@ -298,7 +298,7 @@ When it is time to remove polish, use remover and cotton rather than peeling it 
 
 ## Related Inspiration
 
-If you liked these French tip designs, see our [Classy Nail Designs That Never Go Out of Style](/articles/classy-nail-designs/) for nude shades, black and gold, and minimal details — or browse the rest of our [Nail Art](/category/nail-art/) collection.
+If you liked these French tip designs, see our [25 Classy Nail Designs That Never Go Out of Style](/articles/classy-nail-designs/) for nude shades, black and gold, and minimal details — or browse the rest of our [Nail Art](/category/nail-art/) collection.
 
 ## Frequently Asked Questions
 
