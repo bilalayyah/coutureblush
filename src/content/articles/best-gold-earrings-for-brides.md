@@ -3,7 +3,7 @@ title: "Gold Earrings for Brides: Styles, How to Choose and How to Wear Them"
 description: "A complete guide to gold earrings for brides — studs, drops, chandeliers and hoops, and how to choose by dress neckline, face shape, skin tone and wedding theme, with styling and care tips."
 standfirst: "Gold earrings are the bridal classic — warm against the skin, beautiful in photographs, and right for ivory and white dresses alike. This guide walks through every style, how to match a pair to your dress, your face and your wedding, and how to wear and care for them."
 category: earrings-jewelry
-pubDate: 2026-12-02
+pubDate: 2026-12-02T12:00:00+04:00
 tags: ["bridal earrings", "gold earrings for brides", "wedding earrings", "gold stud earrings", "bridal jewelry"]
 ---
 
