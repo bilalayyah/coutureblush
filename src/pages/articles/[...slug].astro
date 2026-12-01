@@ -1,11 +1,12 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { getCollection, render } from 'astro:content';
+import { render } from 'astro:content';
+import { getPublishedArticles } from '../../lib/published';
 import { getCategory } from '../../lib/categories';
 import { author } from '../../lib/authors';
 
 export async function getStaticPaths() {
-  const articles = await getCollection('articles');
+  const articles = await getPublishedArticles();
   return articles.map((a) => ({
     params: { slug: a.id.replace(/\.md$/, '') },
     props: { entry: a },

@@ -1,12 +1,10 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { getCollection } from 'astro:content';
+import { getPublishedArticles } from '../../lib/published';
 import { getCategory } from '../../lib/categories';
 import { author } from '../../lib/authors';
 
-const articles = (await getCollection('articles')).sort(
-  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
-);
+const articles = await getPublishedArticles();
 
 const breadcrumbList = {
   '@type': 'BreadcrumbList',

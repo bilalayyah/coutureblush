@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { getCollection } from 'astro:content';
+import { getPublishedArticles } from '../../lib/published';
 import { categories, getCategory } from '../../lib/categories';
 import { author } from '../../lib/authors';
 
@@ -12,7 +12,7 @@ const { slug } = Astro.params;
 const category = getCategory(slug!);
 if (!category) return Astro.redirect('/blog/');
 
-const articles = (await getCollection('articles'))
+const articles = (await getPublishedArticles())
   .filter((a) => a.data.category === slug)
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 

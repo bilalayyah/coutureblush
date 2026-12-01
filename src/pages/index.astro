@@ -2,11 +2,9 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { categories, getCategory } from '../lib/categories';
 import { author } from '../lib/authors';
-import { getCollection } from 'astro:content';
+import { getPublishedArticles } from '../lib/published';
 
-const articles = (await getCollection('articles')).sort(
-  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
-);
+const articles = await getPublishedArticles();
 const latest = articles.slice(0, 6);
 ---
 
