@@ -4,7 +4,7 @@ description: "26 floral nail art designs — simple daisies and wildflowers, spr
 standfirst: "Flowers are the oldest nail art there is — twenty-six floral designs here, from simple daisies to spring tulips and wedding roses, with honest guidance on how to paint them, which base suits them, and how to make them last."
 heroAlt: "Spring tulip nail design, delicate pink tulips on a soft white base, almond nails, fair hands"
 category: nail-art
-pubDate: 2026-12-02
+pubDate: 2026-12-02T16:00:00+04:00
 image: /images/floral-nail-art-designs/floral-nail-art-designs-hero.webp
 heroPortrait: true
 tags: ["floral nail art designs", "tulip nails", "wedding nail art", "spring nails", "flower nails"]
