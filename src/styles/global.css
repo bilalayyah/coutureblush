@@ -226,6 +226,9 @@ article.post-full h1 {
   text-align: center; font-family: var(--serif); font-style: italic;
   font-size: 19px; color: var(--ink-soft); max-width: 540px; margin: 0 auto 8px;
 }
+/* article.post-full p sets margin: 0 0 18px with higher specificity, which
+   kills the standfirst's auto side-margins and shifts it left on desktop. */
+article.post-full p.standfirst { margin: 0 auto 8px; }
 .hero-photo {
   display: block; width: 100%; height: auto; margin: 0 0 10px;
   aspect-ratio: 4 / 3; object-fit: cover; object-position: center 38%;
