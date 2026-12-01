@@ -11,7 +11,7 @@ Your earrings are the last thing you put on and the first thing people notice af
 
 <p class="notice">As an Amazon Associate I earn from qualifying purchases.</p>
 
-**How we chose:** every product below was checked against its Amazon listing on 1 December 2026. We do not show prices on this site: Amazon prices change constantly, and only Amazon's own API may display them — so each pick shows its price tier (Budget, Mid-range or Premium) instead. Check the current price on Amazon before you buy. Product photos are not shown yet: Amazon product images need Product Advertising API access, which opens after our first three qualifying sales.
+**How we chose:** every product below was checked against its Amazon listing on 1 December 2026. We do not show prices on this site: Amazon prices change constantly, and only Amazon's own API may display them — so each pick shows its price tier (Budget, Mid-range or Premium) instead. Check the current price on Amazon before you buy. Product photos are not shown yet: Amazon product images come through Amazon's Creators API, which opens once the site qualifies with sales.
 
 ## In This Article
 
