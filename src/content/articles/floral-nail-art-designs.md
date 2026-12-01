@@ -37,8 +37,6 @@ Start with a base coat, then your base colour, and let it dry completely — pai
 
 Simple floral nails are the easiest way into floral nail art: small flowers, sheer bases, and designs that work on short nails and busy weeks. Start here if you have never painted flowers before.
 
-## Simple Floral
-
 ### 1. Daisy Tips
 
 <figure class="design-photo">
