@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
 import { categories, getCategory } from '../../lib/categories';
+import { author } from '../../lib/authors';
 
 export async function getStaticPaths() {
   return categories.map((c) => ({ params: { slug: c.slug } }));
@@ -55,7 +56,7 @@ const jsonLd = {
               </a>
             )}
             <p class="meta">
-              {a.data.pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
+              {a.data.pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })} &nbsp;&middot;&nbsp; By <a href={author.url}>{author.name}</a>
             </p>
             <h3><a href={`/articles/${a.id.replace(/\.md$/, '')}/`}>{a.data.title}</a></h3>
             <p class="excerpt">{a.data.description}</p>

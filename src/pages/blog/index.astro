@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
 import { getCategory } from '../../lib/categories';
+import { author } from '../../lib/authors';
 
 const articles = (await getCollection('articles')).sort(
   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
@@ -48,7 +49,7 @@ const jsonLd = {
               )}
               <p class="meta">
                 <span class="cat">{cat?.name ?? a.data.category}</span> &nbsp;&middot;&nbsp;{' '}
-                {a.data.pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
+                {a.data.pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })} &nbsp;&middot;&nbsp; By <a href={author.url}>{author.name}</a>
               </p>
               <h3><a href={`/articles/${a.id.replace(/\.md$/, '')}/`}>{a.data.title}</a></h3>
               <p class="excerpt">{a.data.description}</p>

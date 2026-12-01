@@ -1,0 +1,94 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+import { getCategory } from '../../lib/categories';
+import { author } from '../../lib/authors';
+
+const articles = (await getCollection('articles')).sort(
+  (a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime()
+);
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'ProfilePage',
+      name: 'Maya Ellison — CoutureBlush',
+      url: author.absoluteUrl,
+      description:
+        'Maya Ellison is the beauty editor and writer behind CoutureBlush, writing about nail art, hairstyles, mehndi designs and earrings & jewelry.',
+      inLanguage: 'en',
+      mainEntity: { '@id': `${author.absoluteUrl}#person` },
+    },
+    {
+      '@type': 'Person',
+      '@id': `${author.absoluteUrl}#person`,
+      name: author.name,
+      jobTitle: author.role,
+      url: author.absoluteUrl,
+      image: `https://coutureblush.com${author.photo}`,
+      description:
+        'Beauty editor and writer at CoutureBlush, covering nail art, hairstyles, mehndi and henna, earrings and jewelry, and bridal beauty.',
+      knowsAbout: ['Nail Art', 'Hairstyles', 'Mehndi Designs', 'Henna', 'Earrings', 'Jewelry', 'Bridal Beauty'],
+      worksFor: { '@type': 'Organization', name: 'CoutureBlush', url: 'https://coutureblush.com' },
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title="Maya Ellison — CoutureBlush"
+  description="Maya Ellison is the beauty editor and writer behind CoutureBlush, writing about nail art, hairstyles, mehndi designs and earrings & jewelry."
+  path={author.url}
+  image={author.photo}
+  ogType="profile"
+  jsonLd={jsonLd}
+>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a><span aria-hidden="true">&nbsp;&rsaquo;&nbsp;</span><span aria-current="page">Maya Ellison</span>
+    </nav>
+
+    <article class="post-full author-page">
+      <header class="author-hero">
+        <img class="author-photo" src={author.photo} alt={author.photoAlt} width="240" height="240" />
+        <p class="meta">{author.role}</p>
+        <h1>{author.name}</h1>
+        <p class="standfirst">Beauty editor &amp; writer at CoutureBlush</p>
+      </header>
+
+      {author.bio.map((para) => <p>{para}</p>)}
+
+      <h2>What Maya writes about</h2>
+      <p class="interest-chips">
+        {author.interests.map((i) => (
+          <a href={i.url}>{i.name}</a>
+        ))}
+      </p>
+
+      <h2>Articles by Maya</h2>
+      <p>{articles.length} articles — every article on CoutureBlush is written by Maya.</p>
+    </article>
+
+    <section class="block" aria-label="Articles by Maya Ellison">
+      {articles.map((a) => (
+        <article class="post">
+          {a.data.image && (
+            <a class="photo-link" href={`/articles/${a.id.replace(/\.md$/, '')}/`}>
+              <img class="post-photo" src={a.data.image} srcset={`${a.data.image.replace(/\.webp$/, '')}-520.webp 520w, ${a.data.image} 1000w`} sizes="(max-width: 560px) 100vw, 520px" alt={a.data.title} width="1000" height="1500" loading="lazy" />
+            </a>
+          )}
+          <p class="meta">
+            <span class="cat">{getCategory(a.data.category)?.name ?? a.data.category}</span> &nbsp;&middot;&nbsp;{' '}
+            {a.data.pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
+          </p>
+          <h3><a href={`/articles/${a.id.replace(/\.md$/, '')}/`}>{a.data.title}</a></h3>
+          <p class="excerpt">{a.data.description}</p>
+          <a class="readmore" href={`/articles/${a.id.replace(/\.md$/, '')}/`}>Read the article</a>
+        </article>
+      ))}
+    </section>
+
+    <p class="fine author-note">Maya&rsquo;s portrait is an AI-generated illustration of our editor persona.</p>
+  </div>
+</BaseLayout>
