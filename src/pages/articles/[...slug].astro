@@ -213,18 +213,11 @@ const jsonLd = {
         <section class="related" aria-label="Related articles">
           <h2 class="block-title">Related Articles</h2>
           <div class="block-rule" aria-hidden="true"></div>
-          <div class="related-grid">
+          <ul class="related-list">
             {related.map((a) => (
-              <a class="related-card" href={`/articles/${a.id.replace(/\.md$/, '')}/`}>
-                {a.data.image && (
-                  <img src={a.data.image.replace(/\.webp$/, '')}-520.webp srcset={`${a.data.image.replace(/\.webp$/, '')}-520.webp 520w, ${a.data.image} 1000w`} sizes="(max-width: 700px) 100vw, 280px" alt={a.data.title} width="520" height="780" loading="lazy" />
-                )}
-                <p class="related-cat">{getCategory(a.data.category)?.name ?? a.data.category}</p>
-                <h3>{a.data.title}</h3>
-                <p class="related-date">{a.data.pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</p>
-              </a>
+              <li><a href={`/articles/${a.id.replace(/\.md$/, '')}/`}>{a.data.title}</a></li>
             ))}
-          </div>
+          </ul>
         </section>
       )}
 
