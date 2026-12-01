@@ -35,8 +35,6 @@ Braids hold best on second-day hair — clean hair is slippery, so the braid loo
 
 The classics are the foundation: seven braids that every other braid is built from. The updos, half-up styles, and boho braids in this list all start with one of these seven.
 
-## Classic Braids
-
 ### 1. French Braid
 
 <figure class="design-photo">
