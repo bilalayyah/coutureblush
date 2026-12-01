@@ -2,7 +2,7 @@
 title: "Mehndi Designs of Full Hand: 27 Bridal, Arabic and Floral Ideas"
 description: "27 mehndi designs of full hand — bridal, Arabic, floral and mandala full-hand henna, with how to choose, apply and care for your mehndi."
 standfirst: "Full hand mehndi covers the whole hand — palm, back, fingers and wrist — and these twenty-seven designs show every way to do it: dense bridal, bold Arabic, floral and mandala, and simple modern."
-heroAlt: "Two hands with intricate dark full-hand bridal mehndi, one palm facing forward and the other hand shown from the back, cream background"
+heroAlt: "Two hands with intricate dark full-hand bridal mehndi, palms facing forward, cream background"
 category: mehndi-designs
 pubDate: 2026-12-01
 image: /images/mehndi-full-hand/mehndi-full-hand-hero.webp
