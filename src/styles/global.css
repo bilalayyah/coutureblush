@@ -310,7 +310,7 @@ footer.site .fine { margin-top: 14px; font-size: 12.5px; color: var(--ink-soft);
 }
 .pin-save:hover { color: var(--blush-dark); border-color: var(--blush); }
 
-/* ---------- Amazon product cards (text-based; product photos pending API access) ---------- */
+/* ---------- Product cards (retired with the ads-only pivot; no product-card markup in use) ---------- */
 .product-card {
   border: 1px solid var(--hairline); border-radius: 12px;
   background: var(--cream); padding: 22px 22px 18px; margin: 28px auto; max-width: 560px;
