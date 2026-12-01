@@ -310,6 +310,26 @@ footer.site .fine { margin-top: 14px; font-size: 12.5px; color: var(--ink-soft);
 }
 .pin-save:hover { color: var(--blush-dark); border-color: var(--blush); }
 
+/* ---------- Amazon product cards (text-based; product photos pending API access) ---------- */
+.product-card {
+  border: 1px solid var(--hairline); border-radius: 12px;
+  background: var(--cream); padding: 22px 22px 18px; margin: 28px auto; max-width: 560px;
+}
+.product-card h3 { margin-top: 0; }
+.product-card .pc-brand { font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 4px; }
+.product-card .pc-price { font-family: var(--serif); font-size: 22px; color: var(--sage-dark); }
+.product-card .pc-price-note { font-family: var(--sans); font-size: 13px; color: var(--ink-soft); }
+.product-card .pc-best { font-style: italic; color: var(--ink-soft); }
+.product-card ul.pc-proscons { list-style: none; padding-left: 0; }
+.product-card ul.pc-proscons li::before { content: "+ "; color: var(--sage-dark); }
+.product-card ul.pc-proscons li.con::before { content: "\2013  "; color: var(--blush-dark); }
+.product-card .pc-btn {
+  display: inline-block; margin-top: 10px; padding: 12px 26px; border-radius: 999px;
+  background: var(--sage-dark); color: #fff; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; text-decoration: none;
+}
+.product-card .pc-btn:hover { background: var(--sage); color: #fff; }
+.product-card .pc-note { font-size: 13px; color: var(--ink-soft); margin-top: 12px; }
+
 .to-top {
   position: fixed; right: 18px; bottom: 18px; z-index: 40;
   width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--hairline);
