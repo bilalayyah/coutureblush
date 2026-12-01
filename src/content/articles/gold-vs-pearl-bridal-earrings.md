@@ -3,7 +3,7 @@ title: "Gold vs Pearl Bridal Earrings: Which One Suits Your Wedding Look?"
 description: "Gold vs pearl bridal earrings compared honestly — look, warmth and coolness, skin tone, dress match, occasion, durability and care, so you can choose the pair that suits your wedding look."
 standfirst: "Gold or pearl for your wedding? There is no single right answer — it depends on your dress, your skin, and the look you want on the day. This comparison lays out both honestly, so you can choose with confidence."
 category: earrings-jewelry
-pubDate: 2026-12-02
+pubDate: 2026-12-02T20:00:00+04:00
 tags: ["gold vs pearl earrings", "bridal pearl earrings", "gold bridal earrings", "pearl earrings gold", "wedding earrings"]
 ---
 
