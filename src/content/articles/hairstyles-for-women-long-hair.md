@@ -2,7 +2,7 @@
 title: "28 Hairstyles for Women with Long Hair — Braids, Buns, Waves and Easy Everyday Looks"
 description: "28 hairstyles for women with long hair — braids, messy buns, half-up looks, waves and wedding-guest styles, with easy how-to tips for every one."
 standfirst: "Long hair is the most versatile length there is — twenty-eight styles, from classic braids and low chignons to beach waves and wedding-guest looks, with honest guidance on time, difficulty, and occasion."
-heroAlt: "Woman with very long dark brown hair in soft Hollywood waves, front three-quarter portrait on a cream background"
+heroAlt: "Woman with very long dark brown hair in a braided bun, front three-quarter portrait on a cream background"
 category: hairstyles
 pubDate: 2026-12-01
 image: /images/hairstyles-for-women-long-hair/hairstyles-for-women-long-hair-hero.webp
