@@ -4,7 +4,7 @@ description: "28 braided hairstyles — French and Dutch braids, braided buns an
 standfirst: "Braids are the hardest-working hairstyle there is — twenty-eight of them here, from the classic French braid to boho festival braids, with honest guidance on which braid suits your hair, your face, and your day."
 heroAlt: "Woman with long dark brown hair in a braided-crown half-up hairstyle, seen from the back, cream editorial background"
 category: hairstyles
-pubDate: 2026-12-02
+pubDate: 2026-12-02T09:00:00+04:00
 image: /images/braided-hairstyles/braided-hairstyles-hero.webp
 heroPortrait: true
 tags: ["braided hairstyles", "french braid", "crown braid", "half-up braid", "boho braids"]
