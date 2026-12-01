@@ -80,6 +80,13 @@ function parseFaqs(body: string): { question: string; answer: string }[] {
 }
 const faqs = parseFaqs(entry.body);
 
+// Related articles: same category first, then latest others, excluding this one.
+const allArticles = await getPublishedArticles();
+const related = [
+  ...allArticles.filter((a) => a.id !== entry.id && a.data.category === entry.data.category),
+  ...allArticles.filter((a) => a.id !== entry.id && a.data.category !== entry.data.category),
+].slice(0, 3);
+
 const blogPosting = {
   '@type': 'BlogPosting',
   headline: entry.data.title,
@@ -191,6 +198,36 @@ const jsonLd = {
         </div>
       </aside>
 
+      <div class="share-row">
+        <span class="share-label">Share this article</span>
+        <a class="share-pill" href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(articleUrl)}`} target="_blank" rel="noopener">Facebook</a>
+        <a class="share-pill" href={`https://twitter.com/intent/tweet?url=${encodeURIComponent(articleUrl)}&text=${encodeURIComponent(entry.data.title)}`} target="_blank" rel="noopener">X</a>
+        {heroPinUrl && (
+          <a class="share-pill" href={heroPinUrl} target="_blank" rel="noopener">Pinterest</a>
+        )}
+        <a class="share-pill" href={`https://wa.me/?text=${encodeURIComponent(`${entry.data.title} ${articleUrl}`)}`} target="_blank" rel="noopener">WhatsApp</a>
+        <button class="share-pill" id="copyLinkBtn" type="button">Copy link</button>
+      </div>
+
+      {related.length > 0 && (
+        <section class="related" aria-label="Related articles">
+          <h2 class="block-title">Related Articles</h2>
+          <div class="block-rule" aria-hidden="true"></div>
+          <div class="related-grid">
+            {related.map((a) => (
+              <a class="related-card" href={`/articles/${a.id.replace(/\.md$/, '')}/`}>
+                {a.data.image && (
+                  <img src={a.data.image.replace(/\.webp$/, '')}-520.webp srcset={`${a.data.image.replace(/\.webp$/, '')}-520.webp 520w, ${a.data.image} 1000w`} sizes="(max-width: 700px) 100vw, 280px" alt={a.data.title} width="520" height="780" loading="lazy" />
+                )}
+                <p class="related-cat">{getCategory(a.data.category)?.name ?? a.data.category}</p>
+                <h3>{a.data.title}</h3>
+                <p class="related-date">{a.data.pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</p>
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
+
       <p class="more-links">
         <a href={`/category/${entry.data.category}/`}>More in {category?.name ?? entry.data.category}</a><span class="dot" aria-hidden="true">&middot;</span><a href="/blog/">All articles</a>
       </p>
@@ -211,6 +248,19 @@ const jsonLd = {
             navigator.clipboard.writeText(articleUrl).then(function () {
               shareBtn.textContent = 'Link copied';
               setTimeout(function () { shareBtn.textContent = 'Share this article'; }, 2000);
+            });
+          }
+        });
+      }
+
+      /* ---- copy link (end-of-article share row) ---- */
+      var copyBtn = document.getElementById('copyLinkBtn');
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function () {
+          if (navigator.clipboard) {
+            navigator.clipboard.writeText(articleUrl).then(function () {
+              copyBtn.textContent = 'Link copied';
+              setTimeout(function () { copyBtn.textContent = 'Copy link'; }, 2000);
             });
           }
         });
