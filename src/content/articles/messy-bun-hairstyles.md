@@ -4,7 +4,7 @@ description: "24 messy bun hairstyles — classic buns, low buns with tendrils, 
 standfirst: "The messy bun is the easiest hairstyle there is — twenty-four of them here, from the classic loose bun to the low bun with face-framing tendrils Pinterest loves most, with honest guidance on which bun suits your hair, your face, and your day."
 heroAlt: "Woman with long honey-blonde wavy hair in a high loose messy bun, seen from behind, warm beige editorial background"
 category: hairstyles
-pubDate: 2026-12-03T12:00:00+04:00
+pubDate: 2026-12-02T12:00:00+04:00
 image: /images/messy-bun-hairstyles/messy-bun-hairstyles-hero.webp
 heroPortrait: true
 tags: ["messy bun hairstyles", "easy hairstyles for long hair", "bun hairstyles for curly hair", "messy bun", "low messy bun"]

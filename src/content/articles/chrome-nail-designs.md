@@ -4,7 +4,7 @@ description: "27 chrome nail designs — classic mirror chrome, glazed donut and
 standfirst: "Chrome nails turn a manicure into a mirror — twenty-seven of them here, from classic silver and gold mirror chrome to glazed donut, pearl, coloured chrome and chrome nail art, with honest guidance on which finish suits your nails, your skin tone, and your day."
 heroAlt: "Close-up of long almond nails with a silver mirror chrome manicure and one rose gold chrome accent nail, cream linen background"
 category: nail-art
-pubDate: 2026-12-03T09:00:00+04:00
+pubDate: 2026-12-02T12:00:00+04:00
 image: /images/chrome-nail-designs/chrome-nail-designs-hero.webp
 heroPortrait: true
 tags: ["chrome nails", "chrome nail polish", "chrome nail lacquer", "mirror chrome nails", "glazed donut nails"]

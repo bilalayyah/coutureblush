@@ -4,7 +4,7 @@ description: "29 simple mehndi designs for beginners — easy palm, back-hand, f
 standfirst: "Simple mehndi is the best place to start with henna — twenty-nine easy designs here, from a single paisley on the palm to a delicate scattered floral on the back of the hand, each one doable in five to twenty minutes, even for a complete beginner."
 heroAlt: "Fair-skinned hand with a delicate minimal henna design of tiny scattered flowers and dots, nude nails, white lace sleeve and baby's breath in soft sunlight"
 category: mehndi-designs
-pubDate: 2026-12-03T16:00:00+04:00
+pubDate: 2026-12-02T12:00:00+04:00
 image: /images/simple-mehndi-designs/simple-mehndi-designs-hero.webp
 heroPortrait: true
 tags: ["simple mehndi designs", "simple mehndi design", "henna designs for beginners", "easy mehndi designs", "simple mehndi designs for beginners"]
