@@ -4,7 +4,7 @@ description: "26 bridal mehndi designs — full-arm, feet, minimal, modern and m
 standfirst: "Bridal mehndi is the bride's henna — dense, dark and worn on hands and feet. These twenty-six designs are all bride-specific: full-arm work, feet and anklets, hidden names and modern finishes, each with its own photograph."
 heroAlt: "Two hands of a bride with dense dark bridal mehndi covering palms, backs and fingers, cream background"
 category: mehndi-designs
-pubDate: 2026-12-02T20:00:00+04:00
+pubDate: 2026-12-02T12:00:00+04:00
 image: /images/bridal-mehndi-designs/bridal-mehndi-designs-hero.webp
 heroPortrait: true
 tags: ["bridal mehndi", "bridal mehndi designs", "mehndi designs for bridal", "simple bridal mehndi designs", "henna designs for bridal"]
