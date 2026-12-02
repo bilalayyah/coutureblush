@@ -4,7 +4,7 @@ description: "28 half up half down hairstyles — classic waves, voluminous pony
 standfirst: "The half-up is the most versatile hairstyle there is — twenty-eight of them here, from the classic half-up wave to bridal curls and claw clips, with honest guidance on which style suits your hair, your face, and your day."
 heroAlt: "Woman with long dark brown wavy hair in a half-up half-down hairstyle, seen from the back, cream editorial background"
 category: hairstyles
-pubDate: 2026-12-02T16:00:00+04:00
+pubDate: 2026-12-02T12:00:00+04:00
 image: /images/half-up-half-down-hairstyles/half-up-half-down-hairstyles-hero.webp
 heroPortrait: true
 tags: ["half up half down hairstyles", "half-up hairstyles", "half up half down prom hairstyles", "half-up ponytail", "half-up bun"]
