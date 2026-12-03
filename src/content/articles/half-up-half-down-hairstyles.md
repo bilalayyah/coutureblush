@@ -36,8 +36,6 @@ The half-up suits almost everyone because it is adjustable: pull it tight and sm
 
 The classics are the foundation: seven half-up styles that every other half-up is built from. The occasion styles, everyday styles, and length-specific styles in this list all start with one of these seven.
 
-## Classic Half-Up Styles
-
 ### 1. Classic Half-Up Waves
 
 <figure class="design-photo">
