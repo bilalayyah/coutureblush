@@ -1,10 +1,11 @@
 ---
-title: "28 Hairstyles for Women with Long Hair — Braids, Buns, Waves and Easy Everyday Looks"
+title: "28 Hairstyles for Women with Long Hair"
 description: "28 hairstyles for women with long hair — braids, messy buns, half-up looks, waves and wedding-guest styles, with easy how-to tips for every one."
 standfirst: "Long hair is the most versatile length there is — twenty-eight styles, from classic braids and low chignons to beach waves and wedding-guest looks, with honest guidance on time, difficulty, and occasion."
 heroAlt: "Woman with very long dark brown hair in a braided bun, front three-quarter portrait on a cream background"
 category: hairstyles
 pubDate: 2026-12-01
+updatedDate: 2026-12-05
 image: /images/hairstyles-for-women-long-hair/hairstyles-for-women-long-hair-hero.webp
 heroPortrait: true
 tags: ["long hair hairstyles", "braided hairstyles", "messy bun", "half-up hairstyles", "wedding guest hairstyles"]
@@ -58,12 +59,12 @@ The French braid starts at the crown and picks up hair as it travels down, so th
 ### 3. Dutch Braid
 
 <figure class="design-photo">
-  <img src="/images/hairstyles-for-women-long-hair/03-dutch-braid.webp" alt="Raised Dutch braid down the centre of long black hair" width="1000" height="1500" loading="lazy" srcset="/images/hairstyles-for-women-long-hair/03-dutch-braid-520.webp 520w, /images/hairstyles-for-women-long-hair/03-dutch-braid.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/hairstyles-for-women-long-hair/03-dutch-braid.webp" data-pin-description="Dutch Braid — the inside-out braid that sits proud of the head." data-pin-url="https://coutureblush.com/articles/hairstyles-for-women-long-hair/" />
+  <img src="/images/hairstyles-for-women-long-hair/03-dutch-braid.webp" alt="Raised Dutch braid down the center of long black hair" width="1000" height="1500" loading="lazy" srcset="/images/hairstyles-for-women-long-hair/03-dutch-braid-520.webp 520w, /images/hairstyles-for-women-long-hair/03-dutch-braid.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/hairstyles-for-women-long-hair/03-dutch-braid.webp" data-pin-description="Dutch Braid — the inside-out braid that sits proud of the head." data-pin-url="https://coutureblush.com/articles/hairstyles-for-women-long-hair/" />
   <figcaption>Dutch Braid — the inside-out braid that sits proud of the head.</figcaption>
   <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhairstyles-for-women-long-hair%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhairstyles-for-women-long-hair%2F03-dutch-braid.webp&description=Dutch%20Braid%20%E2%80%94%20the%20inside-out%20braid%20that%20sits%20proud%20of%20the%20head.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Dutch Braid to Pinterest">Save</a>
 </figure>
 
-A Dutch braid is a French braid turned inside out: the sections cross under instead of over, so the braid sits raised on top of the hair. The result is bolder and more defined, with a three-dimensional ridge down the centre of the head. It suits thick hair particularly well — the raised braid shows off the volume — and it photographs beautifully from the back. It takes about ten minutes and holds just as securely as a French braid.
+A Dutch braid is a French braid turned inside out: the sections cross under instead of over, so the braid sits raised on top of the hair. The result is bolder and more defined, with a three-dimensional ridge down the center of the head. It suits thick hair particularly well — the raised braid shows off the volume — and it photographs beautifully from the back. It takes about ten minutes and holds just as securely as a French braid.
 
 ### 4. Fishtail Braid
 
@@ -246,12 +247,12 @@ Beach waves are loose, tousled, uneven waves — the opposite of Hollywood waves
 ### 21. Sleek Straight
 
 <figure class="design-photo">
-  <img src="/images/hairstyles-for-women-long-hair/21-sleek-straight.webp" alt="Pin-straight glossy long black hair with a centre parting" width="1000" height="1500" loading="lazy" srcset="/images/hairstyles-for-women-long-hair/21-sleek-straight-520.webp 520w, /images/hairstyles-for-women-long-hair/21-sleek-straight.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/hairstyles-for-women-long-hair/21-sleek-straight.webp" data-pin-description="Sleek Straight — glass-smooth length, centre-parted and polished." data-pin-url="https://coutureblush.com/articles/hairstyles-for-women-long-hair/" />
-  <figcaption>Sleek Straight — glass-smooth length, centre-parted and polished.</figcaption>
+  <img src="/images/hairstyles-for-women-long-hair/21-sleek-straight.webp" alt="Pin-straight glossy long black hair with a center parting" width="1000" height="1500" loading="lazy" srcset="/images/hairstyles-for-women-long-hair/21-sleek-straight-520.webp 520w, /images/hairstyles-for-women-long-hair/21-sleek-straight.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/hairstyles-for-women-long-hair/21-sleek-straight.webp" data-pin-description="Sleek Straight — glass-smooth length, center-parted and polished." data-pin-url="https://coutureblush.com/articles/hairstyles-for-women-long-hair/" />
+  <figcaption>Sleek Straight — glass-smooth length, center-parted and polished.</figcaption>
   <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhairstyles-for-women-long-hair%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhairstyles-for-women-long-hair%2F21-sleek-straight.webp&description=Sleek%20Straight%20%E2%80%94%20glass-smooth%20length%2C%20centre-parted%20and%20polished.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Sleek Straight to Pinterest">Save</a>
 </figure>
 
-Sleek straight hair is long hair ironed perfectly smooth: centre-parted, glossy, and completely free of frizz. It is the most minimal style here — nothing to pin, nothing to braid — and it suits fine to medium hair best, because the straightness shows off shine rather than volume. It takes fifteen minutes with a flat iron on dry hair, and it needs heat protectant every single time. A drop of smoothing serum on the ends keeps them looking healthy.
+Sleek straight hair is long hair ironed perfectly smooth: center-parted, glossy, and completely free of frizz. It is the most minimal style here — nothing to pin, nothing to braid — and it suits fine to medium hair best, because the straightness shows off shine rather than volume. It takes fifteen minutes with a flat iron on dry hair, and it needs heat protectant every single time. A drop of smoothing serum on the ends keeps them looking healthy.
 
 ## Everyday and Occasion Looks
 

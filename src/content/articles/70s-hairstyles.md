@@ -1,17 +1,18 @@
 ---
 title: "70s Hairstyles: 23 Feathered, Shag and Disco Looks"
-description: "23 70s hairstyles — Farrah feathered layers, classic shags, disco curls, afros, curtain bangs, wedge cuts and bouffant updos, with how to choose the right 70s style for your hair."
+description: 23 70s hairstyles — Farrah feathered layers, shags, disco curls, afros, curtain bangs and wedge cuts, with how to pick the right style for your hair.
 standfirst: "The 1970s gave us the most wearable hair of any decade — twenty-three looks here, from feathered layers and shags to disco curls and bouffant updos, with honest guidance on which style suits your hair, your face, and your day."
 heroAlt: "Woman with long feathered 70s hairstyle, flicked-out layers and curtain bangs, soft editorial portrait, cream background"
 category: hairstyles
 pubDate: 2026-12-04T12:00:00+04:00
+updatedDate: 2026-12-05
 image: /images/70s-hairstyles/70s-hairstyles-hero.webp
 heroPortrait: true
 tags: ["70s hairstyles", "feathered hair", "shag haircut", "disco curls", "curtain bangs", "farrah fawcett hair"]
 ---
 
 
-The 1970s gave us the most wearable decade of hair in history. Feathered layers that flicked away from the face, shag haircuts that looked good with almost no effort, disco curls built for the dance floor, and long straight hair parted dead centre — 70s hairstyles were glamorous without being fussy, and that is why they keep coming back. This list has twenty-three 70s hairstyles — feathered hair, shag haircuts, disco curls, curtain bangs, afros, wedge cuts, pageboys, and bouffant updos — each with its own photograph and guidance on hair type, face shape, and how to wear the style today.
+The 1970s gave us the most wearable decade of hair in history. Feathered layers that flicked away from the face, shag haircuts that looked good with almost no effort, disco curls built for the dance floor, and long straight hair parted dead center — 70s hairstyles were glamorous without being fussy, and that is why they keep coming back. This list has twenty-three 70s hairstyles — feathered hair, shag haircuts, disco curls, curtain bangs, afros, wedge cuts, pageboys, and bouffant updos — each with its own photograph and guidance on hair type, face shape, and how to wear the style today.
 
 A note on the photos: the images in this gallery are AI-generated inspiration photos, made to show each hairstyle clearly. They are not photographs of real clients or real hair.
 
@@ -27,9 +28,9 @@ A note on the photos: the images in this gallery are AI-generated inspiration ph
 
 ## How to Choose 70s Hairstyles
 
-Start with your hair length, because the decade's most famous styles need it. Feathered layers, disco curls, and the straight centre part all need long or medium hair to show their shape. Short hair has its own 70s icons — the shag bob, the wedge cut, and the pageboy — so do not force a long-hair style onto a short cut.
+Start with your hair length, because the decade's most famous styles need it. Feathered layers, disco curls, and the straight center part all need long or medium hair to show their shape. Short hair has its own 70s icons — the shag bob, the wedge cut, and the pageboy — so do not force a long-hair style onto a short cut.
 
-Then think about texture. Straight hair takes the feathered flip and the sleek centre part beautifully, and it needs a flat iron only for the straightest looks. Wavy hair is the easiest 70s texture — the shag, the butterfly cut, and the blowout all work with a natural wave. Curly hair has the curly shag and the afro, which are built around the curl rather than against it.
+Then think about texture. Straight hair takes the feathered flip and the sleek center part beautifully, and it needs a flat iron only for the straightest looks. Wavy hair is the easiest 70s texture — the shag, the butterfly cut, and the blowout all work with a natural wave. Curly hair has the curly shag and the afro, which are built around the curl rather than against it.
 
 Face shape is about balance. A round face usually suits height at the crown and vertical lines — the disco ringlets, the wedge cut, and the shag bob. A long face suits side parts and width — the side-part feathered flip and the pageboy. An oval face suits almost everything in this list.
 
@@ -47,7 +48,7 @@ The feathered group leads this list: six ways to wear the flicked-out layers tha
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2F70s-hairstyles%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2F70s-hairstyles%2F01-farrah-feathered-layers.webp&description=Farrah%20Feathered%20Layers%20%E2%80%94%20the%20feathered%20look%20that%20defined%20the%20decade.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Farrah Feathered Layers to Pinterest">Save</a>
 </figure>
 
-The Farrah feathered layers are the most famous of all 70s hairstyles: long layers cut so the ends flick out and away from the face, with a soft centre part and plenty of bounce. The cut works best on long, thick hair, because the feathering needs length to show. Blow-dry the layers outward with a round brush, flicking the ends away from the face, and finish with a light spray so the feathers hold without going stiff.
+The Farrah feathered layers are the most famous of all 70s hairstyles: long layers cut so the ends flick out and away from the face, with a soft center part and plenty of bounce. The cut works best on long, thick hair, because the feathering needs length to show. Blow-dry the layers outward with a round brush, flicking the ends away from the face, and finish with a light spray so the feathers hold without going stiff.
 
 ### 2. The Classic Feathered Flip
 
@@ -87,7 +88,7 @@ Long feathered layers take the feathering all the way down very long hair: layer
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2F70s-hairstyles%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2F70s-hairstyles%2F05-feathered-side-part-flip.webp&description=Side-Part%20Feathered%20Flip%20%E2%80%94%20softer%2C%20and%20easier%20to%20wear.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Feathered Flip with a Side Part to Pinterest">Save</a>
 </figure>
 
-The side-part feathered flip is the grown-up version of the classic flip: a deep side part, layers that flick outward on the heavy side, and a softer fall on the other. It suits long faces particularly well, because the side sweep adds width, and it is easier to wear every day than a centre part, because the hair falls where it wants to. Part the hair deeply on one side, blow-dry the heavy side outward, and let the lighter side fall naturally.
+The side-part feathered flip is the grown-up version of the classic flip: a deep side part, layers that flick outward on the heavy side, and a softer fall on the other. It suits long faces particularly well, because the side sweep adds width, and it is easier to wear every day than a center part, because the hair falls where it wants to. Part the hair deeply on one side, blow-dry the heavy side outward, and let the lighter side fall naturally.
 
 ### 6. Soft Feathered Fringe
 
@@ -207,15 +208,15 @@ The 70s afro is the decade's boldest silhouette: natural hair worn out in a full
 
 Tight disco ringlets are the small-curl disco style: springy, defined ringlets all over, with volume at the crown and a glossy finish. They suit medium-length hair best, and they flatter round faces, because the vertical curls lengthen the face. They are the most fun 70s hairstyle here — the ringlets bounce when you move. Curl the hair in small sections with a narrow iron, separate the curls gently with your fingers, and finish with a light-hold spray so the ringlets keep their spring.
 
-### 17. Disco Waves with a Centre Part
+### 17. Disco Waves with a Center Part
 
 <figure class="design-photo">
- <img src="/images/70s-hairstyles/17-disco-waves-centre-part.webp" alt="Long disco waves with a centre part in dark brown hair, 70s style" width="1000" height="1500" loading="lazy" srcset="/images/70s-hairstyles/17-disco-waves-centre-part-520.webp 520w, /images/70s-hairstyles/17-disco-waves-centre-part.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/70s-hairstyles/17-disco-waves-centre-part.webp" data-pin-description="Disco Waves — centre-parted, glossy, and glamorous." data-pin-url="https://coutureblush.com/articles/70s-hairstyles/" />
- <figcaption>Disco Waves — centre-parted, glossy, and glamorous.</figcaption>
- <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2F70s-hairstyles%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2F70s-hairstyles%2F17-disco-waves-centre-part.webp&description=Disco%20Waves%20%E2%80%94%20centre-parted%2C%20glossy%2C%20and%20glamorous.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Disco Waves with a Centre Part to Pinterest">Save</a>
+ <img src="/images/70s-hairstyles/17-disco-waves-centre-part.webp" alt="Long disco waves with a center part in dark brown hair, 70s style" width="1000" height="1500" loading="lazy" srcset="/images/70s-hairstyles/17-disco-waves-centre-part-520.webp 520w, /images/70s-hairstyles/17-disco-waves-centre-part.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/70s-hairstyles/17-disco-waves-centre-part.webp" data-pin-description="Disco Waves — center-parted, glossy, and glamorous." data-pin-url="https://coutureblush.com/articles/70s-hairstyles/" />
+ <figcaption>Disco Waves — center-parted, glossy, and glamorous.</figcaption>
+ <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2F70s-hairstyles%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2F70s-hairstyles%2F17-disco-waves-centre-part.webp&description=Disco%20Waves%20%E2%80%94%20centre-parted%2C%20glossy%2C%20and%20glamorous.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Disco Waves with a Center Part to Pinterest">Save</a>
 </figure>
 
-Disco waves with a centre part are the glamorous long-haired disco look: long, glossy waves parted dead centre, falling evenly on both sides. They suit long, thick hair best, and they flatter oval faces most, because the symmetry suits a balanced face. They are the most elegant disco style here — less bouncy than the curls, more polished. Part the hair in the middle, curl the lengths in large sections, and brush through for soft, even waves with a high shine.
+Disco waves with a center part are the glamorous long-haired disco look: long, glossy waves parted dead center, falling evenly on both sides. They suit long, thick hair best, and they flatter oval faces most, because the symmetry suits a balanced face. They are the most elegant disco style here — less bouncy than the curls, more polished. Part the hair in the middle, curl the lengths in large sections, and brush through for soft, even waves with a high shine.
 
 ### 18. Voluminous Roller Curls
 
@@ -229,17 +230,17 @@ Voluminous roller curls are the 70s salon set: hair rolled onto large rollers, d
 
 ## Straight, Bobs and Updos
 
-The last group is the sleek half of the 70s: pin-straight centre-parted hair, sculpted short cuts, and the bouffant updo for special occasions. These are the polished looks — the ones for work, weddings, and formal days.
+The last group is the sleek half of the 70s: pin-straight center-parted hair, sculpted short cuts, and the bouffant updo for special occasions. These are the polished looks — the ones for work, weddings, and formal days.
 
-### 19. Cher Straight Centre Part
+### 19. Cher Straight Center Part
 
 <figure class="design-photo">
- <img src="/images/70s-hairstyles/19-cher-straight-centre-part.webp" alt="Long pin-straight hair with a centre part in jet-black hair, 70s style" width="1000" height="1500" loading="lazy" srcset="/images/70s-hairstyles/19-cher-straight-centre-part-520.webp 520w, /images/70s-hairstyles/19-cher-straight-centre-part.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/70s-hairstyles/19-cher-straight-centre-part.webp" data-pin-description="Straight Centre Part — long, sleek, and impossibly glossy." data-pin-url="https://coutureblush.com/articles/70s-hairstyles/" />
- <figcaption>Straight Centre Part — long, sleek, and impossibly glossy.</figcaption>
- <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2F70s-hairstyles%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2F70s-hairstyles%2F19-cher-straight-centre-part.webp&description=Straight%20Centre%20Part%20%E2%80%94%20long%2C%20sleek%2C%20and%20impossibly%20glossy.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Cher Straight Centre Part to Pinterest">Save</a>
+ <img src="/images/70s-hairstyles/19-cher-straight-centre-part.webp" alt="Long pin-straight hair with a center part in jet-black hair, 70s style" width="1000" height="1500" loading="lazy" srcset="/images/70s-hairstyles/19-cher-straight-centre-part-520.webp 520w, /images/70s-hairstyles/19-cher-straight-centre-part.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/70s-hairstyles/19-cher-straight-centre-part.webp" data-pin-description="Straight Center Part — long, sleek, and impossibly glossy." data-pin-url="https://coutureblush.com/articles/70s-hairstyles/" />
+ <figcaption>Straight Center Part — long, sleek, and impossibly glossy.</figcaption>
+ <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2F70s-hairstyles%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2F70s-hairstyles%2F19-cher-straight-centre-part.webp&description=Straight%20Centre%20Part%20%E2%80%94%20long%2C%20sleek%2C%20and%20impossibly%20glossy.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Cher Straight Center Part to Pinterest">Save</a>
 </figure>
 
-The straight centre part is the sleekest 70s hairstyle: very long hair, pin-straight and glossy, parted dead centre and falling evenly on both sides. It suits long, straight hair best — wavy hair needs a flat iron first — and it flatters oval faces most. It is the most striking 70s look here, because the simplicity is the statement. Flat-iron in small sections, smooth serum through the lengths, and keep the part razor-straight.
+The straight center part is the sleekest 70s hairstyle: very long hair, pin-straight and glossy, parted dead center and falling evenly on both sides. It suits long, straight hair best — wavy hair needs a flat iron first — and it flatters oval faces most. It is the most striking 70s look here, because the simplicity is the statement. Flat-iron in small sections, smooth serum through the lengths, and keep the part razor-straight.
 
 ### 20. The Wedge Cut
 
@@ -283,7 +284,7 @@ Sleek straight hair with feathered ends is the quietest 70s style here: the leng
 
 ## How to Style and Care for 70s Hair
 
-Most 70s hairstyles are built on the blow-dry, so the tools matter: a large round brush for feathered layers and blowouts, a flat iron for the straight centre part, and large rollers for the disco curls. Always use a heat protectant first — the decade's looks need heat, and heat without protection dries the hair out. Work in sections, dry the roots first for lift, and let each section cool before you touch it: cooling sets the shape.
+Most 70s hairstyles are built on the blow-dry, so the tools matter: a large round brush for feathered layers and blowouts, a flat iron for the straight center part, and large rollers for the disco curls. Always use a heat protectant first — the decade's looks need heat, and heat without protection dries the hair out. Work in sections, dry the roots first for lift, and let each section cool before you touch it: cooling sets the shape.
 
 Volume is the other 70s essential. Tease the crown gently with a fine comb for the shag and the bouffant, use dry shampoo at the roots for grip, and finish with a light-hold spray — a strong hold makes the hair stiff, which defeats the softness of the decade. For curls, pin each curl to cool before brushing through; for feathered layers, flick the ends outward and finish with a cool shot from the dryer.
 
@@ -297,7 +298,7 @@ If you liked these 70s looks, see our [28 Hairstyles for Women with Long Hair �
 
 ### What are the most iconic 70s hairstyles?
 
-The most iconic 70s hairstyles are the Farrah feathered layers, the classic shag haircut, disco curls, the afro, curtain bangs, the long straight centre part, and the wedge cut. Feathered hair and the shag defined the everyday look; disco curls and the bouffant defined its evenings.
+The most iconic 70s hairstyles are the Farrah feathered layers, the classic shag haircut, disco curls, the afro, curtain bangs, the long straight center part, and the wedge cut. Feathered hair and the shag defined the everyday look; disco curls and the bouffant defined its evenings.
 
 ### How do I get feathered hair?
 
@@ -323,4 +324,4 @@ Curl the hair in large sections with a big-barrel iron, pin each curl to cool, t
 
 The disco ringlets, the wedge cut, and the shag bob suit round faces best, because their vertical lines and angled pieces lengthen the face. The side-part feathered flip also works, because the side sweep adds width. Avoid styles that add width at the cheekbones, like a very wide blowout, and ask for height at the crown instead.
 
-Twenty-three looks, one decade: the 70s gave us feathered layers, shags, disco curls, and straight centre parts — and every one of them still works today. Pick the style that suits your hair and your life, and let the decade do the rest.
+Twenty-three looks, one decade: the 70s gave us feathered layers, shags, disco curls, and straight center parts — and every one of them still works today. Pick the style that suits your hair and your life, and let the decade do the rest.

@@ -1,10 +1,11 @@
 ---
-title: "Mehndi Designs of Full Hand: 27 Bridal, Arabic and Floral Ideas"
+title: "Full Hand Mehndi Designs: 27 Bridal & Arabic Ideas"
 description: "27 mehndi designs of full hand — bridal, Arabic, floral and mandala full-hand henna, with how to choose, apply and care for your mehndi."
 standfirst: "Full hand mehndi covers the whole hand — palm, back, fingers and wrist — and these twenty-seven designs show every way to do it: dense bridal, bold Arabic, floral and mandala, and simple modern."
 heroAlt: "Two hands with intricate dark full-hand bridal mehndi, palms facing forward, cream background"
 category: mehndi-designs
 pubDate: 2026-12-01
+updatedDate: 2026-12-05
 image: /images/mehndi-full-hand/mehndi-full-hand-hero.webp
 heroPortrait: true
 tags: ["mehndi designs of full hand", "full hand mehndi design", "bridal mehndi", "arabic mehndi", "henna designs for bridal"]
@@ -30,7 +31,7 @@ Start with the occasion, because it decides the density. A bride needs a dense b
 
 Time matters as much as looks. A dense full hand design takes two to five hours depending on the pattern, and the paste then needs six to eight hours on the skin — overnight is best. A light Arabic or minimal design takes under an hour to apply. Count backwards: apply bridal henna the day before, and party henna the afternoon of the day.
 
-The stain is darkest on the palms and lightest on the back of the hand. Expect the colour to deepen for twenty-four to forty-eight hours after the paste comes off, then fade over one to three weeks. Washing, swimming and exfoliating fade it faster, so plan the design around the event, not the week after.
+The stain is darkest on the palms and lightest on the back of the hand. Expect the color to deepen for twenty-four to forty-eight hours after the paste comes off, then fade over one to three weeks. Washing, swimming and exfoliating fade it faster, so plan the design around the event, not the week after.
 
 Finally, be honest about who is applying it. Dense bridal work needs an experienced artist; simple and Arabic patterns are doable at home with a ready-made cone. Match the pattern to the hand holding the cone.
 
@@ -86,7 +87,7 @@ Small bride-and-groom figures drawn inside the palms, surrounded by dense tradit
   <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fmehndi-designs-of-full-hand%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fmehndi-full-hand%2F05-mughal-full-hand.webp&description=Mughal-Inspired%20Full%20Hand%20%E2%80%94%20arches%20and%20lattice%2C%20like%20the%20palaces.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Mughal-Inspired Full Hand to Pinterest">Save</a>
 </figure>
 
-Mughal arches and jaali latticework across both hands, with floral sprays filling the spaces between the arches. The architecture gives the design structure — clean lines and repeated arches — so it reads as elegant rather than busy, even at full density. It suits brides who love the Mughal look in their outfit and jewellery, because the henna echoes it. The lattice needs a steady hand, so choose an artist who has done jaali work before.
+Mughal arches and jaali latticework across both hands, with floral sprays filling the spaces between the arches. The architecture gives the design structure — clean lines and repeated arches — so it reads as elegant rather than busy, even at full density. It suits brides who love the Mughal look in their outfit and jewelry, because the henna echoes it. The lattice needs a steady hand, so choose an artist who has done jaali work before.
 
 ### 6. Elephant Motifs Full Hand
 
@@ -145,12 +146,12 @@ Flowing vines across the palm and the back of the hand, with small leaves and bu
 ### 11. Arabic with Mandala Palm
 
 <figure class="design-photo">
-  <img src="/images/mehndi-full-hand/11-arabic-mandala-palm.webp" alt="Mandala in the centre of the palm with Arabic trails flowing to fingers and wrist" width="1000" height="1500" loading="lazy" srcset="/images/mehndi-full-hand/11-arabic-mandala-palm-520.webp 520w, /images/mehndi-full-hand/11-arabic-mandala-palm.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/mehndi-full-hand/11-arabic-mandala-palm.webp" data-pin-description="Arabic with Mandala Palm — a mandala centre, Arabic trails around it." data-pin-url="https://coutureblush.com/articles/mehndi-designs-of-full-hand/" />
-  <figcaption>Arabic with Mandala Palm — a mandala centre, Arabic trails around it.</figcaption>
+  <img src="/images/mehndi-full-hand/11-arabic-mandala-palm.webp" alt="Mandala in the center of the palm with Arabic trails flowing to fingers and wrist" width="1000" height="1500" loading="lazy" srcset="/images/mehndi-full-hand/11-arabic-mandala-palm-520.webp 520w, /images/mehndi-full-hand/11-arabic-mandala-palm.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/mehndi-full-hand/11-arabic-mandala-palm.webp" data-pin-description="Arabic with Mandala Palm — a mandala center, Arabic trails around it." data-pin-url="https://coutureblush.com/articles/mehndi-designs-of-full-hand/" />
+  <figcaption>Arabic with Mandala Palm — a mandala center, Arabic trails around it.</figcaption>
   <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fmehndi-designs-of-full-hand%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fmehndi-full-hand%2F11-arabic-mandala-palm.webp&description=Arabic%20with%20Mandala%20Palm%20%E2%80%94%20a%20mandala%20centre%2C%20Arabic%20trails%20around%20it.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Arabic with Mandala Palm to Pinterest">Save</a>
 </figure>
 
-A mandala in the centre of each palm, with Arabic trails flowing out from it toward the fingers and wrist. The mandala gives the design a centre, and the trails give it movement, so it has the best of both styles. It suits brides who want a mandala but not the density of a full bridal design. It takes about ninety minutes per hand. Keep the mandala symmetrical, and ask the artist to draw it freehand rather than from a stencil.
+A mandala in the center of each palm, with Arabic trails flowing out from it toward the fingers and wrist. The mandala gives the design a center, and the trails give it movement, so it has the best of both styles. It suits brides who want a mandala but not the density of a full bridal design. It takes about ninety minutes per hand. Keep the mandala symmetrical, and ask the artist to draw it freehand rather than from a stencil.
 
 ### 12. Arabic Full Hand with Finger Detailing
 
@@ -194,7 +195,7 @@ Flowers and mandalas are the prettiest corner of full-hand mehndi: roses, lotus,
   <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fmehndi-designs-of-full-hand%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fmehndi-full-hand%2F15-mandala-palm.webp&description=Mandala%20Palm%20Full%20Hand%20%E2%80%94%20one%20mandala%20per%20palm%2C%20petals%20to%20the%20fingers.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Mandala Palm Full Hand to Pinterest">Save</a>
 </figure>
 
-A large mandala on each palm, with petals spreading out to the fingers and a band around the wrist. The mandala is symmetrical by nature, so the design looks balanced from every angle, and it photographs beautifully with the palms facing forward. It suits brides and bridesmaids alike, and it is the easiest dense design to sit through — centre first, then petals, then fingers. Allow two hours per hand.
+A large mandala on each palm, with petals spreading out to the fingers and a band around the wrist. The mandala is symmetrical by nature, so the design looks balanced from every angle, and it photographs beautifully with the palms facing forward. It suits brides and bridesmaids alike, and it is the easiest dense design to sit through — center first, then petals, then fingers. Allow two hours per hand.
 
 ### 16. Rose Garden Full Hand
 
@@ -229,12 +230,12 @@ A jaali lattice — a floral net — across the back of the hand, with the palm 
 ### 19. Sunflower Full Hand
 
 <figure class="design-photo">
-  <img src="/images/mehndi-full-hand/19-sunflower.webp" alt="Bold sunflower mehndi in the centre of each palm with leaves trailing to the fingers" width="1000" height="1500" loading="lazy" srcset="/images/mehndi-full-hand/19-sunflower-520.webp 520w, /images/mehndi-full-hand/19-sunflower.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/mehndi-full-hand/19-sunflower.webp" data-pin-description="Sunflower Full Hand — one bold bloom per palm." data-pin-url="https://coutureblush.com/articles/mehndi-designs-of-full-hand/" />
+  <img src="/images/mehndi-full-hand/19-sunflower.webp" alt="Bold sunflower mehndi in the center of each palm with leaves trailing to the fingers" width="1000" height="1500" loading="lazy" srcset="/images/mehndi-full-hand/19-sunflower-520.webp 520w, /images/mehndi-full-hand/19-sunflower.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/mehndi-full-hand/19-sunflower.webp" data-pin-description="Sunflower Full Hand — one bold bloom per palm." data-pin-url="https://coutureblush.com/articles/mehndi-designs-of-full-hand/" />
   <figcaption>Sunflower Full Hand — one bold bloom per palm.</figcaption>
   <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fmehndi-designs-of-full-hand%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fmehndi-full-hand%2F19-sunflower.webp&description=Sunflower%20Full%20Hand%20%E2%80%94%20one%20bold%20bloom%20per%20palm.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Sunflower Full Hand to Pinterest">Save</a>
 </figure>
 
-A bold sunflower in the centre of each palm, with petals radiating out and leaves trailing to the fingers. The sunflower is cheerful and unmistakable — it gives the design a single bold focal point — and it suits summer weddings and outdoor parties. It takes about ninety minutes per hand. Keep the sunflower large — a small one gets lost. The stain is dark in the centre and lighter at the petal tips.
+A bold sunflower in the center of each palm, with petals radiating out and leaves trailing to the fingers. The sunflower is cheerful and unmistakable — it gives the design a single bold focal point — and it suits summer weddings and outdoor parties. It takes about ninety minutes per hand. Keep the sunflower large — a small one gets lost. The stain is dark in the center and lighter at the petal tips.
 
 ### 20. Jasmine Trail Full Hand
 
@@ -254,7 +255,7 @@ A delicate jasmine vine trailing across both hands — small flower shapes in he
   <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fmehndi-designs-of-full-hand%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fmehndi-full-hand%2F21-mandala-paisley.webp&description=Mandala%20and%20Paisley%20Mix%20%E2%80%94%20one%20classic%20on%20each%20side%20of%20the%20hand.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Mandala and Paisley Mix to Pinterest">Save</a>
 </figure>
 
-Mandala palms with paisley backs — the two classic motifs, one on each side of the hand. The mandala gives the palm a centre, the paisley gives the back movement, and together they cover the hand completely without repeating a single motif. It suits brides who cannot choose between the two styles. It takes two to three hours per hand, because both sides are dense. Check both hands match.
+Mandala palms with paisley backs — the two classic motifs, one on each side of the hand. The mandala gives the palm a center, the paisley gives the back movement, and together they cover the hand completely without repeating a single motif. It suits brides who cannot choose between the two styles. It takes two to three hours per hand, because both sides are dense. Check both hands match.
 
 ## Simple and Modern Full Hand Mehndi
 
@@ -288,7 +289,7 @@ An easy, uncluttered pattern a beginner can follow — simple flowers, dots and 
   <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fmehndi-designs-of-full-hand%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fmehndi-full-hand%2F24-geometric.webp&description=Modern%20Geometric%20Full%20Hand%20%E2%80%94%20triangles%20and%20chevrons%2C%20nothing%20traditional.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Modern Geometric Full Hand to Pinterest">Save</a>
 </figure>
 
-Geometric lines and triangles — chevrons, diamonds and straight bands — across the whole hand. It is the most modern design here, and it suits brides who want something that looks nothing like traditional mehndi. The geometry needs to be precise — a crooked triangle stands out. It takes about ninety minutes per hand. It pairs well with modern jewellery and a minimalist outfit.
+Geometric lines and triangles — chevrons, diamonds and straight bands — across the whole hand. It is the most modern design here, and it suits brides who want something that looks nothing like traditional mehndi. The geometry needs to be precise — a crooked triangle stands out. It takes about ninety minutes per hand. It pairs well with modern jewelry and a minimalist outfit.
 
 ### 25. Full Hand with Negative Space
 
@@ -324,13 +325,13 @@ A fast, pretty pattern for a party evening — a floral vine, small flowers and 
 
 Before applying, wash the hands with soap and dry them fully — no lotion, no oil, no cream, because anything greasy stops the stain from taking. Do the mehndi in a cool room: sweating under the paste blurs the lines. Keep the hands still, and do not touch the wet paste.
 
-After applying, leave the paste on for six to eight hours, or overnight for the darkest stain. A lemon-sugar seal keeps it stuck to the skin and deepens the colour. Scrape the paste off with a blunt edge; do not wash it off with water. Keep the hands dry for the first twenty-four hours after scraping.
+After applying, leave the paste on for six to eight hours, or overnight for the darkest stain. A lemon-sugar seal keeps it stuck to the skin and deepens the color. Scrape the paste off with a blunt edge; do not wash it off with water. Keep the hands dry for the first twenty-four hours after scraping.
 
 To make the stain darker, warm the hands gently after scraping and rub in a little mustard oil or coconut oil. Avoid soap, handwash and exfoliants for the first day, and skip pools and hot baths for a few days. With this care, a full hand design stays dark for a week and visible for two to three weeks.
 
 ## Related Inspiration
 
-If you liked these full-hand designs, see our [Mehndi Designs for Back Hand: 25 Beautiful Ideas](/articles/mehndi-designs-back-hand/) for the lighter back-hand version, our [24 Wedding Earrings That Complete the Look](/articles/wedding-earrings/) for bridal jewellery to wear with them, and [28 Hairstyles for Women with Long Hair](/articles/hairstyles-for-women-long-hair/) for wedding hairstyles — or browse the rest of our [Mehndi Designs](/category/mehndi-designs/) collection.
+If you liked these full-hand designs, see our [Mehndi Designs for Back Hand: 25 Beautiful Ideas](/articles/mehndi-designs-back-hand/) for the lighter back-hand version, our [24 Wedding Earrings That Complete the Look](/articles/wedding-earrings/) for bridal jewelry to wear with them, and [28 Hairstyles for Women with Long Hair](/articles/hairstyles-for-women-long-hair/) for wedding hairstyles — or browse the rest of our [Mehndi Designs](/category/mehndi-designs/) collection.
 
 ## Frequently Asked Questions
 
@@ -340,7 +341,7 @@ One to three weeks, depending on the skin and how often the hands are washed. Th
 
 ### How do I make my mehndi darker?
 
-Leave the paste on for six to eight hours or overnight, seal it with lemon and sugar while it dries, and keep the hands dry for twenty-four hours after scraping the paste off. Warmth helps, and a little mustard oil or coconut oil rubbed in afterwards deepens the colour. Fresh, natural henna stains darker than old or chemical cones.
+Leave the paste on for six to eight hours or overnight, seal it with lemon and sugar while it dries, and keep the hands dry for twenty-four hours after scraping the paste off. Warmth helps, and a little mustard oil or coconut oil rubbed in afterwards deepens the color. Fresh, natural henna stains darker than old or chemical cones.
 
 ### How long does a full hand mehndi design take to apply?
 

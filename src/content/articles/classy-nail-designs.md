@@ -4,7 +4,7 @@ description: "25 classy nail designs that never go out of style — French tips,
 standfirst: "Some manicures date within a season; these twenty-five do not. From the softest French tips to deep burgundy, here are the elegant nail ideas worth keeping on repeat."
 category: nail-art
 pubDate: 2026-11-30
-updatedDate: 2026-12-01
+updatedDate: 2026-12-05
 image: /images/classy-nail-designs/classy-nail-designs-hero.webp
 heroAlt: "Classic French tip nails with white tips on a sheer pink base, hand resting on cream linen"
 heroPortrait: true
@@ -216,7 +216,7 @@ Nude nails with a single accent nail carrying fine gold leaf — delicate flakes
   <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https://coutureblush.com/articles/classy-nail-designs/&media=https://coutureblush.com/images/classy-nail-designs/17-thin-gold-stripe.webp&description=Thin%20Gold%20Stripe%20%E2%80%94%20a%20single%20gold%20line%20on%20nude.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Thin Gold Stripe to Pinterest">Save</a>
 </figure>
 
-One thin gold line on a nude base — vertical down the centre, or horizontal just above the tip. It reads more like jewelry than nail art, which is exactly the point. A striping brush or a piece of gold striping tape makes the line perfectly straight, and the design takes minutes. If you wear gold jewelry, this is the easiest way to make a manicure feel coordinated. Short to medium nails suit it best.
+One thin gold line on a nude base — vertical down the center, or horizontal just above the tip. It reads more like jewelry than nail art, which is exactly the point. A striping brush or a piece of gold striping tape makes the line perfectly straight, and the design takes minutes. If you wear gold jewelry, this is the easiest way to make a manicure feel coordinated. Short to medium nails suit it best.
 
 ### 18. Pearl Chrome
 

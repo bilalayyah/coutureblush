@@ -1,3 +1,7 @@
+# Sitemap alias (M-3, 2026-12-05): @astrojs/sitemap emits sitemap-index.xml only,
+# so the conventional /sitemap.xml 404s. Redirect it to the real index.
+/sitemap.xml /sitemap-index.xml 301
+
 # Retired categories (site now has 4 topics: Nail Art, Hairstyles, Mehndi Designs, Earrings & Jewelry)
 # Slash-terminated rules (original) + slash-less rules (C-02): Cloudflare Pages
 # _redirects matching is exact-path, so the slash-less form never matched the

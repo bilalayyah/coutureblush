@@ -1,17 +1,18 @@
 ---
 title: "Chrome Nails: 27 Mirror, Glazed and Metallic Designs"
-description: "27 chrome nail designs — classic mirror chrome, glazed donut and pearl finishes, coloured chrome, and chrome nail art — with how to choose the right chrome finish and how to do chrome nails at home."
-standfirst: "Chrome nails turn a manicure into a mirror — twenty-seven of them here, from classic silver and gold mirror chrome to glazed donut, pearl, coloured chrome and chrome nail art, with honest guidance on which finish suits your nails, your skin tone, and your day."
+description: 27 chrome nail designs — mirror chrome, glazed donut and pearl finishes and chrome nail art, with how to choose the right finish and do it at home.
+standfirst: "Chrome nails turn a manicure into a mirror — twenty-seven of them here, from classic silver and gold mirror chrome to glazed donut, pearl, colored chrome and chrome nail art, with honest guidance on which finish suits your nails, your skin tone, and your day."
 heroAlt: "Close-up of long almond nails with a silver mirror chrome manicure and one rose gold chrome accent nail, cream linen background"
 category: nail-art
 pubDate: 2026-12-03T09:00:00+04:00
+updatedDate: 2026-12-05
 image: /images/chrome-nail-designs/chrome-nail-designs-hero.webp
 heroPortrait: true
 tags: ["chrome nails", "chrome nail polish", "chrome nail lacquer", "mirror chrome nails", "glazed donut nails"]
 ---
 
 
-Chrome nails are the manicure that looks like liquid metal: a chrome powder rubbed over gel polish until the nail shines like a mirror. The look started with silver and gold mirror finishes, then grew into glazed donut nails, pearl chrome, and every colour of the rainbow — and this list has twenty-seven of them, each with its own photograph and guidance on shape, length, and occasion, with salon and at-home guidance.
+Chrome nails are the manicure that looks like liquid metal: a chrome powder rubbed over gel polish until the nail shines like a mirror. The look started with silver and gold mirror finishes, then grew into glazed donut nails, pearl chrome, and every color of the rainbow — and this list has twenty-seven of them, each with its own photograph and guidance on shape, length, and occasion, with salon and at-home guidance.
 
 A note on the photos: the images in this gallery are AI-generated inspiration photos, made to show each chrome nail design clearly. They are not photographs of real clients or real nails.
 
@@ -20,7 +21,7 @@ A note on the photos: the images in this gallery are AI-generated inspiration ph
 - [What Are Chrome Nails?](#what-are-chrome-nails)
 - [Classic Mirror Chrome](#classic-mirror-chrome)
 - [Glazed & Pearl Chrome](#glazed-pearl-chrome)
-- [Coloured Chrome](#coloured-chrome)
+- [Colored Chrome](#colored-chrome)
 - [Chrome Art & Accents](#chrome-art-accents)
 - [How to Choose the Right Chrome Nails](#how-to-choose-the-right-chrome-nails)
 - [Chrome Nail Care Tips](#chrome-nail-care-tips)
@@ -28,9 +29,9 @@ A note on the photos: the images in this gallery are AI-generated inspiration ph
 
 ## What Are Chrome Nails?
 
-Chrome nails are made with a fine metallic powder, rubbed over a cured gel top coat until the nail becomes a mirror. The powder goes over a no-wipe top coat, then is sealed so the shine lasts. The base colour underneath changes the result: black gives the deepest mirror, white the brightest glaze, and a coloured base a coloured chrome.
+Chrome nails are made with a fine metallic powder, rubbed over a cured gel top coat until the nail becomes a mirror. The powder goes over a no-wipe top coat, then is sealed so the shine lasts. The base color underneath changes the result: black gives the deepest mirror, white the brightest glaze, and a colored base a colored chrome.
 
-There are three families of chrome. Mirror chrome is the full metallic shine — silver, gold, rose gold, and gunmetal. Glazed and pearl chrome is the soft version, glowing rather than mirroring. Coloured chrome takes the mirror into pink, blue, green, purple, black, red, and holographic. This list covers all three, plus chrome nail art.
+There are three families of chrome. Mirror chrome is the full metallic shine — silver, gold, rose gold, and gunmetal. Glazed and pearl chrome is the soft version, glowing rather than mirroring. Colored chrome takes the mirror into pink, blue, green, purple, black, red, and holographic. This list covers all three, plus chrome nail art.
 
 ## Classic Mirror Chrome
 
@@ -54,7 +55,7 @@ Classic silver mirror chrome is where the whole chrome trend began: a flawless s
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fchrome-nail-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fchrome-nail-designs%2F02-gold-mirror-chrome.webp&description=Gold%20Mirror%20Chrome%20%E2%80%94%20warm%2C%20molten%20gold%20with%20a%20full%20mirror%20shine.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Gold Mirror Chrome to Pinterest">Save</a>
 </figure>
 
-Gold mirror chrome is silver chrome's warmer sister: a rich, molten gold like liquid metal poured over the nail. It suits long oval nails and warm skin tones, and it is made for weddings and festive evenings, where gold jewellery completes the look. A black or dark brown base deepens the colour. At home, rub the chrome powder over a cured no-wipe top coat with a silicone tool until the shine is even, then seal it well.
+Gold mirror chrome is silver chrome's warmer sister: a rich, molten gold like liquid metal poured over the nail. It suits long oval nails and warm skin tones, and it is made for weddings and festive evenings, where gold jewelry completes the look. A black or dark brown base deepens the color. At home, rub the chrome powder over a cured no-wipe top coat with a silicone tool until the shine is even, then seal it well.
 
 ### 3. Rose Gold Mirror Chrome
 
@@ -64,7 +65,7 @@ Gold mirror chrome is silver chrome's warmer sister: a rich, molten gold like li
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fchrome-nail-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fchrome-nail-designs%2F03-rose-gold-mirror-chrome.webp&description=Rose%20Gold%20Mirror%20Chrome%20%E2%80%94%20soft%20blush%20pink%20with%20a%20warm%20metallic%20glow.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Rose Gold Mirror Chrome to Pinterest">Save</a>
 </figure>
 
-Rose gold mirror chrome is the softest mirror finish: a blush pink with a warm metallic glow that suits almost every skin tone. It looks best on medium-length square nails, and it is the right choice for bridesmaids, spring weddings, and everyday glamour. It pairs with rose gold jewellery. In a salon, the powder goes over a nude or pale pink base; at home, pale pink keeps the rose tone soft rather than brassy.
+Rose gold mirror chrome is the softest mirror finish: a blush pink with a warm metallic glow that suits almost every skin tone. It looks best on medium-length square nails, and it is the right choice for bridesmaids, spring weddings, and everyday glamour. It pairs with rose gold jewelry. In a salon, the powder goes over a nude or pale pink base; at home, pale pink keeps the rose tone soft rather than brassy.
 
 ### 4. Gunmetal Mirror Chrome
 
@@ -74,7 +75,7 @@ Rose gold mirror chrome is the softest mirror finish: a blush pink with a warm m
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fchrome-nail-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fchrome-nail-designs%2F04-gunmetal-mirror-chrome.webp&description=Gunmetal%20Mirror%20Chrome%20%E2%80%94%20smoky%20graphite%20with%20a%20deep%20metallic%20gleam.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Gunmetal Mirror Chrome to Pinterest">Save</a>
 </figure>
 
-Gunmetal mirror chrome is the moody mirror: dark smoky graphite, almost black in low light and silver in bright light. It suits long coffin nails best, and it is made for winter evenings, concerts, and edgy outfits. A black gel base under the powder gives it depth. At home, use a dark chrome powder and rub it in firmly; a light hand leaves patchy grey. Seal it with a glossy top coat.
+Gunmetal mirror chrome is the moody mirror: dark smoky graphite, almost black in low light and silver in bright light. It suits long coffin nails best, and it is made for winter evenings, concerts, and edgy outfits. A black gel base under the powder gives it depth. At home, use a dark chrome powder and rub it in firmly; a light hand leaves patchy gray. Seal it with a glossy top coat.
 
 ### 5. Mirror Chrome on Almond Nails
 
@@ -138,17 +139,17 @@ Pearl chrome is the most luminous finish here: a white pearl base with a soft ra
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fchrome-nail-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fchrome-nail-designs%2F10-vanilla-glaze-chrome.webp&description=Vanilla%20Glaze%20Chrome%20%E2%80%94%20warm%20ivory%20with%20a%20gentle%20golden%20glow.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Vanilla Glaze Chrome to Pinterest">Save</a>
 </figure>
 
-Vanilla glaze chrome is glazed donut nails with warmth: creamy ivory with a soft golden chrome glow. It suits long almond nails and warm skin tones, and it is the right choice for autumn weddings, where its warmth flatters cream and gold. The ivory base must be even: patchy colour shows through the glaze. At home, use two thin coats of creamy ivory polish, then champagne or gold chrome powder rubbed very lightly so the glow stays soft, not metallic.
+Vanilla glaze chrome is glazed donut nails with warmth: creamy ivory with a soft golden chrome glow. It suits long almond nails and warm skin tones, and it is the right choice for autumn weddings, where its warmth flatters cream and gold. The ivory base must be even: patchy color shows through the glaze. At home, use two thin coats of creamy ivory polish, then champagne or gold chrome powder rubbed very lightly so the glow stays soft, not metallic.
 
 ### 11. Iridescent Pearl Chrome
 
 <figure class="design-photo">
- <img src="/images/chrome-nail-designs/11-iridescent-pearl-chrome.webp" alt="Iridescent pearl chrome nails shifting between pink, lilac and pale blue" width="1000" height="1500" loading="lazy" srcset="/images/chrome-nail-designs/11-iridescent-pearl-chrome-520.webp 520w, /images/chrome-nail-designs/11-iridescent-pearl-chrome.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/chrome-nail-designs/11-iridescent-pearl-chrome.webp" data-pin-description="Iridescent Pearl Chrome — opal-like colour that shifts in the light." data-pin-url="https://coutureblush.com/articles/chrome-nail-designs/" />
- <figcaption>Iridescent Pearl Chrome — opal-like colour that shifts in the light.</figcaption>
+ <img src="/images/chrome-nail-designs/11-iridescent-pearl-chrome.webp" alt="Iridescent pearl chrome nails shifting between pink, lilac and pale blue" width="1000" height="1500" loading="lazy" srcset="/images/chrome-nail-designs/11-iridescent-pearl-chrome-520.webp 520w, /images/chrome-nail-designs/11-iridescent-pearl-chrome.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/chrome-nail-designs/11-iridescent-pearl-chrome.webp" data-pin-description="Iridescent Pearl Chrome — opal-like color that shifts in the light." data-pin-url="https://coutureblush.com/articles/chrome-nail-designs/" />
+ <figcaption>Iridescent Pearl Chrome — opal-like color that shifts in the light.</figcaption>
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fchrome-nail-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fchrome-nail-designs%2F11-iridescent-pearl-chrome.webp&description=Iridescent%20Pearl%20Chrome%20%E2%80%94%20opal-like%20colour%20that%20shifts%20in%20the%20light.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Iridescent Pearl Chrome to Pinterest">Save</a>
 </figure>
 
-Iridescent pearl chrome is the most magical finish here: an opal-like surface that shifts between pink, lilac, and pale blue as the light changes. It suits medium coffin nails, where the flat surface shows the colour shift best, and it is made for spring and festivals. A white base gives the brightest shift; pale pink warms it. In a salon, ask for an iridescent or unicorn chrome powder over white; at home, the same powder over white gives the full opal effect.
+Iridescent pearl chrome is the most magical finish here: an opal-like surface that shifts between pink, lilac, and pale blue as the light changes. It suits medium coffin nails, where the flat surface shows the color shift best, and it is made for spring and festivals. A white base gives the brightest shift; pale pink warms it. In a salon, ask for an iridescent or unicorn chrome powder over white; at home, the same powder over white gives the full opal effect.
 
 ### 12. Glazed French Chrome
 
@@ -168,7 +169,7 @@ Glazed French chrome is the French manicure, updated: a sheer nude pink base wit
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fchrome-nail-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fchrome-nail-designs%2F13-milky-white-chrome.webp&description=Milky%20White%20Chrome%20%E2%80%94%20soft%20opaque%20white%20with%20a%20quiet%20silver%20sheen.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Milky White Chrome to Pinterest">Save</a>
 </figure>
 
-Milky white chrome is the quietest chrome here: a soft opaque white with a gentle silver sheen, rather than a full mirror. It suits short oval nails and clean, minimal outfits, and it is the right choice for anyone who finds mirror chrome too bold. It looks beautiful with silver jewellery and white or cream. The base is a milky white gel — two thin coats for even opacity — with a light dusting of silver chrome powder, sealed with a glossy top coat.
+Milky white chrome is the quietest chrome here: a soft opaque white with a gentle silver sheen, rather than a full mirror. It suits short oval nails and clean, minimal outfits, and it is the right choice for anyone who finds mirror chrome too bold. It looks beautiful with silver jewelry and white or cream. The base is a milky white gel — two thin coats for even opacity — with a light dusting of silver chrome powder, sealed with a glossy top coat.
 
 ### 14. Champagne Glaze Chrome
 
@@ -178,11 +179,11 @@ Milky white chrome is the quietest chrome here: a soft opaque white with a gentl
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fchrome-nail-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fchrome-nail-designs%2F14-champagne-glaze-chrome.webp&description=Champagne%20Glaze%20Chrome%20%E2%80%94%20golden%20champagne%20warmth%20over%20a%20nude%20base.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Champagne Glaze Chrome to Pinterest">Save</a>
 </figure>
 
-Champagne glaze chrome is the celebration finish: golden-champagne shimmer over a nude base, warm and sparkling. It suits long almond nails and pairs with gold jewellery and champagne dresses. A nude base keeps it elegant; a white base makes it brighter. In a salon, ask for champagne chrome powder over a nude base, rubbed lightly so the shimmer stays soft. At home, a champagne powder over nude polish gives the same glow — finish with a glossy top coat.
+Champagne glaze chrome is the celebration finish: golden-champagne shimmer over a nude base, warm and sparkling. It suits long almond nails and pairs with gold jewelry and champagne dresses. A nude base keeps it elegant; a white base makes it brighter. In a salon, ask for champagne chrome powder over a nude base, rubbed lightly so the shimmer stays soft. At home, a champagne powder over nude polish gives the same glow — finish with a glossy top coat.
 
-## Coloured Chrome
+## Colored Chrome
 
-Coloured chrome takes the mirror into colour: pink, blue, green, purple, black, red, and holographic. Seven finishes, each one changing with the base colour underneath.
+Colored chrome takes the mirror into color: pink, blue, green, purple, black, red, and holographic. Seven finishes, each one changing with the base color underneath.
 
 ### 15. Pink Chrome Nails
 
@@ -192,7 +193,7 @@ Coloured chrome takes the mirror into colour: pink, blue, green, purple, black, 
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fchrome-nail-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fchrome-nail-designs%2F15-pink-chrome-nails.webp&description=Pink%20Chrome%20Nails%20%E2%80%94%20vivid%20bubblegum%20pink%20with%20a%20full%20mirror%20shine.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Pink Chrome Nails to Pinterest">Save</a>
 </figure>
 
-Pink chrome is the fun one: a vivid bubblegum pink with a full mirror shine, bright enough to be the outfit. It suits medium coffin nails and looks best in spring and summer, with white or denim. It is the most playful chrome here, and the easiest coloured chrome to wear — pink flatters every skin tone. A pink or black base changes the result — pink gives a bright bubblegum, black a deeper hot pink. At home, a pink chrome powder over a pink base is the simplest route to full mirror pink.
+Pink chrome is the fun one: a vivid bubblegum pink with a full mirror shine, bright enough to be the outfit. It suits medium coffin nails and looks best in spring and summer, with white or denim. It is the most playful chrome here, and the easiest colored chrome to wear — pink flatters every skin tone. A pink or black base changes the result — pink gives a bright bubblegum, black a deeper hot pink. At home, a pink chrome powder over a pink base is the simplest route to full mirror pink.
 
 ### 16. Blue Chrome Nails
 
@@ -202,7 +203,7 @@ Pink chrome is the fun one: a vivid bubblegum pink with a full mirror shine, bri
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fchrome-nail-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fchrome-nail-designs%2F16-blue-chrome-nails.webp&description=Blue%20Chrome%20Nails%20%E2%80%94%20cool%20sapphire%20with%20an%20icy%20metallic%20shine.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Blue Chrome Nails to Pinterest">Save</a>
 </figure>
 
-Blue chrome is the coolest coloured chrome: an icy sapphire with a metallic shine like frozen metal. It suits long almond nails and cool skin tones, and it is made for winter evenings, where the blue reads as jewellery rather than polish. A dark navy base deepens the sapphire; a lighter blue base brightens it. In a salon, ask for a blue chrome powder over black; at home, the same combination gives the deepest, most even blue.
+Blue chrome is the coolest colored chrome: an icy sapphire with a metallic shine like frozen metal. It suits long almond nails and cool skin tones, and it is made for winter evenings, where the blue reads as jewelry rather than polish. A dark navy base deepens the sapphire; a lighter blue base brightens it. In a salon, ask for a blue chrome powder over black; at home, the same combination gives the deepest, most even blue.
 
 ### 17. Green Chrome Nails
 
@@ -222,7 +223,7 @@ Green chrome is the jewel-tone chrome: a rich emerald with a metallic glow like 
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fchrome-nail-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fchrome-nail-designs%2F18-purple-chrome-nails.webp&description=Purple%20Chrome%20Nails%20%E2%80%94%20glossy%20violet%20with%20a%20lavender%20metallic%20shine.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Purple Chrome Nails to Pinterest">Save</a>
 </figure>
 
-Purple chrome is the dreamiest coloured chrome: a glossy violet with a lavender metallic shine that shifts between purple and pink in the light. It suits long coffin nails and cool skin tones, and it is the right choice for spring evenings and parties. A black base deepens the violet; purple keeps it brighter and softer. In a salon, the powder goes over a dark base for the richest colour; at home, purple chrome powder over black gives the same depth.
+Purple chrome is the dreamiest colored chrome: a glossy violet with a lavender metallic shine that shifts between purple and pink in the light. It suits long coffin nails and cool skin tones, and it is the right choice for spring evenings and parties. A black base deepens the violet; purple keeps it brighter and softer. In a salon, the powder goes over a dark base for the richest color; at home, purple chrome powder over black gives the same depth.
 
 ### 19. Black Chrome Nails
 
@@ -232,7 +233,7 @@ Purple chrome is the dreamiest coloured chrome: a glossy violet with a lavender 
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fchrome-nail-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fchrome-nail-designs%2F19-black-chrome-nails.webp&description=Black%20Chrome%20Nails%20%E2%80%94%20glossy%20black%20with%20a%20mirror-bright%20gleam.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Black Chrome Nails to Pinterest">Save</a>
 </figure>
 
-Black chrome is the most dramatic coloured chrome: a glossy black with a mirror-bright gleam, silver in bright light, deep black in shadow. It suits medium stiletto nails, and it is made for evenings, concerts, and all-black outfits. It is also the most forgiving dark manicure — the chrome shine hides small imperfections that plain black polish shows. A black gel base with silver or gunmetal chrome powder gives the finish — rub the powder in well and seal with a high-gloss top coat.
+Black chrome is the most dramatic colored chrome: a glossy black with a mirror-bright gleam, silver in bright light, deep black in shadow. It suits medium stiletto nails, and it is made for evenings, concerts, and all-black outfits. It is also the most forgiving dark manicure — the chrome shine hides small imperfections that plain black polish shows. A black gel base with silver or gunmetal chrome powder gives the finish — rub the powder in well and seal with a high-gloss top coat.
 
 ### 20. Red Chrome Nails
 
@@ -242,7 +243,7 @@ Black chrome is the most dramatic coloured chrome: a glossy black with a mirror-
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fchrome-nail-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fchrome-nail-designs%2F20-red-chrome-nails.webp&description=Red%20Chrome%20Nails%20%E2%80%94%20bold%20crimson%20with%20a%20fiery%20metallic%20shine.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Red Chrome Nails to Pinterest">Save</a>
 </figure>
 
-Red chrome is the boldest coloured chrome: a crimson red with a fiery metallic shine that turns the classic red manicure electric. It suits long almond nails and looks stunning with black or gold outfits, and it is made for date nights and parties. A red or black base changes the result — red gives a bright crimson, black a deeper wine red. In a salon, ask for a red chrome powder over a red base; at home, the same combination gives the brightest, most even red.
+Red chrome is the boldest colored chrome: a crimson red with a fiery metallic shine that turns the classic red manicure electric. It suits long almond nails and looks stunning with black or gold outfits, and it is made for date nights and parties. A red or black base changes the result — red gives a bright crimson, black a deeper wine red. In a salon, ask for a red chrome powder over a red base; at home, the same combination gives the brightest, most even red.
 
 ### 21. Holographic Chrome Nails
 
@@ -276,7 +277,7 @@ Chrome French tips are the most wearable chrome art: a sheer nude base with cris
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fchrome-nail-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fchrome-nail-designs%2F23-chrome-ombre-nails.webp&description=Chrome%20Ombre%20Nails%20%E2%80%94%20soft%20pink%20melting%20into%20silver%20chrome%20at%20the%20tips.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Chrome Ombre Nails to Pinterest">Save</a>
 </figure>
 
-Chrome ombre melts colour into chrome: a soft pink base fading into silver mirror chrome at the tips, so the nail changes from soft to metallic along its length. It suits long coffin nails, where the length gives the fade room, and it is made for weddings and proms. The fade is the hard part — in a salon, the powder is rubbed in heaviest at the tip and feathered toward the cuticle. At home, use a sponge to blend the chrome powder upward, then seal it.
+Chrome ombre melts color into chrome: a soft pink base fading into silver mirror chrome at the tips, so the nail changes from soft to metallic along its length. It suits long coffin nails, where the length gives the fade room, and it is made for weddings and proms. The fade is the hard part — in a salon, the powder is rubbed in heaviest at the tip and feathered toward the cuticle. At home, use a sponge to blend the chrome powder upward, then seal it.
 
 ### 24. Chrome Swirl Nails
 
@@ -301,12 +302,12 @@ Chrome flames are the boldest nail art here: silver and gold mirror flames risin
 ### 26. Chrome Aura Nails
 
 <figure class="design-photo">
- <img src="/images/chrome-nail-designs/26-chrome-aura-nails.webp" alt="Chrome aura nails, soft lilac centre glowing into a silver chrome halo" width="1000" height="1500" loading="lazy" srcset="/images/chrome-nail-designs/26-chrome-aura-nails-520.webp 520w, /images/chrome-nail-designs/26-chrome-aura-nails.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/chrome-nail-designs/26-chrome-aura-nails.webp" data-pin-description="Chrome Aura Nails — a soft lilac glow ringed with silver chrome." data-pin-url="https://coutureblush.com/articles/chrome-nail-designs/" />
+ <img src="/images/chrome-nail-designs/26-chrome-aura-nails.webp" alt="Chrome aura nails, soft lilac center glowing into a silver chrome halo" width="1000" height="1500" loading="lazy" srcset="/images/chrome-nail-designs/26-chrome-aura-nails-520.webp 520w, /images/chrome-nail-designs/26-chrome-aura-nails.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/chrome-nail-designs/26-chrome-aura-nails.webp" data-pin-description="Chrome Aura Nails — a soft lilac glow ringed with silver chrome." data-pin-url="https://coutureblush.com/articles/chrome-nail-designs/" />
  <figcaption>Chrome Aura Nails — a soft lilac glow ringed with silver chrome.</figcaption>
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fchrome-nail-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fchrome-nail-designs%2F26-chrome-aura-nails.webp&description=Chrome%20Aura%20Nails%20%E2%80%94%20a%20soft%20lilac%20glow%20ringed%20with%20silver%20chrome.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Chrome Aura Nails to Pinterest">Save</a>
 </figure>
 
-Chrome aura nails are the softest nail art here: a lilac glow in the centre of each nail, ringed with a silver chrome halo. It suits medium oval nails and looks beautiful in spring, with pastel clothes. The glow is built with a sponge: lilac polish dabbed in the centre, then a light dusting of chrome powder at the edges. In a salon, ask for an aura base with a chrome halo; at home, a makeup sponge gives the softest blend. Seal with a glossy top coat so the halo shines.
+Chrome aura nails are the softest nail art here: a lilac glow in the center of each nail, ringed with a silver chrome halo. It suits medium oval nails and looks beautiful in spring, with pastel clothes. The glow is built with a sponge: lilac polish dabbed in the center, then a light dusting of chrome powder at the edges. In a salon, ask for an aura base with a chrome halo; at home, a makeup sponge gives the softest blend. Seal with a glossy top coat so the halo shines.
 
 ### 27. Chrome Star Nails
 
@@ -342,7 +343,7 @@ If you liked these chrome nails, see our [Classy Nail Designs](/articles/classy-
 
 ### How do you do chrome nails at home?
 
-Apply a gel base colour, cure it, then apply a no-wipe top coat and cure that too. Rub chrome powder over the cured top coat with a silicone tool until the nail shines like a mirror, dust off the excess, and seal with two thin layers of top coat. A UV or LED lamp is needed for the gel steps.
+Apply a gel base color, cure it, then apply a no-wipe top coat and cure that too. Rub chrome powder over the cured top coat with a silicone tool until the nail shines like a mirror, dust off the excess, and seal with two thin layers of top coat. A UV or LED lamp is needed for the gel steps.
 
 ### How long do chrome nails last?
 
@@ -354,14 +355,14 @@ No more than any gel manicure. The powder itself is harmless — the risk is in 
 
 ### What is the difference between chrome nails and glazed donut nails?
 
-Glazed donut nails are a type of chrome nail — the soft version. Classic chrome is a full mirror shine, while glazed donut nails use a milky white base with a light pearl chrome powder, so the finish glows rather than mirrors. The same technique makes both; only the base colour and the amount of powder change.
+Glazed donut nails are a type of chrome nail — the soft version. Classic chrome is a full mirror shine, while glazed donut nails use a milky white base with a light pearl chrome powder, so the finish glows rather than mirrors. The same technique makes both; only the base color and the amount of powder change.
 
 ### Can you get chrome nails on short nails?
 
 Yes — short mirror chrome is one of the designs in this list. The mirror finish makes short nails look longer, and short nails are more practical for everyday life. The powder works the same on short nails; use a small applicator and wipe the excess from the skin before sealing.
 
-### What colours work best for chrome nails?
+### What colors work best for chrome nails?
 
-Silver, gold, and rose gold are the classic chrome colours and suit everyone. For coloured chrome, the base colour matters as much as the powder: black gives the deepest colour, while a matching coloured base gives a brighter result. Pink, blue, green, purple, black, red, and holographic all work — pick by your skin tone and your outfit.
+Silver, gold, and rose gold are the classic chrome colors and suit everyone. For colored chrome, the base color matters as much as the powder: black gives the deepest color, while a matching colored base gives a brighter result. Pink, blue, green, purple, black, red, and holographic all work — pick by your skin tone and your outfit.
 
-Chrome nails prove a manicure can be jewellery: a mirror, a glaze, or a colour that catches the light — twenty-seven ways to wear it.
+Chrome nails prove a manicure can be jewelry: a mirror, a glaze, or a color that catches the light — twenty-seven ways to wear it.

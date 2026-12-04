@@ -278,6 +278,8 @@ footer.site nav a {
 }
 footer.site nav a:hover { color: var(--sage-dark); }
 footer.site .fine { margin-top: 14px; font-size: 12.5px; color: var(--ink-soft); }
+/* Cookie Settings is a real <button> (L-4, was href="#" link); keep it looking like footer text. */
+footer.site .fine button { background: none; border: none; padding: 0; font: inherit; color: inherit; text-decoration: underline; cursor: pointer; }
 
 /* ---------- contact form ---------- */
 .notice { background: #eef5ec; border: 1px solid var(--sage); color: var(--sage-dark); padding: 14px 18px; margin: 0 0 20px; font-weight: 400; text-align: center; }
