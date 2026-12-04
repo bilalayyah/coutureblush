@@ -103,6 +103,8 @@ const searchIndex = [
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://pagead2.googlesyndication.com" />
+    <link rel="preconnect" href="https://www.googletagmanager.com" />
+    <link rel="dns-prefetch" href="https://www.google-analytics.com" />
     <link rel="dns-prefetch" href="https://googlesyndication.com" />
     {preloadImage && <link rel="preload" as="image" href={preloadImage} fetchpriority="high" />}
     <link
@@ -185,7 +187,7 @@ const searchIndex = [
       </nav>
       <p class="fine">CoutureBlush — fashion &amp; beauty blog &middot; coutureblush.com</p>
       <p class="fine">&copy; 2026 CoutureBlush. All rights reserved.</p>
-      <p class="fine"><a href="#" id="cookieSettings">Cookie Settings</a></p>
+      <p class="fine"><button type="button" id="cookieSettings">Cookie Settings</button></p>
     </footer>
 
     <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent" hidden>

@@ -3,7 +3,7 @@ title: "French Tip Nails: 25 Designs, Ideas and How to Do Them"
 description: "25 French tip nail designs — classic white, pink, red, blue and glitter tips, plus how to do French tips at home. Ideas for short, almond and square nails."
 category: nail-art
 pubDate: 2026-12-01
-updatedDate: 2026-12-01
+updatedDate: 2026-12-05
 standfirst: "One simple idea, twenty-five ways to wear it — from the classic white tip to black, chrome, and ombre, with shape and at-home guidance for every design."
 heroAlt: "Two hands with almond-shaped French tip nails, sheer pink bases and crisp white tips, resting on cream fabric"
 image: /images/french-tip-nails/french-tip-nails-hero.webp
@@ -183,7 +183,7 @@ Two parallel white lines — one at the edge, one just below it — over a nude 
   <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https://coutureblush.com/articles/french-tip-nails/&media=https://coutureblush.com/images/french-tip-nails/14-v-shaped-french-tip.webp&description=V-Shaped%20French%20Tip%20%E2%80%94%20white%20tips%20cut%20in%20a%20sharp%20V.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save V-Shaped French Tip to Pinterest">Save</a>
 </figure>
 
-White tips cut in a sharp V — a chevron — instead of a curve, on almond nails. The point draws the eye toward the fingertip, making the nail look longer, and the straight edges feel modern and precise. An elegant choice for long nails, and for anyone who finds the classic smile line too soft. Ask for the V to meet at the centre of the tip; at home, two strips of tape make the angle.
+White tips cut in a sharp V — a chevron — instead of a curve, on almond nails. The point draws the eye toward the fingertip, making the nail look longer, and the straight edges feel modern and precise. An elegant choice for long nails, and for anyone who finds the classic smile line too soft. Ask for the V to meet at the center of the tip; at home, two strips of tape make the angle.
 
 ### 15. Diagonal French Tip
 

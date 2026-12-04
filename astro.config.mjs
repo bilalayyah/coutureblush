@@ -1,6 +1,6 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
-import { readdirSync, readFileSync } from 'node:fs';
+import { readdirSync, readFileSync, statSync } from 'node:fs';
 
 // --- Sitemap data (M-01): lastmod + image entries ---------------------------
 // @astrojs/sitemap only sees page URLs, so article dates/images are parsed
@@ -20,6 +20,7 @@ try {
     const slug = file.replace(/\.md$/, '');
     const title = frontmatter.match(/^title:\s*["']?(.*?)["']?\s*$/m)?.[1]?.trim();
     const pubDate = frontmatter.match(/^pubDate:\s*(.+)$/m)?.[1]?.trim();
+    const updatedDate = frontmatter.match(/^updatedDate:\s*(.+)$/m)?.[1]?.trim();
     const hero = frontmatter.match(/^image:\s*(.+)$/m)?.[1]?.trim();
     const images = [];
     if (hero) images.push({ url: SITE + hero, title, caption: title });
@@ -27,7 +28,12 @@ try {
       images.push({ url: SITE + m[1], caption: m[2] || undefined });
     }
     articleMeta.set(slug, {
-      lastmod: pubDate ? new Date(pubDate).toISOString() : undefined,
+      // L-1: lastmod follows the revision date when an article was edited.
+      lastmod: updatedDate
+        ? new Date(updatedDate).toISOString()
+        : pubDate
+          ? new Date(pubDate).toISOString()
+          : undefined,
       images,
     });
   }
@@ -44,7 +50,31 @@ export default defineConfig({
         // Astro excludes src/pages/404.astro from the sitemap automatically.
         const slug = item.url.match(/\/articles\/([^/]+)\/?$/)?.[1];
         const meta = slug ? articleMeta.get(slug) : undefined;
-        item.lastmod = meta?.lastmod ?? new Date(FALLBACK_LASTMOD).toISOString();
+        // L-6: static pages use the real source-file mtime instead of the
+        // frozen 2026-11-30 fallback (trust pages changed Dec 1). Dynamic
+        // routes (category) use their route file's mtime.
+        let lastmod = meta?.lastmod;
+        if (!lastmod) {
+          try {
+            const pathname = new URL(item.url).pathname.replace(/^\/|\/$/g, '');
+            const candidate =
+              pathname === ''
+                ? './src/pages/index.astro'
+                : pathname.startsWith('category/')
+                  ? './src/pages/category/[slug].astro'
+                  : `./src/pages/${pathname}.astro`;
+            let file = candidate;
+            try {
+              statSync(new URL(file, import.meta.url));
+            } catch {
+              file = `./src/pages/${pathname}/index.astro`;
+            }
+            lastmod = statSync(new URL(file, import.meta.url)).mtime.toISOString();
+          } catch {
+            lastmod = new Date(FALLBACK_LASTMOD).toISOString();
+          }
+        }
+        item.lastmod = lastmod;
         // Image entries: the underlying `sitemap` library renders `img` as
         // <image:image> elements. (Verified by the local build — see report.)
         if (meta?.images?.length) item.img = meta.images;

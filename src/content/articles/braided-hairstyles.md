@@ -1,10 +1,11 @@
 ---
-title: "Braided Hairstyles: 28 Ideas from Classic French to Boho Festival Braids"
-description: "28 braided hairstyles — French and Dutch braids, braided buns and crown braids, half-up braids and boho festival braids, with how to choose the right braid for your hair."
+title: "Braided Hairstyles: 28 Classic, French & Boho Ideas"
+description: 28 braided hairstyles — French and Dutch braids, braided buns, crown braids and boho festival braids, with how to pick the right braid.
 standfirst: "Braids are the hardest-working hairstyle there is — twenty-eight of them here, from the classic French braid to boho festival braids, with honest guidance on which braid suits your hair, your face, and your day."
 heroAlt: "Woman with long dark brown hair in a braided-crown half-up hairstyle, seen from the back, cream editorial background"
 category: hairstyles
 pubDate: 2026-12-02T09:00:00+04:00
+updatedDate: 2026-12-05
 image: /images/braided-hairstyles/braided-hairstyles-hero.webp
 heroPortrait: true
 tags: ["braided hairstyles", "french braid", "crown braid", "half-up braid", "boho braids"]
@@ -48,12 +49,12 @@ The French braid starts at the crown and picks up hair as it travels down, so th
 ### 2. Dutch Braid
 
 <figure class="design-photo">
-  <img src="/images/braided-hairstyles/02-dutch-braid.webp" alt="Raised Dutch braid down the centre of long black hair" width="1000" height="1500" loading="lazy" srcset="/images/braided-hairstyles/02-dutch-braid-520.webp 520w, /images/braided-hairstyles/02-dutch-braid.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/braided-hairstyles/02-dutch-braid.webp" data-pin-description="Dutch Braid — the inside-out braid that sits proud of the head." data-pin-url="https://coutureblush.com/articles/braided-hairstyles/" />
+  <img src="/images/braided-hairstyles/02-dutch-braid.webp" alt="Raised Dutch braid down the center of long black hair" width="1000" height="1500" loading="lazy" srcset="/images/braided-hairstyles/02-dutch-braid-520.webp 520w, /images/braided-hairstyles/02-dutch-braid.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/braided-hairstyles/02-dutch-braid.webp" data-pin-description="Dutch Braid — the inside-out braid that sits proud of the head." data-pin-url="https://coutureblush.com/articles/braided-hairstyles/" />
   <figcaption>Dutch Braid — the inside-out braid that sits proud of the head.</figcaption>
   <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fbraided-hairstyles%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fbraided-hairstyles%2F02-dutch-braid.webp&description=Dutch%20Braid%20%E2%80%94%20the%20inside-out%20braid%20that%20sits%20proud%20of%20the%20head.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Dutch Braid to Pinterest">Save</a>
 </figure>
 
-A Dutch braid is a French braid turned inside out: the sections cross under instead of over, so the braid sits raised on top of the hair. The result is bolder and more defined, with a three-dimensional ridge down the centre of the head. It suits thick hair particularly well — the raised braid shows off the volume — and it photographs beautifully from the back. It takes about ten minutes and holds just as securely as a French braid.
+A Dutch braid is a French braid turned inside out: the sections cross under instead of over, so the braid sits raised on top of the hair. The result is bolder and more defined, with a three-dimensional ridge down the center of the head. It suits thick hair particularly well — the raised braid shows off the volume — and it photographs beautifully from the back. It takes about ten minutes and holds just as securely as a French braid.
 
 ### 3. Fishtail Braid
 
@@ -103,7 +104,7 @@ In a waterfall braid, strands are dropped as the braid travels across the head, 
   <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fbraided-hairstyles%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fbraided-hairstyles%2F07-box-braids.webp&description=Box%20Braids%20%E2%80%94%20neat%2C%20protective%2C%20and%20made%20to%20last%20for%20weeks.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Box Braids to Pinterest">Save</a>
 </figure>
 
-Box braids divide the hair into square sections and braid each one from root to tip, usually with extensions added for length. They are a protective style: the hair is tucked away, so it is shielded from daily handling, heat, and weather. A full set lasts two to six weeks with care — keep the scalp moisturised and wrap the braids in a silk scarf at night. They suit every face shape and work with beads, cuffs, or coloured extensions for a personal finish.
+Box braids divide the hair into square sections and braid each one from root to tip, usually with extensions added for length. They are a protective style: the hair is tucked away, so it is shielded from daily handling, heat, and weather. A full set lasts two to six weeks with care — keep the scalp moisturised and wrap the braids in a silk scarf at night. They suit every face shape and work with beads, cuffs, or colored extensions for a personal finish.
 
 ## Braided Updos
 
@@ -177,7 +178,7 @@ The braided topknot pulls all the hair into a high knot on top of the head, with
   <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fbraided-hairstyles%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fbraided-hairstyles%2F14-side-swept-braided-updo.webp&description=Side-Swept%20Braided%20Updo%20%E2%80%94%20the%20braid%20swept%20to%20one%20side%20for%20a%20soft%20finish.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Side-Swept Braided Updo to Pinterest">Save</a>
 </figure>
 
-The side-swept braided updo gathers the hair to one side and braids it into a low, loose updo that drapes over one shoulder. It is softer than a centred updo and suits weddings and evening events, where the asymmetry photographs beautifully. It suits oval and long faces particularly well, because the side sweep breaks up the length. Keep the braid loose and pull a few strands free around the face — a tight version loses the softness that makes this style work.
+The side-swept braided updo gathers the hair to one side and braids it into a low, loose updo that drapes over one shoulder. It is softer than a centered updo and suits weddings and evening events, where the asymmetry photographs beautifully. It suits oval and long faces particularly well, because the side sweep breaks up the length. Keep the braid loose and pull a few strands free around the face — a tight version loses the softness that makes this style work.
 
 ## Half-Up Braids
 
@@ -221,7 +222,7 @@ The braided half-up ponytail braids the top section of the hair and ties it back
   <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fbraided-hairstyles%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fbraided-hairstyles%2F18-double-dutch-half-up.webp&description=Double%20Dutch%20Half-Up%20%E2%80%94%20two%20raised%20braids%20on%20top%2C%20the%20rest%20worn%20loose.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Double Dutch Half-Up to Pinterest">Save</a>
 </figure>
 
-Two Dutch braids run from the front to the crown and stop there, pinned in place, while the rest of the hair falls loose below. The raised braids add height and texture at the front, which suits round faces, and the loose length keeps the look soft rather than severe. It takes about twelve minutes and suits thick hair best. Keep the braids close to the centre parting and even in size, and finish with a light-hold spray so the ends stay tidy.
+Two Dutch braids run from the front to the crown and stop there, pinned in place, while the rest of the hair falls loose below. The raised braids add height and texture at the front, which suits round faces, and the loose length keeps the look soft rather than severe. It takes about twelve minutes and suits thick hair best. Keep the braids close to the center parting and even in size, and finish with a light-hold spray so the ends stay tidy.
 
 ### 19. Braided Headband
 

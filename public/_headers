@@ -6,6 +6,13 @@
 #
 # Site CSP allow-list (mapped from what the site actually loads):
 # - Google Fonts: fonts.googleapis.com (CSS), fonts.gstatic.com (font files)
+# - GA4 (G-46NCZH2V70): www.googletagmanager.com (gtag.js), www.google-analytics.com
+#   + *.google-analytics.com (collect) — added 2026-12-05, C-1: the Dec 1 CSP
+#   had no Google tag hosts, so gtag.js was blocked on every page and GA4
+#   collected zero data. Also *.adtrafficquality.google (AdSense sodar:
+#   ep1 for connect, ep2/sodar2.js for script — needs connect-src AND
+#   script-src AND frame-src, CMP Dec 2 lesson) and
+#   static.cloudflareinsights.com (Cloudflare Insights beacon script).
 # - AdSense: pagead2.googlesyndication.com, googleads.g.doubleclick.net,
 #   tpc.googlesyndication.com, *.googlesyndication.com (script + ad iframes)
 # - Inline <script>/<style> blocks: 'unsafe-inline' (static build, no nonces)
@@ -19,7 +26,7 @@
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.googlesyndication.com https://unpkg.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src 'self' https://fonts.gstatic.com https://unpkg.com; img-src 'self' data: https:; connect-src 'self' https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://*.googlesyndication.com https://coutureblush-decap-auth.bilalayyah.workers.dev https://api.github.com https://unpkg.com; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.googlesyndication.com; form-action 'self' https://formsubmit.co; frame-ancestors 'none'; base-uri 'self'; object-src 'none'
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.googlesyndication.com https://*.adtrafficquality.google https://www.googletagmanager.com https://www.google-analytics.com https://static.cloudflareinsights.com https://unpkg.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src 'self' https://fonts.gstatic.com https://unpkg.com; img-src 'self' data: https:; connect-src 'self' https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://*.googlesyndication.com https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://*.adtrafficquality.google https://static.cloudflareinsights.com https://coutureblush-decap-auth.bilalayyah.workers.dev https://api.github.com https://unpkg.com; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.googlesyndication.com https://*.adtrafficquality.google https://www.google.com; form-action 'self' https://formsubmit.co; frame-ancestors 'none'; base-uri 'self'; object-src 'none'
 
 # NOTE (2026-12-01): this is ONE unified CSP on purpose. Cloudflare Pages
 # applies EVERY _headers rule whose path matches, and browsers enforce the

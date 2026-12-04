@@ -5,6 +5,7 @@ standfirst: "Simple mehndi is the best place to start with henna — twenty-nine
 heroAlt: "Fair-skinned hand with a delicate minimal henna design of tiny scattered flowers and dots, nude nails, white lace sleeve and baby's breath in soft sunlight"
 category: mehndi-designs
 pubDate: 2026-12-03T16:00:00+04:00
+updatedDate: 2026-12-05
 image: /images/simple-mehndi-designs/simple-mehndi-designs-hero.webp
 heroPortrait: true
 tags: ["simple mehndi designs", "simple mehndi design", "henna designs for beginners", "easy mehndi designs", "simple mehndi designs for beginners"]
@@ -43,22 +44,22 @@ The palm is the best place to start: it is flat, it is wide, and you can see wha
 ### 1. Simple Paisley Palm
 
 <figure class="design-photo">
- <img src="/images/simple-mehndi-designs/01-simple-paisley-palm.webp" alt="Simple paisley henna design in the centre of an open palm" width="1000" height="1500" loading="lazy" srcset="/images/simple-mehndi-designs/01-simple-paisley-palm-520.webp 520w, /images/simple-mehndi-designs/01-simple-paisley-palm.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/simple-mehndi-designs/01-simple-paisley-palm.webp" data-pin-description="Simple Paisley Palm — one paisley, a few dots, and done." data-pin-url="https://coutureblush.com/articles/simple-mehndi-designs/" />
+ <img src="/images/simple-mehndi-designs/01-simple-paisley-palm.webp" alt="Simple paisley henna design in the center of an open palm" width="1000" height="1500" loading="lazy" srcset="/images/simple-mehndi-designs/01-simple-paisley-palm-520.webp 520w, /images/simple-mehndi-designs/01-simple-paisley-palm.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/simple-mehndi-designs/01-simple-paisley-palm.webp" data-pin-description="Simple Paisley Palm — one paisley, a few dots, and done." data-pin-url="https://coutureblush.com/articles/simple-mehndi-designs/" />
  <figcaption>Simple Paisley Palm — one paisley, a few dots, and done.</figcaption>
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fsimple-mehndi-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fsimple-mehndi-designs%2F01-simple-paisley-palm.webp&description=Simple%20Paisley%20Palm%20%E2%80%94%20one%20paisley%2C%20a%20few%20dots%2C%20and%20done.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Simple Paisley Palm to Pinterest">Save</a>
 </figure>
 
-The simple paisley palm is the easiest place to start with henna: one large paisley in the centre of the palm, a few small dots around it, and the rest of the hand left bare. It takes about fifteen minutes, even for a complete beginner, because there is only one shape to draw — a teardrop with a curled tip. It suits Eid, a family dinner, or a first attempt at doing your own mehndi.
+The simple paisley palm is the easiest place to start with henna: one large paisley in the center of the palm, a few small dots around it, and the rest of the hand left bare. It takes about fifteen minutes, even for a complete beginner, because there is only one shape to draw — a teardrop with a curled tip. It suits Eid, a family dinner, or a first attempt at doing your own mehndi.
 
 ### 2. Simple Mandala Palm
 
 <figure class="design-photo">
- <img src="/images/simple-mehndi-designs/02-simple-mandala-palm.webp" alt="Simple mandala henna circle in the centre of an open palm" width="1000" height="1500" loading="lazy" srcset="/images/simple-mehndi-designs/02-simple-mandala-palm-520.webp 520w, /images/simple-mehndi-designs/02-simple-mandala-palm.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/simple-mehndi-designs/02-simple-mandala-palm.webp" data-pin-description="Simple Mandala Palm — one neat circle, perfectly centred." data-pin-url="https://coutureblush.com/articles/simple-mehndi-designs/" />
- <figcaption>Simple Mandala Palm — one neat circle, perfectly centred.</figcaption>
+ <img src="/images/simple-mehndi-designs/02-simple-mandala-palm.webp" alt="Simple mandala henna circle in the center of an open palm" width="1000" height="1500" loading="lazy" srcset="/images/simple-mehndi-designs/02-simple-mandala-palm-520.webp 520w, /images/simple-mehndi-designs/02-simple-mandala-palm.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/simple-mehndi-designs/02-simple-mandala-palm.webp" data-pin-description="Simple Mandala Palm — one neat circle, perfectly centered." data-pin-url="https://coutureblush.com/articles/simple-mehndi-designs/" />
+ <figcaption>Simple Mandala Palm — one neat circle, perfectly centered.</figcaption>
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fsimple-mehndi-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fsimple-mehndi-designs%2F02-simple-mandala-palm.webp&description=Simple%20Mandala%20Palm%20%E2%80%94%20one%20neat%20circle%2C%20perfectly%20centred.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Simple Mandala Palm to Pinterest">Save</a>
 </figure>
 
-A small mandala in the centre of the palm is the classic beginner design, and it looks far more skilled than it is. The whole pattern is one circle, a ring of short petals, and a few dots — no filling, no shading, nothing to go wrong. It takes about twenty minutes and suits every occasion, from a casual day to a wedding guest look. Draw the centre circle first, then work outward in rings.
+A small mandala in the center of the palm is the classic beginner design, and it looks far more skilled than it is. The whole pattern is one circle, a ring of short petals, and a few dots — no filling, no shading, nothing to go wrong. It takes about twenty minutes and suits every occasion, from a casual day to a wedding guest look. Draw the center circle first, then work outward in rings.
 
 ### 3. Simple Floral Palm
 
@@ -93,22 +94,22 @@ The dot palm is the easiest henna design in this whole list: small dots in three
 ### 6. Simple Heart Palm
 
 <figure class="design-photo">
- <img src="/images/simple-mehndi-designs/06-simple-heart-palm.webp" alt="Simple henna design with a small heart in the centre of an open palm" width="1000" height="1500" loading="lazy" srcset="/images/simple-mehndi-designs/06-simple-heart-palm-520.webp 520w, /images/simple-mehndi-designs/06-simple-heart-palm.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/simple-mehndi-designs/06-simple-heart-palm.webp" data-pin-description="Simple Heart Palm — one small heart, sweet and quick." data-pin-url="https://coutureblush.com/articles/simple-mehndi-designs/" />
+ <img src="/images/simple-mehndi-designs/06-simple-heart-palm.webp" alt="Simple henna design with a small heart in the center of an open palm" width="1000" height="1500" loading="lazy" srcset="/images/simple-mehndi-designs/06-simple-heart-palm-520.webp 520w, /images/simple-mehndi-designs/06-simple-heart-palm.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/simple-mehndi-designs/06-simple-heart-palm.webp" data-pin-description="Simple Heart Palm — one small heart, sweet and quick." data-pin-url="https://coutureblush.com/articles/simple-mehndi-designs/" />
  <figcaption>Simple Heart Palm — one small heart, sweet and quick.</figcaption>
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fsimple-mehndi-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fsimple-mehndi-designs%2F06-simple-heart-palm.webp&description=Simple%20Heart%20Palm%20%E2%80%94%20one%20small%20heart%2C%20sweet%20and%20quick.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Simple Heart Palm to Pinterest">Save</a>
 </figure>
 
-A small outlined heart in the centre of the palm, with a tiny flower above it and a few dots below, is the sweetest simple mehndi design here — and one of the fastest, at about ten minutes. It suits Valentine's Day, an anniversary, a bridal shower, or a gift of henna for a friend. The heart is two curved strokes meeting at a point, so draw it slowly and let the paste settle before adding the flower.
+A small outlined heart in the center of the palm, with a tiny flower above it and a few dots below, is the sweetest simple mehndi design here — and one of the fastest, at about ten minutes. It suits Valentine's Day, an anniversary, a bridal shower, or a gift of henna for a friend. The heart is two curved strokes meeting at a point, so draw it slowly and let the paste settle before adding the flower.
 
 ### 7. Simple Sun Palm
 
 <figure class="design-photo">
- <img src="/images/simple-mehndi-designs/07-simple-sun-palm.webp" alt="Simple henna design of a small sun with rays in the centre of an open palm" width="1000" height="1500" loading="lazy" srcset="/images/simple-mehndi-designs/07-simple-sun-palm-520.webp 520w, /images/simple-mehndi-designs/07-simple-sun-palm.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/simple-mehndi-designs/07-simple-sun-palm.webp" data-pin-description="Simple Sun Palm — a little sun, bright and cheerful." data-pin-url="https://coutureblush.com/articles/simple-mehndi-designs/" />
+ <img src="/images/simple-mehndi-designs/07-simple-sun-palm.webp" alt="Simple henna design of a small sun with rays in the center of an open palm" width="1000" height="1500" loading="lazy" srcset="/images/simple-mehndi-designs/07-simple-sun-palm-520.webp 520w, /images/simple-mehndi-designs/07-simple-sun-palm.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/simple-mehndi-designs/07-simple-sun-palm.webp" data-pin-description="Simple Sun Palm — a little sun, bright and cheerful." data-pin-url="https://coutureblush.com/articles/simple-mehndi-designs/" />
  <figcaption>Simple Sun Palm — a little sun, bright and cheerful.</figcaption>
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fsimple-mehndi-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fsimple-mehndi-designs%2F07-simple-sun-palm.webp&description=Simple%20Sun%20Palm%20%E2%80%94%20a%20little%20sun%2C%20bright%20and%20cheerful.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Simple Sun Palm to Pinterest">Save</a>
 </figure>
 
-A small sun with short straight rays in the centre of the palm is a cheerful, unusual simple design that takes about ten minutes. It suits a summer day, a holiday, or a child — and it is one of the best first designs for a beginner, because a circle and straight lines are the easiest shapes to draw with a cone. Draw the circle first, then add the rays one by one, keeping them short and even.
+A small sun with short straight rays in the center of the palm is a cheerful, unusual simple design that takes about ten minutes. It suits a summer day, a holiday, or a child — and it is one of the best first designs for a beginner, because a circle and straight lines are the easiest shapes to draw with a cone. Draw the circle first, then add the rays one by one, keeping them short and even.
 
 ### 8. Simple Bracelet Palm
 
@@ -118,7 +119,7 @@ A small sun with short straight rays in the centre of the palm is a cheerful, un
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fsimple-mehndi-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fsimple-mehndi-designs%2F08-simple-bracelet-palm.webp&description=Simple%20Bracelet%20Palm%20%E2%80%94%20a%20henna%20bracelet%2C%20palm%20left%20bare.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Simple Bracelet Palm to Pinterest">Save</a>
 </figure>
 
-A thin henna bracelet band around the wrist, with a small flower at its centre and the palm left completely bare, is the simplest wrist design — about ten minutes, and it looks like jewellery rather than henna. It suits work, a wedding guest look, or anyone who wants henna that reads as an accessory. Draw the band as one steady line around the wrist, then place the flower where it meets at the front.
+A thin henna bracelet band around the wrist, with a small flower at its center and the palm left completely bare, is the simplest wrist design — about ten minutes, and it looks like jewelry rather than henna. It suits work, a wedding guest look, or anyone who wants henna that reads as an accessory. Draw the band as one steady line around the wrist, then place the flower where it meets at the front.
 
 ## Simple Back Hand Designs
 
@@ -137,22 +138,22 @@ This is the design our Pinterest readers save most: tiny scattered flowers and d
 ### 10. Simple Lotus Back Hand
 
 <figure class="design-photo">
- <img src="/images/simple-mehndi-designs/10-simple-lotus-back-hand.webp" alt="Simple henna lotus flower in the centre of the back of a hand" width="1000" height="1500" loading="lazy" srcset="/images/simple-mehndi-designs/10-simple-lotus-back-hand-520.webp 520w, /images/simple-mehndi-designs/10-simple-lotus-back-hand.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/simple-mehndi-designs/10-simple-lotus-back-hand.webp" data-pin-description="Simple Lotus Back Hand — one lotus, calm and centred." data-pin-url="https://coutureblush.com/articles/simple-mehndi-designs/" />
- <figcaption>Simple Lotus Back Hand — one lotus, calm and centred.</figcaption>
+ <img src="/images/simple-mehndi-designs/10-simple-lotus-back-hand.webp" alt="Simple henna lotus flower in the center of the back of a hand" width="1000" height="1500" loading="lazy" srcset="/images/simple-mehndi-designs/10-simple-lotus-back-hand-520.webp 520w, /images/simple-mehndi-designs/10-simple-lotus-back-hand.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/simple-mehndi-designs/10-simple-lotus-back-hand.webp" data-pin-description="Simple Lotus Back Hand — one lotus, calm and centered." data-pin-url="https://coutureblush.com/articles/simple-mehndi-designs/" />
+ <figcaption>Simple Lotus Back Hand — one lotus, calm and centered.</figcaption>
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fsimple-mehndi-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fsimple-mehndi-designs%2F10-simple-lotus-back-hand.webp&description=Simple%20Lotus%20Back%20Hand%20%E2%80%94%20one%20lotus%2C%20calm%20and%20centred.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Simple Lotus Back Hand to Pinterest">Save</a>
 </figure>
 
-One small lotus in the centre of the back of the hand, with a few tiny dots trailing toward the wrist, is a calm, elegant simple design that takes about fifteen minutes. The lotus is five curved petals around a centre dot — a beginner can draw it after one practice try on paper. It suits a wedding guest, a festive day, or a quiet, meaningful design for yourself.
+One small lotus in the center of the back of the hand, with a few tiny dots trailing toward the wrist, is a calm, elegant simple design that takes about fifteen minutes. The lotus is five curved petals around a center dot — a beginner can draw it after one practice try on paper. It suits a wedding guest, a festive day, or a quiet, meaningful design for yourself.
 
 ### 11. Simple Rose Back Hand
 
 <figure class="design-photo">
- <img src="/images/simple-mehndi-designs/11-simple-rose-back-hand.webp" alt="Simple henna rose with two leaves in the centre of the back of a hand" width="1000" height="1500" loading="lazy" srcset="/images/simple-mehndi-designs/11-simple-rose-back-hand-520.webp 520w, /images/simple-mehndi-designs/11-simple-rose-back-hand.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/simple-mehndi-designs/11-simple-rose-back-hand.webp" data-pin-description="Simple Rose Back Hand — one rose, two leaves, done." data-pin-url="https://coutureblush.com/articles/simple-mehndi-designs/" />
+ <img src="/images/simple-mehndi-designs/11-simple-rose-back-hand.webp" alt="Simple henna rose with two leaves in the center of the back of a hand" width="1000" height="1500" loading="lazy" srcset="/images/simple-mehndi-designs/11-simple-rose-back-hand-520.webp 520w, /images/simple-mehndi-designs/11-simple-rose-back-hand.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/simple-mehndi-designs/11-simple-rose-back-hand.webp" data-pin-description="Simple Rose Back Hand — one rose, two leaves, done." data-pin-url="https://coutureblush.com/articles/simple-mehndi-designs/" />
  <figcaption>Simple Rose Back Hand — one rose, two leaves, done.</figcaption>
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fsimple-mehndi-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fsimple-mehndi-designs%2F11-simple-rose-back-hand.webp&description=Simple%20Rose%20Back%20Hand%20%E2%80%94%20one%20rose%2C%20two%20leaves%2C%20done.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Simple Rose Back Hand to Pinterest">Save</a>
 </figure>
 
-One small open rose with two leaves in the centre of the back of the hand is a romantic simple design that takes about fifteen minutes. The rose is a spiral with a few curved petals around it — draw the spiral first and let the petals follow its curve, which keeps the flower looking soft rather than stiff. It suits a date, a bridal shower, or a gift of henna for someone you love.
+One small open rose with two leaves in the center of the back of the hand is a romantic simple design that takes about fifteen minutes. The rose is a spiral with a few curved petals around it — draw the spiral first and let the petals follow its curve, which keeps the flower looking soft rather than stiff. It suits a date, a bridal shower, or a gift of henna for someone you love.
 
 ### 12. Simple Finger Trail Back Hand
 
@@ -182,17 +183,17 @@ Two thin parallel henna lines across the wrist, with small dots between them, fo
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fsimple-mehndi-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fsimple-mehndi-designs%2F14-simple-star-back-hand.webp&description=Simple%20Star%20Back%20Hand%20%E2%80%94%20one%20little%20star%2C%20quick%20and%20pretty.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Simple Star Back Hand to Pinterest">Save</a>
 </figure>
 
-One small four-point star in the centre of the back of the hand, with tiny dots around it, is the quickest design in this group — about five minutes — and one of the prettiest. It suits a child, a festival, a casual day, or a first henna attempt that needs to look good fast. The star is two crossed lines with pointed ends, so draw it slowly and keep the points sharp.
+One small four-point star in the center of the back of the hand, with tiny dots around it, is the quickest design in this group — about five minutes — and one of the prettiest. It suits a child, a festival, a casual day, or a first henna attempt that needs to look good fast. The star is two crossed lines with pointed ends, so draw it slowly and keep the points sharp.
 
 ### 15. Simple Mandala Back Hand
 
 <figure class="design-photo">
- <img src="/images/simple-mehndi-designs/15-simple-mandala-back-hand.webp" alt="Simple henna mandala circle in the centre of the back of a hand" width="1000" height="1500" loading="lazy" srcset="/images/simple-mehndi-designs/15-simple-mandala-back-hand-520.webp 520w, /images/simple-mehndi-designs/15-simple-mandala-back-hand.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/simple-mehndi-designs/15-simple-mandala-back-hand.webp" data-pin-description="Simple Mandala Back Hand — one circle, perfectly placed." data-pin-url="https://coutureblush.com/articles/simple-mehndi-designs/" />
+ <img src="/images/simple-mehndi-designs/15-simple-mandala-back-hand.webp" alt="Simple henna mandala circle in the center of the back of a hand" width="1000" height="1500" loading="lazy" srcset="/images/simple-mehndi-designs/15-simple-mandala-back-hand-520.webp 520w, /images/simple-mehndi-designs/15-simple-mandala-back-hand.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/simple-mehndi-designs/15-simple-mandala-back-hand.webp" data-pin-description="Simple Mandala Back Hand — one circle, perfectly placed." data-pin-url="https://coutureblush.com/articles/simple-mehndi-designs/" />
  <figcaption>Simple Mandala Back Hand — one circle, perfectly placed.</figcaption>
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fsimple-mehndi-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fsimple-mehndi-designs%2F15-simple-mandala-back-hand.webp&description=Simple%20Mandala%20Back%20Hand%20%E2%80%94%20one%20circle%2C%20perfectly%20placed.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Simple Mandala Back Hand to Pinterest">Save</a>
 </figure>
 
-A small neat mandala in the centre of the back of the hand, with a few short rays, is the back-hand version of the classic palm mandala — about fifteen minutes, and just as forgiving. It suits a wedding guest, a festive day, or a beginner who wants one confident design rather than a busy pattern. Draw the centre circle first, add the petals around it, then the short rays.
+A small neat mandala in the center of the back of the hand, with a few short rays, is the back-hand version of the classic palm mandala — about fifteen minutes, and just as forgiving. It suits a wedding guest, a festive day, or a beginner who wants one confident design rather than a busy pattern. Draw the center circle first, add the petals around it, then the short rays.
 
 ## Simple Finger and Minimal Designs
 
@@ -216,17 +217,17 @@ Decorating just one finger — a thin henna band and a tiny flower on the index 
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fsimple-mehndi-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fsimple-mehndi-designs%2F17-simple-fingertip-dots.webp&description=Simple%20Fingertip%20Dots%20%E2%80%94%20five%20dots%2C%20five%20minutes%2C%20done.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Simple Fingertip Dots to Pinterest">Save</a>
 </figure>
 
-One small dot on each fingertip is the simplest henna design that exists — five dots, five minutes, no skill needed — and it still looks intentional once the henna darkens. It suits a child, a very first attempt, or a day when you want the smallest possible hint of henna. The trick is keeping the dots the same size and placing each one in the centre of the fingertip. Use a fine cone tip and press gently.
+One small dot on each fingertip is the simplest henna design that exists — five dots, five minutes, no skill needed — and it still looks intentional once the henna darkens. It suits a child, a very first attempt, or a day when you want the smallest possible hint of henna. The trick is keeping the dots the same size and placing each one in the center of the fingertip. Use a fine cone tip and press gently.
 
 ### 18. Simple Ring Finger Mehndi
 
 <figure class="design-photo">
- <img src="/images/simple-mehndi-designs/18-simple-ring-finger-mehndi.webp" alt="Simple henna rings around the ring finger like a henna ring" width="1000" height="1500" loading="lazy" srcset="/images/simple-mehndi-designs/18-simple-ring-finger-mehndi-520.webp 520w, /images/simple-mehndi-designs/18-simple-ring-finger-mehndi.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/simple-mehndi-designs/18-simple-ring-finger-mehndi.webp" data-pin-description="Simple Ring Finger Mehndi — a henna ring, no jewellery needed." data-pin-url="https://coutureblush.com/articles/simple-mehndi-designs/" />
- <figcaption>Simple Ring Finger Mehndi — a henna ring, no jewellery needed.</figcaption>
+ <img src="/images/simple-mehndi-designs/18-simple-ring-finger-mehndi.webp" alt="Simple henna rings around the ring finger like a henna ring" width="1000" height="1500" loading="lazy" srcset="/images/simple-mehndi-designs/18-simple-ring-finger-mehndi-520.webp 520w, /images/simple-mehndi-designs/18-simple-ring-finger-mehndi.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/simple-mehndi-designs/18-simple-ring-finger-mehndi.webp" data-pin-description="Simple Ring Finger Mehndi — a henna ring, no jewelry needed." data-pin-url="https://coutureblush.com/articles/simple-mehndi-designs/" />
+ <figcaption>Simple Ring Finger Mehndi — a henna ring, no jewelry needed.</figcaption>
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fsimple-mehndi-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fsimple-mehndi-designs%2F18-simple-ring-finger-mehndi.webp&description=Simple%20Ring%20Finger%20Mehndi%20%E2%80%94%20a%20henna%20ring%2C%20no%20jewellery%20needed.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Simple Ring Finger Mehndi to Pinterest">Save</a>
 </figure>
 
-Two thin henna rings around the ring finger, with a tiny dot above them, look exactly like a henna ring — a lovely design for an engagement, a wedding guest, or a romantic day, and it takes about five minutes. It suits anyone who loves jewellery-inspired henna, and it is one of the easiest finger designs because the rings are just two straight lines wrapped around the finger.
+Two thin henna rings around the ring finger, with a tiny dot above them, look exactly like a henna ring — a lovely design for an engagement, a wedding guest, or a romantic day, and it takes about five minutes. It suits anyone who loves jewelry-inspired henna, and it is one of the easiest finger designs because the rings are just two straight lines wrapped around the finger.
 
 ### 19. Minimal Dot and Line Fingers
 
@@ -236,7 +237,7 @@ Two thin henna rings around the ring finger, with a tiny dot above them, look ex
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fsimple-mehndi-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fsimple-mehndi-designs%2F19-minimal-dot-and-line-fingers.webp&description=Minimal%20Dot%20and%20Line%20Fingers%20%E2%80%94%20one%20line%20per%20finger%2C%20nothing%20more.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Minimal Dot and Line Fingers to Pinterest">Save</a>
 </figure>
 
-One thin straight line down the centre of each finger, with a tiny dot at each fingertip, is the most minimal full-hand design here — about ten minutes, and it suits a modern, understated look for work, a party, or a first attempt at finger henna. The lines are the whole skill: draw them slowly, one finger at a time, with the hand resting flat so the line stays straight.
+One thin straight line down the center of each finger, with a tiny dot at each fingertip, is the most minimal full-hand design here — about ten minutes, and it suits a modern, understated look for work, a party, or a first attempt at finger henna. The lines are the whole skill: draw them slowly, one finger at a time, with the hand resting flat so the line stays straight.
 
 ### 20. Simple Thumb Mehndi
 
@@ -256,7 +257,7 @@ A small flower and a thin band on the thumb alone, with the rest of the hand bar
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fsimple-mehndi-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fsimple-mehndi-designs%2F21-tiny-flower-fingers.webp&description=Tiny%20Flower%20Fingers%20%E2%80%94%20a%20little%20flower%20on%20every%20finger.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Tiny Flower Fingers to Pinterest">Save</a>
 </figure>
 
-One tiny five-petal flower on each finger, with the hand otherwise bare, is a delicate, cheerful design that takes about fifteen minutes — three minutes per flower, and each one is a fresh practice of the same shape. It suits a child, a birthday, a spring day, or a beginner who wants to build confidence by repeating one easy motif. Keep the flowers the same size and place each one in the centre of its finger.
+One tiny five-petal flower on each finger, with the hand otherwise bare, is a delicate, cheerful design that takes about fifteen minutes — three minutes per flower, and each one is a fresh practice of the same shape. It suits a child, a birthday, a spring day, or a beginner who wants to build confidence by repeating one easy motif. Keep the flowers the same size and place each one in the center of its finger.
 
 ### 22. Simple Knuckle Motifs
 
@@ -280,7 +281,7 @@ Feet designs are simple by nature — one flower, one anklet, one mandala — an
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fsimple-mehndi-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fsimple-mehndi-designs%2F23-simple-anklet-feet.webp&description=Simple%20Anklet%20Feet%20%E2%80%94%20a%20henna%20anklet%2C%20foot%20left%20bare.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Simple Anklet Feet to Pinterest">Save</a>
 </figure>
 
-A thin henna anklet band around the ankle, with a small flower at the front and the foot left bare, is the simplest feet design — about ten minutes, and it looks like jewellery. It suits a wedding guest, a holiday, or a summer day with sandals, when the ankle is on show. Draw the band as one steady line around the ankle, add the flower where it meets at the front, and keep the band thin.
+A thin henna anklet band around the ankle, with a small flower at the front and the foot left bare, is the simplest feet design — about ten minutes, and it looks like jewelry. It suits a wedding guest, a holiday, or a summer day with sandals, when the ankle is on show. Draw the band as one steady line around the ankle, add the flower where it meets at the front, and keep the band thin.
 
 ### 24. Simple Toe Mehndi
 
@@ -295,12 +296,12 @@ One tiny flower on the big toe and a thin dotted line across the top of the foot
 ### 25. Simple Feet Floral
 
 <figure class="design-photo">
- <img src="/images/simple-mehndi-designs/25-simple-feet-floral.webp" alt="Simple henna design of three small flowers in a row down the centre of a foot" width="1000" height="1500" loading="lazy" srcset="/images/simple-mehndi-designs/25-simple-feet-floral-520.webp 520w, /images/simple-mehndi-designs/25-simple-feet-floral.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/simple-mehndi-designs/25-simple-feet-floral.webp" data-pin-description="Simple Feet Floral — three flowers down the foot." data-pin-url="https://coutureblush.com/articles/simple-mehndi-designs/" />
+ <img src="/images/simple-mehndi-designs/25-simple-feet-floral.webp" alt="Simple henna design of three small flowers in a row down the center of a foot" width="1000" height="1500" loading="lazy" srcset="/images/simple-mehndi-designs/25-simple-feet-floral-520.webp 520w, /images/simple-mehndi-designs/25-simple-feet-floral.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/simple-mehndi-designs/25-simple-feet-floral.webp" data-pin-description="Simple Feet Floral — three flowers down the foot." data-pin-url="https://coutureblush.com/articles/simple-mehndi-designs/" />
  <figcaption>Simple Feet Floral — three flowers down the foot.</figcaption>
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fsimple-mehndi-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fsimple-mehndi-designs%2F25-simple-feet-floral.webp&description=Simple%20Feet%20Floral%20%E2%80%94%20three%20flowers%20down%20the%20foot.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Simple Feet Floral to Pinterest">Save</a>
 </figure>
 
-Three small flowers in a loose row down the centre of the foot, with tiny leaf accents, is a pretty, simple feet design that takes about fifteen minutes. It suits a wedding guest, a festive day, or a first feet design for a beginner — the same three-flower idea as the palm design, just moved to the foot. Draw the middle flower first, then the two beside it, keeping them small and evenly spaced. Add the leaves last.
+Three small flowers in a loose row down the center of the foot, with tiny leaf accents, is a pretty, simple feet design that takes about fifteen minutes. It suits a wedding guest, a festive day, or a first feet design for a beginner — the same three-flower idea as the palm design, just moved to the foot. Draw the middle flower first, then the two beside it, keeping them small and evenly spaced. Add the leaves last.
 
 ### 26. Simple Arabic Trail
 
@@ -320,17 +321,17 @@ A single bold vine trailing from the wrist to the middle finger, with large open
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fsimple-mehndi-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fsimple-mehndi-designs%2F27-simple-arabic-paisley.webp&description=Simple%20Arabic%20Paisley%20%E2%80%94%20one%20big%20paisley%2C%20bold%20and%20open.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Simple Arabic Paisley to Pinterest">Save</a>
 </figure>
 
-One large open paisley in the centre of the hand, with a few bold leaves trailing toward the wrist, is the Arabic version of the palm paisley — about fifteen minutes, and it suits Eid, a wedding guest, or a festive day. The Arabic style keeps the paisley open and unfilled, which makes it faster and easier than a filled Indian paisley: one teardrop outline, a curled tip, and a few leaves.
+One large open paisley in the center of the hand, with a few bold leaves trailing toward the wrist, is the Arabic version of the palm paisley — about fifteen minutes, and it suits Eid, a wedding guest, or a festive day. The Arabic style keeps the paisley open and unfilled, which makes it faster and easier than a filled Indian paisley: one teardrop outline, a curled tip, and a few leaves.
 
 ### 28. Simple Feet Mandala
 
 <figure class="design-photo">
- <img src="/images/simple-mehndi-designs/28-simple-feet-mandala.webp" alt="Simple henna mandala circle in the centre of a foot" width="1000" height="1500" loading="lazy" srcset="/images/simple-mehndi-designs/28-simple-feet-mandala-520.webp 520w, /images/simple-mehndi-designs/28-simple-feet-mandala.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/simple-mehndi-designs/28-simple-feet-mandala.webp" data-pin-description="Simple Feet Mandala — one circle, right in the centre." data-pin-url="https://coutureblush.com/articles/simple-mehndi-designs/" />
- <figcaption>Simple Feet Mandala — one circle, right in the centre.</figcaption>
+ <img src="/images/simple-mehndi-designs/28-simple-feet-mandala.webp" alt="Simple henna mandala circle in the center of a foot" width="1000" height="1500" loading="lazy" srcset="/images/simple-mehndi-designs/28-simple-feet-mandala-520.webp 520w, /images/simple-mehndi-designs/28-simple-feet-mandala.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/simple-mehndi-designs/28-simple-feet-mandala.webp" data-pin-description="Simple Feet Mandala — one circle, right in the center." data-pin-url="https://coutureblush.com/articles/simple-mehndi-designs/" />
+ <figcaption>Simple Feet Mandala — one circle, right in the center.</figcaption>
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fsimple-mehndi-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fsimple-mehndi-designs%2F28-simple-feet-mandala.webp&description=Simple%20Feet%20Mandala%20%E2%80%94%20one%20circle%2C%20right%20in%20the%20centre.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Simple Feet Mandala to Pinterest">Save</a>
 </figure>
 
-One small neat mandala in the centre of the foot, with a few tiny dots around it, is the feet version of the classic palm mandala — about fifteen minutes, and just as forgiving. It suits a wedding guest, a festive day, or a beginner who wants one confident design on the foot rather than a trail. Draw the centre circle first, then the ring of petals, then the dots.
+One small neat mandala in the center of the foot, with a few tiny dots around it, is the feet version of the classic palm mandala — about fifteen minutes, and just as forgiving. It suits a wedding guest, a festive day, or a beginner who wants one confident design on the foot rather than a trail. Draw the center circle first, then the ring of petals, then the dots.
 
 ### 29. Simple Arabic Lace
 
@@ -340,7 +341,7 @@ One small neat mandala in the centre of the foot, with a few tiny dots around it
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fsimple-mehndi-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fsimple-mehndi-designs%2F29-simple-arabic-lace.webp&description=Simple%20Arabic%20Lace%20%E2%80%94%20a%20lace%20band%2C%20light%20as%20air.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Simple Arabic Lace to Pinterest">Save</a>
 </figure>
 
-A delicate lace-like band of small arches and dots across the wrist, flowing into one small flower on the back of the hand, is the lightest Arabic-inspired design here — about twenty minutes — and it suits a wedding guest, a photoshoot, or anyone who loves fine, jewellery-like henna. The arches are just small curves in a row, so a beginner can build the band one arch at a time.
+A delicate lace-like band of small arches and dots across the wrist, flowing into one small flower on the back of the hand, is the lightest Arabic-inspired design here — about twenty minutes — and it suits a wedding guest, a photoshoot, or anyone who loves fine, jewelry-like henna. The arches are just small curves in a row, so a beginner can build the band one arch at a time.
 
 ## How to Choose the Right Simple Design
 
@@ -386,7 +387,7 @@ One to two weeks, fading gradually. Palm henna stains darkest but fades fastest 
 
 ### How can I make my henna darker?
 
-Leave the paste on for four to six hours, or overnight. Keep it warm while it dries, avoid water for twelve hours after scraping it off, and rub a little natural oil over the stain. The colour deepens over twenty-four to forty-eight hours.
+Leave the paste on for four to six hours, or overnight. Keep it warm while it dries, avoid water for twelve hours after scraping it off, and rub a little natural oil over the stain. The color deepens over twenty-four to forty-eight hours.
 
 ### Can I do simple mehndi on myself?
 

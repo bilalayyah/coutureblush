@@ -12,7 +12,7 @@ export const author = {
   shortBio:
     'Maya is the beauty editor at CoutureBlush, writing about nail art, hairstyles, mehndi and jewelry — ideas you can actually try at home.',
   bio: [
-    'Maya Ellison is the beauty editor and writer behind CoutureBlush. She spends her days testing nail colours, braiding hair, sketching mehndi patterns and hunting for earrings that stay comfortable long past dinner.',
+    'Maya Ellison is the beauty editor and writer behind CoutureBlush. She spends her days testing nail colors, braiding hair, sketching mehndi patterns and hunting for earrings that stay comfortable long past dinner.',
     'Her work covers the whole beauty shelf — nail art, hairstyles, mehndi and henna, earrings and jewelry, and bridal beauty — always with honest, try-it-yourself advice and photos that show the real thing. When she is not writing, she is usually at her vanity trying the next design before it ever reaches the blog.',
   ],
   interests: [

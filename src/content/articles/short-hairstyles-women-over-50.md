@@ -1,10 +1,11 @@
 ---
 title: "Short Hairstyles for Women Over 50: 26 Chic, Easy Looks"
-description: "26 short hairstyles for women over 50 — classic short cuts, pixies, bobs and curly crops for fine hair, grey blending and easy everyday styling, with how to choose the right short cut."
-standfirst: "Short hair after fifty is not a compromise — it is a choice. Twenty-six chic, easy short hairstyles here, from classic crops and pixies to bobs and curly cuts, with honest guidance on face shape, thinning hair, grey blending, and upkeep."
-heroAlt: "Elegant woman in her early 60s with a chic short silver-grey hairstyle, soft editorial portrait, cream background"
+description: 26 short hairstyles for women over 50 — classic cuts, pixies, bobs and curly crops for fine hair, with gray blending and easy everyday styling tips.
+standfirst: "Short hair after fifty is not a compromise — it is a choice. Twenty-six chic, easy short hairstyles here, from classic crops and pixies to bobs and curly cuts, with honest guidance on face shape, thinning hair, gray blending, and upkeep."
+heroAlt: "Elegant woman in her early 60s with a chic short silver-gray hairstyle, soft editorial portrait, cream background"
 category: hairstyles
 pubDate: 2026-12-05T12:00:00+04:00
+updatedDate: 2026-12-05
 image: /images/short-hairstyles-women-over-50/short-hairstyles-women-over-50-hero.webp
 heroPortrait: true
 tags: ["short hairstyles for women over 50", "short hairstyles for women over 70", "short hairstyles for fine hair", "pixie haircut", "short bob hairstyles"]
@@ -33,7 +34,7 @@ Then think about texture. Fine hair is the most common reason women over fifty g
 
 Maintenance is the third filter. A pixie needs a trim every four weeks to keep its shape; a bob can go six to eight weeks. If you want the lowest upkeep, choose a cut that grows out gracefully — the wispy pixie, the soft layered bob, and the tousled short waves all do.
 
-Finally, grey. Short hair is the easiest length for grey blending, because the grow-out is short and the colour can be refreshed often. A silver or salt-and-pepper shade looks striking on a pixie or a blunt bob, and a soft, blended grey suits every cut in this list. If you are growing out colour, a short cut is the fastest way to reach your natural shade — and the same cuts suit women over seventy just as well, because the principles are the same: lift, texture, and a cut that flatters the face.
+Finally, gray. Short hair is the easiest length for gray blending, because the grow-out is short and the color can be refreshed often. A silver or salt-and-pepper shade looks striking on a pixie or a blunt bob, and a soft, blended gray suits every cut in this list. If you are growing out color, a short cut is the fastest way to reach your natural shade — and the same cuts suit women over seventy just as well, because the principles are the same: lift, texture, and a cut that flatters the face.
 
 ## Classic Short Cuts
 
@@ -42,7 +43,7 @@ The classics are the foundation: seven short cuts that every other short style i
 ### 1. The Classic Short Crop
 
 <figure class="design-photo">
- <img src="/images/short-hairstyles-women-over-50/01-classic-short-crop.webp" alt="Classic short crop hairstyle on a woman in her early 60s with silver-grey hair" width="1000" height="1500" loading="lazy" srcset="/images/short-hairstyles-women-over-50/01-classic-short-crop-520.webp 520w, /images/short-hairstyles-women-over-50/01-classic-short-crop.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/short-hairstyles-women-over-50/01-classic-short-crop.webp" data-pin-description="The Classic Short Crop — neat, easy, and flattering on everyone." data-pin-url="https://coutureblush.com/articles/short-hairstyles-women-over-50/" />
+ <img src="/images/short-hairstyles-women-over-50/01-classic-short-crop.webp" alt="Classic short crop hairstyle on a woman in her early 60s with silver-gray hair" width="1000" height="1500" loading="lazy" srcset="/images/short-hairstyles-women-over-50/01-classic-short-crop-520.webp 520w, /images/short-hairstyles-women-over-50/01-classic-short-crop.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/short-hairstyles-women-over-50/01-classic-short-crop.webp" data-pin-description="The Classic Short Crop — neat, easy, and flattering on everyone." data-pin-url="https://coutureblush.com/articles/short-hairstyles-women-over-50/" />
  <figcaption>The Classic Short Crop — neat, easy, and flattering on everyone.</figcaption>
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fshort-hairstyles-women-over-50%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fshort-hairstyles-women-over-50%2F01-classic-short-crop.webp&description=The%20Classic%20Short%20Crop%20%E2%80%94%20neat%2C%20easy%2C%20and%20flattering%20on%20everyone.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save The Classic Short Crop to Pinterest">Save</a>
 </figure>
@@ -102,7 +103,7 @@ Crown volume is the trick that makes short hair look full: the top is cut with e
 ### 7. The Short Side-Part Cut
 
 <figure class="design-photo">
- <img src="/images/short-hairstyles-women-over-50/07-short-side-part-cut.webp" alt="Short side-part haircut on a woman in her late 60s with grey hair" width="1000" height="1500" loading="lazy" srcset="/images/short-hairstyles-women-over-50/07-short-side-part-cut-520.webp 520w, /images/short-hairstyles-women-over-50/07-short-side-part-cut.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/short-hairstyles-women-over-50/07-short-side-part-cut.webp" data-pin-description="The Short Side-Part Cut — classic, quiet, and elegant." data-pin-url="https://coutureblush.com/articles/short-hairstyles-women-over-50/" />
+ <img src="/images/short-hairstyles-women-over-50/07-short-side-part-cut.webp" alt="Short side-part haircut on a woman in her late 60s with gray hair" width="1000" height="1500" loading="lazy" srcset="/images/short-hairstyles-women-over-50/07-short-side-part-cut-520.webp 520w, /images/short-hairstyles-women-over-50/07-short-side-part-cut.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/short-hairstyles-women-over-50/07-short-side-part-cut.webp" data-pin-description="The Short Side-Part Cut — classic, quiet, and elegant." data-pin-url="https://coutureblush.com/articles/short-hairstyles-women-over-50/" />
  <figcaption>The Short Side-Part Cut — classic, quiet, and elegant.</figcaption>
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fshort-hairstyles-women-over-50%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fshort-hairstyles-women-over-50%2F07-short-side-part-cut.webp&description=The%20Short%20Side-Part%20Cut%20%E2%80%94%20classic%2C%20quiet%2C%20and%20elegant.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save The Short Side-Part Cut to Pinterest">Save</a>
 </figure>
@@ -156,7 +157,7 @@ The short spiky crop is the playful pixie: the top is cut short and textured, th
 ### 12. The Soft Undercut Pixie
 
 <figure class="design-photo">
- <img src="/images/short-hairstyles-women-over-50/12-soft-undercut-pixie.webp" alt="Soft undercut pixie haircut on a woman in her mid 60s with dark grey hair" width="1000" height="1500" loading="lazy" srcset="/images/short-hairstyles-women-over-50/12-soft-undercut-pixie-520.webp 520w, /images/short-hairstyles-women-over-50/12-soft-undercut-pixie.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/short-hairstyles-women-over-50/12-soft-undercut-pixie.webp" data-pin-description="The Soft Undercut Pixie — modern, confident, and easy to grow out." data-pin-url="https://coutureblush.com/articles/short-hairstyles-women-over-50/" />
+ <img src="/images/short-hairstyles-women-over-50/12-soft-undercut-pixie.webp" alt="Soft undercut pixie haircut on a woman in her mid 60s with dark gray hair" width="1000" height="1500" loading="lazy" srcset="/images/short-hairstyles-women-over-50/12-soft-undercut-pixie-520.webp 520w, /images/short-hairstyles-women-over-50/12-soft-undercut-pixie.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/short-hairstyles-women-over-50/12-soft-undercut-pixie.webp" data-pin-description="The Soft Undercut Pixie — modern, confident, and easy to grow out." data-pin-url="https://coutureblush.com/articles/short-hairstyles-women-over-50/" />
  <figcaption>The Soft Undercut Pixie — modern, confident, and easy to grow out.</figcaption>
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fshort-hairstyles-women-over-50%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fshort-hairstyles-women-over-50%2F12-soft-undercut-pixie.webp&description=The%20Soft%20Undercut%20Pixie%20%E2%80%94%20modern%2C%20confident%2C%20and%20easy%20to%20grow%20out.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save The Soft Undercut Pixie to Pinterest">Save</a>
 </figure>
@@ -166,7 +167,7 @@ The soft undercut pixie pairs a closely tapered undercut at the nape and sides w
 ### 13. The Wispy Pixie
 
 <figure class="design-photo">
- <img src="/images/short-hairstyles-women-over-50/13-wispy-pixie.webp" alt="Wispy pixie haircut with light airy pieces on a woman in her late 60s with white-grey hair" width="1000" height="1500" loading="lazy" srcset="/images/short-hairstyles-women-over-50/13-wispy-pixie-520.webp 520w, /images/short-hairstyles-women-over-50/13-wispy-pixie.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/short-hairstyles-women-over-50/13-wispy-pixie.webp" data-pin-description="The Wispy Pixie — the softest, most forgiving pixie." data-pin-url="https://coutureblush.com/articles/short-hairstyles-women-over-50/" />
+ <img src="/images/short-hairstyles-women-over-50/13-wispy-pixie.webp" alt="Wispy pixie haircut with light airy pieces on a woman in her late 60s with white-gray hair" width="1000" height="1500" loading="lazy" srcset="/images/short-hairstyles-women-over-50/13-wispy-pixie-520.webp 520w, /images/short-hairstyles-women-over-50/13-wispy-pixie.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/short-hairstyles-women-over-50/13-wispy-pixie.webp" data-pin-description="The Wispy Pixie — the softest, most forgiving pixie." data-pin-url="https://coutureblush.com/articles/short-hairstyles-women-over-50/" />
  <figcaption>The Wispy Pixie — the softest, most forgiving pixie.</figcaption>
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fshort-hairstyles-women-over-50%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fshort-hairstyles-women-over-50%2F13-wispy-pixie.webp&description=The%20Wispy%20Pixie%20%E2%80%94%20the%20softest%2C%20most%20forgiving%20pixie.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save The Wispy Pixie to Pinterest">Save</a>
 </figure>
@@ -180,7 +181,7 @@ The bob is the most versatile short cut there is, and it suits women over fifty 
 ### 14. The Chin-Length Bob
 
 <figure class="design-photo">
- <img src="/images/short-hairstyles-women-over-50/14-chin-length-bob.webp" alt="Chin-length bob haircut on a woman in her early 60s with silver-grey hair" width="1000" height="1500" loading="lazy" srcset="/images/short-hairstyles-women-over-50/14-chin-length-bob-520.webp 520w, /images/short-hairstyles-women-over-50/14-chin-length-bob.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/short-hairstyles-women-over-50/14-chin-length-bob.webp" data-pin-description="The Chin-Length Bob — the classic bob, worn beautifully at any age." data-pin-url="https://coutureblush.com/articles/short-hairstyles-women-over-50/" />
+ <img src="/images/short-hairstyles-women-over-50/14-chin-length-bob.webp" alt="Chin-length bob haircut on a woman in her early 60s with silver-gray hair" width="1000" height="1500" loading="lazy" srcset="/images/short-hairstyles-women-over-50/14-chin-length-bob-520.webp 520w, /images/short-hairstyles-women-over-50/14-chin-length-bob.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/short-hairstyles-women-over-50/14-chin-length-bob.webp" data-pin-description="The Chin-Length Bob — the classic bob, worn beautifully at any age." data-pin-url="https://coutureblush.com/articles/short-hairstyles-women-over-50/" />
  <figcaption>The Chin-Length Bob — the classic bob, worn beautifully at any age.</figcaption>
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fshort-hairstyles-women-over-50%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fshort-hairstyles-women-over-50%2F14-chin-length-bob.webp&description=The%20Chin-Length%20Bob%20%E2%80%94%20the%20classic%20bob%2C%20worn%20beautifully%20at%20any%20age.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save The Chin-Length Bob to Pinterest">Save</a>
 </figure>
@@ -254,7 +255,7 @@ Short hair and natural texture are a perfect pair: the short length lets curls a
 ### 21. The Short Curly Crop
 
 <figure class="design-photo">
- <img src="/images/short-hairstyles-women-over-50/21-short-curly-crop.webp" alt="Short curly crop haircut on a woman in her early 60s with natural grey curls" width="1000" height="1500" loading="lazy" srcset="/images/short-hairstyles-women-over-50/21-short-curly-crop-520.webp 520w, /images/short-hairstyles-women-over-50/21-short-curly-crop.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/short-hairstyles-women-over-50/21-short-curly-crop.webp" data-pin-description="The Short Curly Crop — curls that do all the work." data-pin-url="https://coutureblush.com/articles/short-hairstyles-women-over-50/" />
+ <img src="/images/short-hairstyles-women-over-50/21-short-curly-crop.webp" alt="Short curly crop haircut on a woman in her early 60s with natural gray curls" width="1000" height="1500" loading="lazy" srcset="/images/short-hairstyles-women-over-50/21-short-curly-crop-520.webp 520w, /images/short-hairstyles-women-over-50/21-short-curly-crop.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/short-hairstyles-women-over-50/21-short-curly-crop.webp" data-pin-description="The Short Curly Crop — curls that do all the work." data-pin-url="https://coutureblush.com/articles/short-hairstyles-women-over-50/" />
  <figcaption>The Short Curly Crop — curls that do all the work.</figcaption>
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fshort-hairstyles-women-over-50%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fshort-hairstyles-women-over-50%2F21-short-curly-crop.webp&description=The%20Short%20Curly%20Crop%20%E2%80%94%20curls%20that%20do%20all%20the%20work.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save The Short Curly Crop to Pinterest">Save</a>
 </figure>
@@ -317,7 +318,7 @@ Short hair is quicker to style, but it still needs the right routine. Wash with 
 
 Heat is fine in moderation. A flat iron on the blunt bob or a curling iron on the tousled waves both work, as long as you use a heat protectant first and keep the temperature moderate. Short hair shows damage quickly, because there is no length to hide it, so a weekly mask is worth the effort.
 
-Grey and silver hair needs its own care: a purple-toned shampoo once a week keeps silver bright and stops it yellowing, and a little shine cream keeps grey hair glossy rather than dull. Silver hair can be drier than coloured hair, so a weekly mask matters even more.
+Gray and silver hair needs its own care: a purple-toned shampoo once a week keeps silver bright and stops it yellowing, and a little shine cream keeps gray hair glossy rather than dull. Silver hair can be drier than colored hair, so a weekly mask matters even more.
 
 Trims are the real maintenance. A pixie loses its shape in four weeks; a bob holds for six to eight. Book the next trim when you leave the salon, so the cut never grows out past its best.
 
@@ -343,9 +344,9 @@ No — the same principles apply. Short hairstyles for women over 70 use the sam
 
 A pixie needs a trim every four weeks to keep its shape. A short crop or a tapered cut needs one every four to five weeks. A bob can go six to eight weeks, and the soft layered bob and tousled waves can stretch a little longer, because they grow out gracefully. Book the next trim when you leave the salon.
 
-### Can I wear a short hairstyle with grey hair?
+### Can I wear a short hairstyle with gray hair?
 
-Yes — grey hair and short cuts are a perfect pair. Silver and salt-and-pepper shades look striking on a pixie or a blunt bob, and a soft, blended grey suits every cut in this list. Use a purple-toned shampoo once a week to keep silver bright, and a little shine cream to keep grey hair glossy rather than dull.
+Yes — gray hair and short cuts are a perfect pair. Silver and salt-and-pepper shades look striking on a pixie or a blunt bob, and a soft, blended gray suits every cut in this list. Use a purple-toned shampoo once a week to keep silver bright, and a little shine cream to keep gray hair glossy rather than dull.
 
 ### Is a pixie cut hard to maintain?
 

@@ -1,17 +1,18 @@
 ---
 title: "Almond Nail Designs: 30 Elegant Ideas for Every Occasion"
-description: "30 almond nail designs — everyday nudes, French tips, ombre gradients, glitter and nail art, with how to choose the right almond shape and length for your hands."
+description: 30 almond nail designs — everyday nudes, French tips, ombre gradients and glitter, with how to choose the right almond shape and length.
 standfirst: "Almond nails are the most flattering shape there is — thirty designs here, from everyday nudes and classic French tips to soft ombre gradients and glitter, with honest guidance on length, shape, and occasion."
 heroAlt: "Elegant almond-shaped nails in soft nude polish, tight close-up, fair skin, cream background"
 category: nail-art
 pubDate: 2026-12-04T09:00:00+04:00
+updatedDate: 2026-12-05
 image: /images/almond-nail-designs/almond-nail-designs-hero.webp
 heroPortrait: true
 tags: ["almond nail designs", "short almond nails", "almond nail ideas", "almond shaped nails", "french tip almond nails"]
 ---
 
 
-Almond nail designs are the most flattering manicure shape there is: the sides taper gently and the tip rounds to a soft point, like an almond, so the fingers look longer and more elegant than any other shape manages. Almond shaped nails suit short nails and long nails, natural nails and extensions, and every occasion from the office to a wedding. This list has thirty almond nail designs — everyday nudes, French tips, ombre gradients, glitter and nail art — each with its own photograph and honest guidance on colour, length, and occasion.
+Almond nail designs are the most flattering manicure shape there is: the sides taper gently and the tip rounds to a soft point, like an almond, so the fingers look longer and more elegant than any other shape manages. Almond shaped nails suit short nails and long nails, natural nails and extensions, and every occasion from the office to a wedding. This list has thirty almond nail designs — everyday nudes, French tips, ombre gradients, glitter and nail art — each with its own photograph and honest guidance on color, length, and occasion.
 
 A note on the photos: the images in this gallery are AI-generated inspiration photos, made to show each design clearly. They are not photographs of real clients or real manicures.
 
@@ -31,11 +32,11 @@ Start with length, because it decides everything else. Almond shaped nails work 
 
 Think about your hands. Almond nails suit wide nail beds and short fingers particularly well, because the taper makes both look longer and slimmer. If your nail beds are narrow, the almond still works, but keep the taper gentle so the nail does not look too pointed.
 
-Then pick the design by occasion. Everyday wear calls for nudes, blush, and sheer finishes — the first group in this list. Weddings and formal days suit the French tips and the baby boomer ombre. Evenings and parties suit the glitter and chrome. And if you are choosing between designs, pick the one you will still like in two weeks: a manicure should last, so choose a colour you will not tire of.
+Then pick the design by occasion. Everyday wear calls for nudes, blush, and sheer finishes — the first group in this list. Weddings and formal days suit the French tips and the baby boomer ombre. Evenings and parties suit the glitter and chrome. And if you are choosing between designs, pick the one you will still like in two weeks: a manicure should last, so choose a color you will not tire of.
 
 ## Everyday Almond Nails
 
-Everyday almond nails are the foundation: eight designs in nudes, blush, sheer finishes, and classic colours. These are the manicures you wear to work, to school, and on weekends — polished, flattering, and never in the way.
+Everyday almond nails are the foundation: eight designs in nudes, blush, sheer finishes, and classic colors. These are the manicures you wear to work, to school, and on weekends — polished, flattering, and never in the way.
 
 ### 1. Classic Nude Almond
 
@@ -55,7 +56,7 @@ The classic nude almond is the manicure every other design in this list is measu
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Falmond-nail-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Falmond-nail-designs%2F02-soft-blush-pink-almond.webp&description=Soft%20Blush%20Pink%20Almond%20%E2%80%94%20a%20whisper%20of%20pink%2C%20endlessly%20flattering.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Soft Blush Pink Almond to Pinterest">Save</a>
 </figure>
 
-Soft blush pink is the nude with a little warmth: a pale pink polish that looks like healthy nails, only better. On an almond shape it is fresh, clean, and romantic without trying, and it suits short and medium lengths equally well. It pairs with a white shirt, a silk dress, or a grey suit, and it is the manicure to choose when you want your hands to look polished but not decorated.
+Soft blush pink is the nude with a little warmth: a pale pink polish that looks like healthy nails, only better. On an almond shape it is fresh, clean, and romantic without trying, and it suits short and medium lengths equally well. It pairs with a white shirt, a silk dress, or a gray suit, and it is the manicure to choose when you want your hands to look polished but not decorated.
 
 ### 3. Short Almond Nails
 
@@ -75,17 +76,17 @@ Short almond nails prove the shape does not need length: even at a short length,
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Falmond-nail-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Falmond-nail-designs%2F04-milky-white-almond.webp&description=Milky%20White%20Almond%20%E2%80%94%20soft%20white%2C%20like%20clean%20linen.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Milky White Almond to Pinterest">Save</a>
 </figure>
 
-Milky white is the softer sister of stark white: a translucent white polish that lets a little of the nail show through, so the finish looks like fresh milk rather than correction fluid. On an almond shape it is clean, modern, and quietly expensive-looking. It suits fair and light-medium skin beautifully and pairs with silver jewellery, white outfits, and summer dresses.
+Milky white is the softer sister of stark white: a translucent white polish that lets a little of the nail show through, so the finish looks like fresh milk rather than correction fluid. On an almond shape it is clean, modern, and quietly expensive-looking. It suits fair and light-medium skin beautifully and pairs with silver jewelry, white outfits, and summer dresses.
 
 ### 5. Taupe Almond
 
 <figure class="design-photo">
- <img src="/images/almond-nail-designs/05-taupe-almond.webp" alt="Taupe almond-shaped nails in warm grey-brown polish, tight close-up, fair skin, cream linen background" width="1000" height="1500" loading="lazy" srcset="/images/almond-nail-designs/05-taupe-almond-520.webp 520w, /images/almond-nail-designs/05-taupe-almond.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/almond-nail-designs/05-taupe-almond.webp" data-pin-description="Taupe Almond — warm grey-brown, the quiet luxury shade." data-pin-url="https://coutureblush.com/articles/almond-nail-designs/" />
- <figcaption>Taupe Almond — warm grey-brown, the quiet luxury shade.</figcaption>
+ <img src="/images/almond-nail-designs/05-taupe-almond.webp" alt="Taupe almond-shaped nails in warm gray-brown polish, tight close-up, fair skin, cream linen background" width="1000" height="1500" loading="lazy" srcset="/images/almond-nail-designs/05-taupe-almond-520.webp 520w, /images/almond-nail-designs/05-taupe-almond.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/almond-nail-designs/05-taupe-almond.webp" data-pin-description="Taupe Almond — warm gray-brown, the quiet luxury shade." data-pin-url="https://coutureblush.com/articles/almond-nail-designs/" />
+ <figcaption>Taupe Almond — warm gray-brown, the quiet luxury shade.</figcaption>
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Falmond-nail-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Falmond-nail-designs%2F05-taupe-almond.webp&description=Taupe%20Almond%20%E2%80%94%20warm%20grey-brown%2C%20the%20quiet%20luxury%20shade.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Taupe Almond to Pinterest">Save</a>
 </figure>
 
-Taupe is the shade for anyone who finds nude too plain and brown too bold: a warm grey-brown that reads as neutral but has real depth. On an almond shape it is understated and elegant, the kind of manicure people notice without knowing why. It suits autumn and winter outfits, leather and wool, and it flatters warm skin tones in particular.
+Taupe is the shade for anyone who finds nude too plain and brown too bold: a warm gray-brown that reads as neutral but has real depth. On an almond shape it is understated and elegant, the kind of manicure people notice without knowing why. It suits autumn and winter outfits, leather and wool, and it flatters warm skin tones in particular.
 
 ### 6. Sheer Jelly Almond
 
@@ -115,7 +116,7 @@ Classic red on an almond shape is the most glamorous manicure in this list: a tr
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Falmond-nail-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Falmond-nail-designs%2F08-glossy-black-almond.webp&description=Glossy%20Black%20Almond%20%E2%80%94%20bold%2C%20polished%2C%20and%20surprisingly%20wearable.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Glossy Black Almond to Pinterest">Save</a>
 </figure>
 
-Glossy black on an almond shape is bold without being harsh: the rounded tip softens the black, so the manicure reads as chic rather than severe. It suits evenings, winter outfits, and anyone who likes a strong look, and it pairs beautifully with silver jewellery and black clothing. Keep the length medium — very long black almonds can look dramatic — and use a high-gloss top coat, because black shows every dull patch.
+Glossy black on an almond shape is bold without being harsh: the rounded tip softens the black, so the manicure reads as chic rather than severe. It suits evenings, winter outfits, and anyone who likes a strong look, and it pairs beautifully with silver jewelry and black clothing. Keep the length medium — very long black almonds can look dramatic — and use a high-gloss top coat, because black shows every dull patch.
 
 ## French Tip Almond Nails
 
@@ -144,12 +145,12 @@ The micro French is the modern French: a hairline-thin white tip on a sheer nude
 ### 11. Pastel French Tip Almond
 
 <figure class="design-photo">
- <img src="/images/almond-nail-designs/11-pastel-french-tip-almond.webp" alt="Pastel French tips in soft pink, blue and lilac on almond-shaped nails, tight close-up, fair skin, soft pink background" width="1000" height="1500" loading="lazy" srcset="/images/almond-nail-designs/11-pastel-french-tip-almond-520.webp 520w, /images/almond-nail-designs/11-pastel-french-tip-almond.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/almond-nail-designs/11-pastel-french-tip-almond.webp" data-pin-description="Pastel French Tip Almond — the French tip, in spring colours." data-pin-url="https://coutureblush.com/articles/almond-nail-designs/" />
- <figcaption>Pastel French Tip Almond — the French tip, in spring colours.</figcaption>
+ <img src="/images/almond-nail-designs/11-pastel-french-tip-almond.webp" alt="Pastel French tips in soft pink, blue and lilac on almond-shaped nails, tight close-up, fair skin, soft pink background" width="1000" height="1500" loading="lazy" srcset="/images/almond-nail-designs/11-pastel-french-tip-almond-520.webp 520w, /images/almond-nail-designs/11-pastel-french-tip-almond.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/almond-nail-designs/11-pastel-french-tip-almond.webp" data-pin-description="Pastel French Tip Almond — the French tip, in spring colors." data-pin-url="https://coutureblush.com/articles/almond-nail-designs/" />
+ <figcaption>Pastel French Tip Almond — the French tip, in spring colors.</figcaption>
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Falmond-nail-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Falmond-nail-designs%2F11-pastel-french-tip-almond.webp&description=Pastel%20French%20Tip%20Almond%20%E2%80%94%20the%20French%20tip%2C%20in%20spring%20colours.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Pastel French Tip Almond to Pinterest">Save</a>
 </figure>
 
-Pastel French tips keep the classic French shape and swap the white for soft colour: baby pink, sky blue, lilac, or mint, one colour on every nail or a different pastel on each. On an almond shape the coloured tip looks fresh and playful without losing the French elegance. It suits spring, summer, and anyone who wants colour without committing to a full-colour manicure.
+Pastel French tips keep the classic French shape and swap the white for soft color: baby pink, sky blue, lilac, or mint, one color on every nail or a different pastel on each. On an almond shape the colored tip looks fresh and playful without losing the French elegance. It suits spring, summer, and anyone who wants color without committing to a full-color manicure.
 
 ### 12. Deep French Tip Almond
 
@@ -169,7 +170,7 @@ The deep French takes the classic tip further down the nail, so the white covers
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Falmond-nail-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Falmond-nail-designs%2F13-reverse-french-almond.webp&description=Reverse%20French%20Almond%20%E2%80%94%20the%20French%20tip%2C%20turned%20upside%20down.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Reverse French Almond to Pinterest">Save</a>
 </figure>
 
-The reverse French puts the white at the base of the nail, not the tip: a neat half-moon at the cuticle, with the rest of the nail in a sheer nude or soft colour. On an almond shape it is elegant and a little unexpected, and it suits anyone who likes the French idea but wants something different. It also grows out gracefully, because the half-moon sits at the cuticle where regrowth shows least.
+The reverse French puts the white at the base of the nail, not the tip: a neat half-moon at the cuticle, with the rest of the nail in a sheer nude or soft color. On an almond shape it is elegant and a little unexpected, and it suits anyone who likes the French idea but wants something different. It also grows out gracefully, because the half-moon sits at the cuticle where regrowth shows least.
 
 ### 14. French Tip with a Gold Line
 
@@ -179,7 +180,7 @@ The reverse French puts the white at the base of the nail, not the tip: a neat h
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Falmond-nail-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Falmond-nail-designs%2F14-gold-line-french-almond.webp&description=French%20Tip%20with%20a%20Gold%20Line%20%E2%80%94%20a%20thin%20line%20of%20gold%2C%20and%20the%20French%20feels%20new.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save French Tip with a Gold Line to Pinterest">Save</a>
 </figure>
 
-A thin gold line along the smile line turns a classic French tip into something special: the white tip, the sheer base, and a hairline of metallic gold between them. On an almond shape the gold catches the light and makes the manicure look expensive without any stones or glitter. It suits weddings, evenings, and gold jewellery.
+A thin gold line along the smile line turns a classic French tip into something special: the white tip, the sheer base, and a hairline of metallic gold between them. On an almond shape the gold catches the light and makes the manicure look expensive without any stones or glitter. It suits weddings, evenings, and gold jewelry.
 
 ### 15. V-Shaped French Almond
 
@@ -189,11 +190,11 @@ A thin gold line along the smile line turns a classic French tip into something 
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Falmond-nail-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Falmond-nail-designs%2F15-v-shaped-french-almond.webp&description=V-Shaped%20French%20Almond%20%E2%80%94%20the%20French%20tip%2C%20with%20a%20point.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save V-Shaped French Almond to Pinterest">Save</a>
 </figure>
 
-The V-shaped French replaces the curved smile line with a sharp chevron point, so the tip comes to a neat V in the centre of the nail. On an almond shape the point echoes the taper of the nail and makes the fingers look even longer. It suits medium and long lengths and anyone who likes a modern, graphic look. It is the French to choose when the classic curve feels too soft.
+The V-shaped French replaces the curved smile line with a sharp chevron point, so the tip comes to a neat V in the center of the nail. On an almond shape the point echoes the taper of the nail and makes the fingers look even longer. It suits medium and long lengths and anyone who likes a modern, graphic look. It is the French to choose when the classic curve feels too soft.
 
 ## Ombre & Gradient Almond Nails
 
-Ombre is the softest way to wear colour on almond nails: one shade fading into another, with no hard line anywhere. These seven gradients run from the barely-there baby boomer to a deep berry fade for evenings.
+Ombre is the softest way to wear color on almond nails: one shade fading into another, with no hard line anywhere. These seven gradients run from the barely-there baby boomer to a deep berry fade for evenings.
 
 ### 16. Baby Boomer Almond
 
@@ -243,7 +244,7 @@ Coffee ombre fades from a deep espresso brown at the cuticle to a milky beige at
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Falmond-nail-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Falmond-nail-designs%2F20-lilac-ombre-almond.webp&description=Lilac%20Ombre%20Almond%20%E2%80%94%20soft%20purple%2C%20fading%20to%20almost%20white.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Lilac Ombre Almond to Pinterest">Save</a>
 </figure>
 
-Lilac ombre fades from a soft purple at the base to the palest lilac at the tip, so the manicure looks cool, fresh, and a little dreamy. On an almond shape the purple gradient is gentle rather than bold, and it suits spring, cool skin tones, and silver jewellery. It pairs with grey, white, and denim, and it is the ombre to choose when pink feels too expected.
+Lilac ombre fades from a soft purple at the base to the palest lilac at the tip, so the manicure looks cool, fresh, and a little dreamy. On an almond shape the purple gradient is gentle rather than bold, and it suits spring, cool skin tones, and silver jewelry. It pairs with gray, white, and denim, and it is the ombre to choose when pink feels too expected.
 
 ### 21. Peach Ombre Almond
 
@@ -253,7 +254,7 @@ Lilac ombre fades from a soft purple at the base to the palest lilac at the tip,
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Falmond-nail-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Falmond-nail-designs%2F21-peach-ombre-almond.webp&description=Peach%20Ombre%20Almond%20%E2%80%94%20warm%2C%20sunny%2C%20and%20soft%20at%20once.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Peach Ombre Almond to Pinterest">Save</a>
 </figure>
 
-Peach ombre fades from a soft coral at the cuticle to a pale peach at the tip, so the manicure looks warm and sunny without being bright. On an almond shape the peach gradient suits warm skin tones beautifully and pairs with gold jewellery, cream outfits, and summer dresses. It is the ombre to choose for a holiday or a warm-weather wedding.
+Peach ombre fades from a soft coral at the cuticle to a pale peach at the tip, so the manicure looks warm and sunny without being bright. On an almond shape the peach gradient suits warm skin tones beautifully and pairs with gold jewelry, cream outfits, and summer dresses. It is the ombre to choose for a holiday or a warm-weather wedding.
 
 ### 22. Berry Ombre Almond
 
@@ -263,7 +264,7 @@ Peach ombre fades from a soft coral at the cuticle to a pale peach at the tip, s
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Falmond-nail-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Falmond-nail-designs%2F22-berry-ombre-almond.webp&description=Berry%20Ombre%20Almond%20%E2%80%94%20plum%20to%20pink%2C%20for%20evenings%20and%20autumn.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Berry Ombre Almond to Pinterest">Save</a>
 </figure>
 
-Berry ombre is the evening ombre: a deep plum or burgundy at the base fading into a soft pink at the tip. On an almond shape the dark-to-light gradient is dramatic without being heavy, and it suits autumn, winter, and evening occasions. It pairs with dark outfits and gold jewellery, and it flatters warm and cool skin alike — the plum has enough red to suit both.
+Berry ombre is the evening ombre: a deep plum or burgundy at the base fading into a soft pink at the tip. On an almond shape the dark-to-light gradient is dramatic without being heavy, and it suits autumn, winter, and evening occasions. It pairs with dark outfits and gold jewelry, and it flatters warm and cool skin alike — the plum has enough red to suit both.
 
 ## Glitter & Art Almond Nails
 
@@ -277,7 +278,7 @@ The last group is the most decorative: glitter, rhinestones, flowers, marble, ch
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Falmond-nail-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Falmond-nail-designs%2F23-gold-glitter-accent-almond.webp&description=Gold%20Glitter%20Accent%20Almond%20%E2%80%94%20one%20glitter%20nail%2C%20and%20the%20whole%20manicure%20shines.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Gold Glitter Accent Almond to Pinterest">Save</a>
 </figure>
 
-One gold glitter accent nail is the easiest way to add sparkle to an almond manicure: nine nails in a soft nude, and the ring finger in fine gold glitter. On an almond shape the glitter catches the light every time the hand moves, so a single accent is enough. It suits parties, the holidays, and weddings, and it pairs with gold jewellery.
+One gold glitter accent nail is the easiest way to add sparkle to an almond manicure: nine nails in a soft nude, and the ring finger in fine gold glitter. On an almond shape the glitter catches the light every time the hand moves, so a single accent is enough. It suits parties, the holidays, and weddings, and it pairs with gold jewelry.
 
 ### 24. Silver Glitter Fade Almond
 
@@ -287,7 +288,7 @@ One gold glitter accent nail is the easiest way to add sparkle to an almond mani
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Falmond-nail-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Falmond-nail-designs%2F24-silver-glitter-fade-almond.webp&description=Silver%20Glitter%20Fade%20Almond%20%E2%80%94%20glitter%20that%20fades%20in%20from%20the%20tip.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Silver Glitter Fade Almond to Pinterest">Save</a>
 </figure>
 
-A silver glitter fade puts the sparkle where it belongs: dense glitter at the tip, fading into a sheer nude at the base, so the manicure looks like it is dusted with frost. On an almond shape the fade follows the taper of the nail and looks delicate rather than heavy. It suits winter, evenings, and New Year parties, and it pairs with silver jewellery and dark outfits.
+A silver glitter fade puts the sparkle where it belongs: dense glitter at the tip, fading into a sheer nude at the base, so the manicure looks like it is dusted with frost. On an almond shape the fade follows the taper of the nail and looks delicate rather than heavy. It suits winter, evenings, and New Year parties, and it pairs with silver jewelry and dark outfits.
 
 ### 25. Rhinestone Almond
 
@@ -312,12 +313,12 @@ Floral almond nails paint small flowers — daisies, tiny roses, or simple five-
 ### 27. Marble Almond
 
 <figure class="design-photo">
- <img src="/images/almond-nail-designs/27-marble-almond.webp" alt="Marble almond nails with white and grey marble veining, tight close-up, fair skin, marble background" width="1000" height="1500" loading="lazy" srcset="/images/almond-nail-designs/27-marble-almond-520.webp 520w, /images/almond-nail-designs/27-marble-almond.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/almond-nail-designs/27-marble-almond.webp" data-pin-description="Marble Almond — stone, in miniature, on every nail." data-pin-url="https://coutureblush.com/articles/almond-nail-designs/" />
+ <img src="/images/almond-nail-designs/27-marble-almond.webp" alt="Marble almond nails with white and gray marble veining, tight close-up, fair skin, marble background" width="1000" height="1500" loading="lazy" srcset="/images/almond-nail-designs/27-marble-almond-520.webp 520w, /images/almond-nail-designs/27-marble-almond.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/almond-nail-designs/27-marble-almond.webp" data-pin-description="Marble Almond — stone, in miniature, on every nail." data-pin-url="https://coutureblush.com/articles/almond-nail-designs/" />
  <figcaption>Marble Almond — stone, in miniature, on every nail.</figcaption>
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Falmond-nail-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Falmond-nail-designs%2F27-marble-almond.webp&description=Marble%20Almond%20%E2%80%94%20stone%2C%20in%20miniature%2C%20on%20every%20nail.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Marble Almond to Pinterest">Save</a>
 </figure>
 
-Marble almond nails swirl white, grey, and a touch of gold into a stone effect on every nail, so the manicure looks like polished marble. On an almond shape the veining follows the length of the nail and looks refined rather than busy. It suits every season and pairs with silver or gold jewellery alike. Keep the base pale so the veins stay visible.
+Marble almond nails swirl white, gray, and a touch of gold into a stone effect on every nail, so the manicure looks like polished marble. On an almond shape the veining follows the length of the nail and looks refined rather than busy. It suits every season and pairs with silver or gold jewelry alike. Keep the base pale so the veins stay visible.
 
 ### 28. Chrome Almond
 
@@ -351,7 +352,7 @@ Gold foil presses tiny flakes of gold leaf onto a nude or blush almond base, so 
 
 ## How to Style and Care for Almond Nails
 
-Almond nails need a little more care than square nails, because the tapered tip is thinner and can catch. File in one direction only, from the side toward the centre, and never saw back and forth — sawing splits the free edge. Keep the sides gently tapered and the tip softly rounded; if the tip gets too sharp, it is a stiletto, not an almond, and it will break sooner.
+Almond nails need a little more care than square nails, because the tapered tip is thinner and can catch. File in one direction only, from the side toward the center, and never saw back and forth — sawing splits the free edge. Keep the sides gently tapered and the tip softly rounded; if the tip gets too sharp, it is a stiletto, not an almond, and it will break sooner.
 
 Wear gloves for washing up and cleaning, because water and chemicals soften the nails and lift the polish. Apply cuticle oil every evening — it keeps the nails flexible, which stops the tips from snapping.
 
@@ -383,8 +384,8 @@ It depends on your hands and your life. Almond nails lengthen the fingers and lo
 
 Yes, most of them. Everyday nudes, French tips, and glitter accents are easy at home with a good file, a steady hand, and a fine detail brush. Ombre gradients and chrome need a sponge or chrome powder and more practice, and the baby boomer is best left to a nail technician, because the blend is hard to get smooth without an airbrush or gel. Start with the simple designs and build up.
 
-### What colours suit almond nails?
+### What colors suit almond nails?
 
-Almost every colour suits the almond shape, because the taper flatters the polish. Nudes, blush, and milky white are the most elegant everyday choices; red and black are the most dramatic; pastels and ombre gradients suit spring and summer. If you are unsure, start with a nude that matches your skin tone — it suits every outfit and every occasion.
+Almost every color suits the almond shape, because the taper flatters the polish. Nudes, blush, and milky white are the most elegant everyday choices; red and black are the most dramatic; pastels and ombre gradients suit spring and summer. If you are unsure, start with a nude that matches your skin tone — it suits every outfit and every occasion.
 
-Thirty almond nail designs, one shape: the almond taper flatters every hand, every length, and every colour in this list. Pick the design that suits your day, and let the shape do the rest.
+Thirty almond nail designs, one shape: the almond taper flatters every hand, every length, and every color in this list. Pick the design that suits your day, and let the shape do the rest.
