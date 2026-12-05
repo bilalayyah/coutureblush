@@ -249,7 +249,7 @@ Beach waves are loose, tousled, uneven waves — the opposite of Hollywood waves
 <figure class="design-photo">
   <img src="/images/hairstyles-for-women-long-hair/21-sleek-straight.webp" alt="Pin-straight glossy long black hair with a center parting" width="1000" height="1500" loading="lazy" srcset="/images/hairstyles-for-women-long-hair/21-sleek-straight-520.webp 520w, /images/hairstyles-for-women-long-hair/21-sleek-straight.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/hairstyles-for-women-long-hair/21-sleek-straight.webp" data-pin-description="Sleek Straight — glass-smooth length, center-parted and polished." data-pin-url="https://coutureblush.com/articles/hairstyles-for-women-long-hair/" />
   <figcaption>Sleek Straight — glass-smooth length, center-parted and polished.</figcaption>
-  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhairstyles-for-women-long-hair%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhairstyles-for-women-long-hair%2F21-sleek-straight.webp&description=Sleek%20Straight%20%E2%80%94%20glass-smooth%20length%2C%20centre-parted%20and%20polished.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Sleek Straight to Pinterest">Save</a>
+  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhairstyles-for-women-long-hair%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhairstyles-for-women-long-hair%2F21-sleek-straight.webp&description=Sleek%20Straight%20%E2%80%94%20glass-smooth%20length%2C%20center-parted%20and%20polished.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Sleek Straight to Pinterest">Save</a>
 </figure>
 
 Sleek straight hair is long hair ironed perfectly smooth: center-parted, glossy, and completely free of frizz. It is the most minimal style here — nothing to pin, nothing to braid — and it suits fine to medium hair best, because the straightness shows off shine rather than volume. It takes fifteen minutes with a flat iron on dry hair, and it needs heat protectant every single time. A drop of smoothing serum on the ends keeps them looking healthy.
@@ -368,7 +368,7 @@ A low chignon or a half-up braid. Both are polished and elegant, and neither loo
 
 ### How often should long hair be trimmed?
 
-Every eight to twelve weeks. Split ends travel up the hair shaft, so trimming a centimetre now prevents losing several later. If the ends feel rough, look see-through, or tangle easily, you have waited too long. A trim is maintenance — it is what keeps long hair looking long.
+Every eight to twelve weeks. Split ends travel up the hair shaft, so trimming a centimeter now prevents losing several later. If the ends feel rough, look see-through, or tangle easily, you have waited too long. A trim is maintenance — it is what keeps long hair looking long.
 
 ### Can I do these styles without heat?
 

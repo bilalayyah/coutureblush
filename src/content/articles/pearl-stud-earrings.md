@@ -28,9 +28,9 @@ A note on the photos: the images in this gallery are AI-generated inspiration ph
 
 ## How to Choose Pearl Stud Earrings
 
-Start with the pearl type, because it decides the look, the size, and the feel of the pair. Akoya pearls are the classic round white pearl: small, perfectly round, and sharply lustrous, usually 6 to 8 millimetres. Freshwater pearls are the softer, more varied choice — round, button, or baroque shapes, with a gentle satin glow, often a little larger for the same look. South Sea pearls are the large ones, 9 to 15 millimetres, white or golden, with a thick satin lustre. Tahitian pearls are the dark ones — gray, charcoal, or peacock green — for evening wear and cool skin tones.
+Start with the pearl type, because it decides the look, the size, and the feel of the pair. Akoya pearls are the classic round white pearl: small, perfectly round, and sharply lustrous, usually 6 to 8 millimeters. Freshwater pearls are the softer, more varied choice — round, button, or baroque shapes, with a gentle satin glow, often a little larger for the same look. South Sea pearls are the large ones, 9 to 15 millimeters, white or golden, with a thick satin lustre. Tahitian pearls are the dark ones — gray, charcoal, or peacock green — for evening wear and cool skin tones.
 
-Lustre is the next thing to check. Hold the pearl in daylight and look at your reflection in it: a good pearl shows a sharp, clear reflection, while a dull pearl shows a hazy one. Size follows: 6 to 7 millimetres is the everyday size, 7 to 8 is the classic, and 9 and above is a statement. Smaller studs suit petite faces and second piercings; larger studs suit longer faces and hair worn up. Shape is about character — round is the classic, baroque is the artistic choice, button sits closest to the ear.
+Lustre is the next thing to check. Hold the pearl in daylight and look at your reflection in it: a good pearl shows a sharp, clear reflection, while a dull pearl shows a hazy one. Size follows: 6 to 7 millimeters is the everyday size, 7 to 8 is the classic, and 9 and above is a statement. Smaller studs suit petite faces and second piercings; larger studs suit longer faces and hair worn up. Shape is about character — round is the classic, baroque is the artistic choice, button sits closest to the ear.
 
 Settings and metals come next. A prong setting shows the most pearl; a bezel or cup setting holds it more securely and suits everyday wear. Match the metal to the rest of your jewelry: yellow gold warms a white pearl and suits warm skin tones, white gold or platinum cools it and suits cool tones, and rose gold softens it for a romantic look. For sensitive ears, choose a solid gold or titanium post with no nickel anywhere.
 
@@ -45,10 +45,10 @@ The classics lead this list: round Akoya and freshwater pearls, small and large 
 <figure class="design-photo">
   <img src="/images/pearl-stud-earrings/01-classic-round-akoya.webp" alt="Classic round Akoya pearl stud earrings, lustrous white pearls in gold settings" width="1000" height="1500" loading="lazy" srcset="/images/pearl-stud-earrings/01-classic-round-akoya-520.webp 520w, /images/pearl-stud-earrings/01-classic-round-akoya.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/pearl-stud-earrings/01-classic-round-akoya.webp" data-pin-description="Classic Round Akoya Pearl Studs — the pair every jewelry box starts with." data-pin-url="https://coutureblush.com/articles/pearl-stud-earrings/" />
   <figcaption>Classic Round Akoya Pearl Studs — the pair every jewelry box starts with.</figcaption>
-  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fpearl-stud-earrings%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fpearl-stud-earrings%2F01-classic-round-akoya.webp&description=Classic%20Round%20Akoya%20Pearl%20Studs%20%E2%80%94%20the%20pair%20every%20jewellery%20box%20starts%20with.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Classic Round Akoya Pearl Studs to Pinterest">Save</a>
+  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fpearl-stud-earrings%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fpearl-stud-earrings%2F01-classic-round-akoya.webp&description=Classic%20Round%20Akoya%20Pearl%20Studs%20%E2%80%94%20the%20pair%20every%20jewelry%20box%20starts%20with.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Classic Round Akoya Pearl Studs to Pinterest">Save</a>
 </figure>
 
-Akoya pearls are the classic pearl stud: small, round, and white, with a sharp, mirror-like lustre that no other pearl quite matches. Grown in saltwater, they are the pearls most people picture when they hear the words pearl studs — smooth, bright, and perfectly round. They suit every occasion, from a wedding to a workday, and every age. Choose a 7 to 8 millimetre pair for the classic look, in yellow or white gold. Akoya studs are the pair to buy first, because they go with everything.
+Akoya pearls are the classic pearl stud: small, round, and white, with a sharp, mirror-like lustre that no other pearl quite matches. Grown in saltwater, they are the pearls most people picture when they hear the words pearl studs — smooth, bright, and perfectly round. They suit every occasion, from a wedding to a workday, and every age. Choose a 7 to 8 millimeter pair for the classic look, in yellow or white gold. Akoya studs are the pair to buy first, because they go with everything.
 
 ### 2. Round Freshwater Pearl Studs
 
@@ -58,27 +58,27 @@ Akoya pearls are the classic pearl stud: small, round, and white, with a sharp, 
   <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fpearl-stud-earrings%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fpearl-stud-earrings%2F02-round-freshwater-pearl.webp&description=Round%20Freshwater%20Pearl%20Studs%20%E2%80%94%20soft%20lustre%2C%20gentle%20glow%2C%20everyday%20ease.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Round Freshwater Pearl Studs to Pinterest">Save</a>
 </figure>
 
-Round freshwater pearl studs are the softer, more relaxed version of the classic: grown in freshwater, they have a gentle satin glow rather than a sharp mirror shine, and a slightly warmer white. They are usually a little larger than Akoya studs at the same size range, and they suit everyday wear beautifully — jeans, a work shirt, a summer dress. They are also the most forgiving first pair: durable, comfortable, and easy to wear daily. Choose a 7 to 8 millimetre pair with a smooth surface and matching lustre.
+Round freshwater pearl studs are the softer, more relaxed version of the classic: grown in freshwater, they have a gentle satin glow rather than a sharp mirror shine, and a slightly warmer white. They are usually a little larger than Akoya studs at the same size range, and they suit everyday wear beautifully — jeans, a work shirt, a summer dress. They are also the most forgiving first pair: durable, comfortable, and easy to wear daily. Choose a 7 to 8 millimeter pair with a smooth surface and matching lustre.
 
 ### 3. Small Round Pearl Studs
 
 <figure class="design-photo">
-  <img src="/images/pearl-stud-earrings/03-small-round-pearl-studs.webp" alt="Small round pearl stud earrings, delicate 6 millimetre pearls" width="1000" height="1500" loading="lazy" srcset="/images/pearl-stud-earrings/03-small-round-pearl-studs-520.webp 520w, /images/pearl-stud-earrings/03-small-round-pearl-studs.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/pearl-stud-earrings/03-small-round-pearl-studs.webp" data-pin-description="Small Round Pearl Studs — barely there, quietly perfect." data-pin-url="https://coutureblush.com/articles/pearl-stud-earrings/" />
+  <img src="/images/pearl-stud-earrings/03-small-round-pearl-studs.webp" alt="Small round pearl stud earrings, delicate 6 millimeter pearls" width="1000" height="1500" loading="lazy" srcset="/images/pearl-stud-earrings/03-small-round-pearl-studs-520.webp 520w, /images/pearl-stud-earrings/03-small-round-pearl-studs.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/pearl-stud-earrings/03-small-round-pearl-studs.webp" data-pin-description="Small Round Pearl Studs — barely there, quietly perfect." data-pin-url="https://coutureblush.com/articles/pearl-stud-earrings/" />
   <figcaption>Small Round Pearl Studs — barely there, quietly perfect.</figcaption>
   <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fpearl-stud-earrings%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fpearl-stud-earrings%2F03-small-round-pearl-studs.webp&description=Small%20Round%20Pearl%20Studs%20%E2%80%94%20barely%20there%2C%20quietly%20perfect.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Small Round Pearl Studs to Pinterest">Save</a>
 </figure>
 
-Small round pearl studs — about 6 millimetres — are the most understated pair in this list: a tiny glint of pearl on the earlobe, visible without being obvious. They suit minimal looks and office wear, and they are the best pearl stud for anyone who finds larger pearls too much. They suit petite faces and short hair, where a large pearl would overwhelm. Wear them alone for a clean look, or pair them with a tiny gold huggie above for a soft stack. Small studs are the pair you never take off.
+Small round pearl studs — about 6 millimeters — are the most understated pair in this list: a tiny glint of pearl on the earlobe, visible without being obvious. They suit minimal looks and office wear, and they are the best pearl stud for anyone who finds larger pearls too much. They suit petite faces and short hair, where a large pearl would overwhelm. Wear them alone for a clean look, or pair them with a tiny gold huggie above for a soft stack. Small studs are the pair you never take off.
 
 ### 4. Large Round Pearl Studs
 
 <figure class="design-photo">
-  <img src="/images/pearl-stud-earrings/04-large-round-pearl-studs.webp" alt="Large round pearl stud earrings, bold 10 millimetre pearls" width="1000" height="1500" loading="lazy" srcset="/images/pearl-stud-earrings/04-large-round-pearl-studs-520.webp 520w, /images/pearl-stud-earrings/04-large-round-pearl-studs.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/pearl-stud-earrings/04-large-round-pearl-studs.webp" data-pin-description="Large Round Pearl Studs — one bold pearl, no apology." data-pin-url="https://coutureblush.com/articles/pearl-stud-earrings/" />
+  <img src="/images/pearl-stud-earrings/04-large-round-pearl-studs.webp" alt="Large round pearl stud earrings, bold 10 millimeter pearls" width="1000" height="1500" loading="lazy" srcset="/images/pearl-stud-earrings/04-large-round-pearl-studs-520.webp 520w, /images/pearl-stud-earrings/04-large-round-pearl-studs.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/pearl-stud-earrings/04-large-round-pearl-studs.webp" data-pin-description="Large Round Pearl Studs — one bold pearl, no apology." data-pin-url="https://coutureblush.com/articles/pearl-stud-earrings/" />
   <figcaption>Large Round Pearl Studs — one bold pearl, no apology.</figcaption>
   <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fpearl-stud-earrings%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fpearl-stud-earrings%2F04-large-round-pearl-studs.webp&description=Large%20Round%20Pearl%20Studs%20%E2%80%94%20one%20bold%20pearl%2C%20no%20apology.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Large Round Pearl Studs to Pinterest">Save</a>
 </figure>
 
-Large round pearl studs — 9 to 10 millimetres — make a statement with a single pearl: the size is the whole design. They suit evenings and occasions, and anyone who wants the pearl to be noticed, and they look best with hair worn up, where the full pearl is visible. A large pearl also suits a longer face, because the round shape adds width. Choose a pair with strong lustre and a smooth surface, because a large pearl shows every flaw. Keep the rest of the jewelry minimal, so the pearl stays the focus.
+Large round pearl studs — 9 to 10 millimeters — make a statement with a single pearl: the size is the whole design. They suit evenings and occasions, and anyone who wants the pearl to be noticed, and they look best with hair worn up, where the full pearl is visible. A large pearl also suits a longer face, because the round shape adds width. Choose a pair with strong lustre and a smooth surface, because a large pearl shows every flaw. Keep the rest of the jewelry minimal, so the pearl stays the focus.
 
 ### 5. South Sea White Pearl Studs
 
@@ -88,7 +88,7 @@ Large round pearl studs — 9 to 10 millimetres — make a statement with a sing
   <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fpearl-stud-earrings%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fpearl-stud-earrings%2F05-south-sea-white-pearl.webp&description=South%20Sea%20White%20Pearl%20Studs%20%E2%80%94%20large%2C%20satiny%2C%20and%20quietly%20luxurious.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save South Sea White Pearl Studs to Pinterest">Save</a>
 </figure>
 
-South Sea white pearls are the largest white pearls there are — usually 9 to 13 millimetres — with a thick nacre layer and a soft, satiny lustre rather than a sharp shine. They suit formal occasions and evening wear, and anyone who wants a white pearl with presence. Because they are large, they suit longer faces and hair worn up, where the pearl is fully visible. Look for a smooth surface and an even white color. A South Sea pair is the heirloom of the list — the one you keep for decades.
+South Sea white pearls are the largest white pearls there are — usually 9 to 13 millimeters — with a thick nacre layer and a soft, satiny lustre rather than a sharp shine. They suit formal occasions and evening wear, and anyone who wants a white pearl with presence. Because they are large, they suit longer faces and hair worn up, where the pearl is fully visible. Look for a smooth surface and an even white color. A South Sea pair is the heirloom of the list — the one you keep for decades.
 
 ### 6. Perfectly Matched Round Pearl Pair
 
@@ -270,7 +270,7 @@ Golden pearls are warm champagne to deep gold, grown in the same oysters as whit
   <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fpearl-stud-earrings%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fpearl-stud-earrings%2F22-mismatched-modern-pearl-studs.webp&description=Modern%20Mismatched%20Pearl%20Studs%20%E2%80%94%20two%20pearls%2C%20deliberately%20different.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Modern Mismatched Pearl Studs to Pinterest">Save</a>
 </figure>
 
-Modern mismatched pearl studs break the matching rule on purpose: a round white pearl in one ear and a baroque or colored pearl in the other. The mismatch is the design — playful, modern, and confident — and it suits anyone who likes jewelry with a sense of humour. Keep the two pearls related in some way, the same lustre or the same metal, so the pair reads as intentional rather than accidental. Mismatched studs suit casual days, creative outfits, and anyone who wants their pearls to start a conversation.
+Modern mismatched pearl studs break the matching rule on purpose: a round white pearl in one ear and a baroque or colored pearl in the other. The mismatch is the design — playful, modern, and confident — and it suits anyone who likes jewelry with a sense of humor. Keep the two pearls related in some way, the same lustre or the same metal, so the pair reads as intentional rather than accidental. Mismatched studs suit casual days, creative outfits, and anyone who wants their pearls to start a conversation.
 
 ## How to Wear and Care for Pearl Stud Earrings
 
@@ -290,15 +290,15 @@ If you liked these pearl studs, see our [24 Wedding Earrings That Complete the L
 
 ### What are pearl stud earrings?
 
-Pearl stud earrings are earrings made from a single pearl set on a post, worn on the earlobe. A small back holds the pearl in place on the front of the lobe. They range from tiny 6 millimetre studs to large 10 millimetre statement pairs, in round, button, baroque, and drop shapes.
+Pearl stud earrings are earrings made from a single pearl set on a post, worn on the earlobe. A small back holds the pearl in place on the front of the lobe. They range from tiny 6 millimeter studs to large 10 millimeter statement pairs, in round, button, baroque, and drop shapes.
 
 ### What is the difference between Akoya and freshwater pearls?
 
-Akoya pearls are saltwater pearls: small, perfectly round, and sharply lustrous, usually 6 to 8 millimetres, with a bright white color. Freshwater pearls come in more shapes — round, button, baroque — with a softer, satin glow, and they are often a little larger. Akoya is the classic; freshwater is the softer, more varied choice.
+Akoya pearls are saltwater pearls: small, perfectly round, and sharply lustrous, usually 6 to 8 millimeters, with a bright white color. Freshwater pearls come in more shapes — round, button, baroque — with a softer, satin glow, and they are often a little larger. Akoya is the classic; freshwater is the softer, more varied choice.
 
 ### What size pearl studs should I choose?
 
-For everyday wear, 6 to 7 millimetres is the most comfortable and versatile size. For the classic look, choose 7 to 8 millimetres — the size most people picture when they think of pearl studs. For a statement, go 9 millimetres or larger. Smaller studs suit petite faces and second piercings; larger studs suit longer faces and hair worn up.
+For everyday wear, 6 to 7 millimeters is the most comfortable and versatile size. For the classic look, choose 7 to 8 millimeters — the size most people picture when they think of pearl studs. For a statement, go 9 millimeters or larger. Smaller studs suit petite faces and second piercings; larger studs suit longer faces and hair worn up.
 
 ### Are pearl stud earrings good for a wedding?
 
@@ -310,7 +310,7 @@ Wipe them with a soft, damp cloth after every wear — that is usually all they 
 
 ### Can I wear pearl studs every day?
 
-Yes — small to medium pearl studs are made for everyday wear. Choose a secure post back and a 6 to 8 millimetre size, and the pair will be comfortable from morning to night. Put them on last, wipe them after wearing, and take them off before swimming or the gym.
+Yes — small to medium pearl studs are made for everyday wear. Choose a secure post back and a 6 to 8 millimeter size, and the pair will be comfortable from morning to night. Put them on last, wipe them after wearing, and take them off before swimming or the gym.
 
 ### Do pearl stud earrings suit sensitive ears?
 
