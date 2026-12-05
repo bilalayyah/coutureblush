@@ -28,7 +28,7 @@ A note on the photos: the images in this gallery are AI-generated inspiration ph
 
 ## How to Choose Hoop Earrings
 
-Start with size, because it decides everything else. Hoops are measured by diameter: tiny huggies are about 10 to 12 millimetres, small everyday hoops about 15 to 20, medium hoops about 25 to 35, and large statement hoops 40 and above. If you are new to hoops, start medium — about 25 millimetres — because it suits most faces and most occasions, and you can go smaller or larger from there.
+Start with size, because it decides everything else. Hoops are measured by diameter: tiny huggies are about 10 to 12 millimeters, small everyday hoops about 15 to 20, medium hoops about 25 to 35, and large statement hoops 40 and above. If you are new to hoops, start medium — about 25 millimeters — because it suits most faces and most occasions, and you can go smaller or larger from there.
 
 Face shape is about balance. A round face usually suits longer, slimmer hoops, because the vertical line lengthens it. A long face usually suits rounder, wider hoops, which add width. A square jaw softens with round hoops, and an oval face suits almost everything. These are tendencies, not laws — if you love a pair, try it on.
 
@@ -48,7 +48,7 @@ The classics lead this list: medium gold hoops, polished silver, rose gold, thin
   <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhoop-earrings%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhoop-earrings%2F01-classic-medium-gold-hoops.webp&description=Classic%20Medium%20Gold%20Hoops%20%E2%80%94%20the%20pair%20that%20goes%20with%20everything.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Classic Medium Gold Hoops to Pinterest">Save</a>
 </figure>
 
-The classic medium gold hoop is the pair every jewelry box starts with: a smooth polished circle, about 25 to 30 millimetres across, in warm yellow gold. It suits every face shape and every occasion — office, dinner, weekend — because it is noticeable without being loud. It frames the face, catches the light, and pairs with a gold chain, a watch, or nothing at all. Choose a hinged clasp for security, and a hollow tube if you want the size without the weight.
+The classic medium gold hoop is the pair every jewelry box starts with: a smooth polished circle, about 25 to 30 millimeters across, in warm yellow gold. It suits every face shape and every occasion — office, dinner, weekend — because it is noticeable without being loud. It frames the face, catches the light, and pairs with a gold chain, a watch, or nothing at all. Choose a hinged clasp for security, and a hollow tube if you want the size without the weight.
 
 ### 2. Polished Silver Hoops
 
@@ -78,7 +78,7 @@ Rose gold hoops are warm, blush-toned gold, and they suit romantic color palette
   <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhoop-earrings%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhoop-earrings%2F04-thin-delicate-gold-hoops.webp&description=Thin%20Delicate%20Gold%20Hoops%20%E2%80%94%20barely%20there%2C%20always%20right.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Thin Delicate Gold Hoops to Pinterest">Save</a>
 </figure>
 
-Thin delicate hoops are fine gold wire, barely a millimetre thick, in a small to medium diameter. They are the most understated hoop there is: they catch the light without drawing attention, and they suit minimal looks, office wear, and anyone who finds larger hoops too much. They are also the best hoop for stacking — wear one in the first piercing and a tiny stud above it. Because the wire is fine, choose a hinged clasp rather than a wire hook, so the hoop keeps its shape.
+Thin delicate hoops are fine gold wire, barely a millimeter thick, in a small to medium diameter. They are the most understated hoop there is: they catch the light without drawing attention, and they suit minimal looks, office wear, and anyone who finds larger hoops too much. They are also the best hoop for stacking — wear one in the first piercing and a tiny stud above it. Because the wire is fine, choose a hinged clasp rather than a wire hook, so the hoop keeps its shape.
 
 ### 5. Thick Bold Hoops
 
@@ -88,7 +88,7 @@ Thin delicate hoops are fine gold wire, barely a millimetre thick, in a small to
   <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhoop-earrings%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhoop-earrings%2F05-thick-bold-hoops.webp&description=Thick%20Bold%20Hoops%20%E2%80%94%20one%20strong%20line%2C%20no%20apology.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Thick Bold Hoops to Pinterest">Save</a>
 </figure>
 
-Thick bold hoops are a chunky polished tube, about 4 to 6 millimetres thick, in a medium diameter. They make a confident statement with a single clean line — no stones, no decoration, just the shape. They suit strong features, sleek hair pulled back, and simple outfits, where the earring is the jewelry. Because thick hoops are heavier, choose a hollow tube and a secure hinged clasp, and keep the diameter medium rather than large, so the weight stays comfortable all day.
+Thick bold hoops are a chunky polished tube, about 4 to 6 millimeters thick, in a medium diameter. They make a confident statement with a single clean line — no stones, no decoration, just the shape. They suit strong features, sleek hair pulled back, and simple outfits, where the earring is the jewelry. Because thick hoops are heavier, choose a hollow tube and a secure hinged clasp, and keep the diameter medium rather than large, so the weight stays comfortable all day.
 
 ### 6. Two-Tone Gold and Silver Hoops
 
@@ -112,7 +112,7 @@ Huggies are tiny hoops that hug the earlobe — the name comes from the way they
   <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhoop-earrings%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhoop-earrings%2F07-small-gold-huggie-hoops.webp&description=Small%20Gold%20Huggie%20Hoops%20%E2%80%94%20tiny%20hoops%2C%20close%20to%20the%20ear.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Small Gold Huggie Hoops to Pinterest">Save</a>
 </figure>
 
-Small gold huggie hoops are tiny hoops, about 10 to 12 millimetres across, that sit close against the earlobe with a hinged clasp that clicks shut. They are the most wearable hoop there is: light, secure, and comfortable enough to sleep in. They suit minimal looks, office wear, and second piercings, and they stack beautifully — a huggie in the first piercing and a tiny stud above it. They work best with hair worn up or tucked behind the ear, where the small hoop is visible.
+Small gold huggie hoops are tiny hoops, about 10 to 12 millimeters across, that sit close against the earlobe with a hinged clasp that clicks shut. They are the most wearable hoop there is: light, secure, and comfortable enough to sleep in. They suit minimal looks, office wear, and second piercings, and they stack beautifully — a huggie in the first piercing and a tiny stud above it. They work best with hair worn up or tucked behind the ear, where the small hoop is visible.
 
 ### 8. Star Huggie Hoops
 
@@ -127,12 +127,12 @@ Star huggie hoops are tiny huggies with a small star on the front — the star i
 ### 9. Everyday Small Hoops
 
 <figure class="design-photo">
-  <img src="/images/hoop-earrings/09-everyday-small-hoops.webp" alt="Everyday small gold hoop earrings, 15 millimetre diameter, clean close-up" width="1000" height="1500" loading="lazy" srcset="/images/hoop-earrings/09-everyday-small-hoops-520.webp 520w, /images/hoop-earrings/09-everyday-small-hoops.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/hoop-earrings/09-everyday-small-hoops.webp" data-pin-description="Everyday Small Hoops — the pair you never take off." data-pin-url="https://coutureblush.com/articles/hoop-earrings/" />
+  <img src="/images/hoop-earrings/09-everyday-small-hoops.webp" alt="Everyday small gold hoop earrings, 15 millimeter diameter, clean close-up" width="1000" height="1500" loading="lazy" srcset="/images/hoop-earrings/09-everyday-small-hoops-520.webp 520w, /images/hoop-earrings/09-everyday-small-hoops.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/hoop-earrings/09-everyday-small-hoops.webp" data-pin-description="Everyday Small Hoops — the pair you never take off." data-pin-url="https://coutureblush.com/articles/hoop-earrings/" />
   <figcaption>Everyday Small Hoops — the pair you never take off.</figcaption>
   <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhoop-earrings%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhoop-earrings%2F09-everyday-small-hoops.webp&description=Everyday%20Small%20Hoops%20%E2%80%94%20the%20pair%20you%20never%20take%20off.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Everyday Small Hoops to Pinterest">Save</a>
 </figure>
 
-Everyday small hoops are the pair you put on in the morning and forget about: about 15 millimetres across, in polished gold or silver, light enough to wear all day and secure enough to sleep in. They suit every face and every outfit, from a work shirt to a weekend dress, because they are noticeable without being a statement. Choose a hinged clasp, a smooth finish with no sharp edges, and a metal that matches your usual jewelry — comfort matters most, because this is the pair you will wear most.
+Everyday small hoops are the pair you put on in the morning and forget about: about 15 millimeters across, in polished gold or silver, light enough to wear all day and secure enough to sleep in. They suit every face and every outfit, from a work shirt to a weekend dress, because they are noticeable without being a statement. Choose a hinged clasp, a smooth finish with no sharp edges, and a metal that matches your usual jewelry — comfort matters most, because this is the pair you will wear most.
 
 ### 10. Tiny Minimalist Hoops
 
@@ -142,7 +142,7 @@ Everyday small hoops are the pair you put on in the morning and forget about: ab
   <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhoop-earrings%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhoop-earrings%2F10-tiny-minimalist-hoops.webp&description=Tiny%20Minimalist%20Hoops%20%E2%80%94%20the%20smallest%20hoop%20that%20still%20counts.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Tiny Minimalist Hoops to Pinterest">Save</a>
 </figure>
 
-Tiny minimalist hoops are the smallest hoop that still counts: a fine gold circle, barely a centimetre across, that reads as a glint of gold on the ear rather than an earring. They suit minimalists, people with several piercings who want a row of tiny hoops, and anyone who finds even small hoops too much. They are the easiest hoop to wear with a necklace or a statement ring, because they stay out of the way. Buy them in a hinged click style, so the tiny clasp stays shut.
+Tiny minimalist hoops are the smallest hoop that still counts: a fine gold circle, barely a centimeter across, that reads as a glint of gold on the ear rather than an earring. They suit minimalists, people with several piercings who want a row of tiny hoops, and anyone who finds even small hoops too much. They are the easiest hoop to wear with a necklace or a statement ring, because they stay out of the way. Buy them in a hinged click style, so the tiny clasp stays shut.
 
 ## Statement and Large Hoops
 
@@ -151,19 +151,19 @@ Statement hoops are the ones people notice first: large diameters, chunky tubes,
 ### 11. Large Statement Gold Hoops
 
 <figure class="design-photo">
-  <img src="/images/hoop-earrings/11-large-statement-gold-hoops.webp" alt="Large statement gold hoop earrings, 50 millimetre diameter, bold close-up" width="1000" height="1500" loading="lazy" srcset="/images/hoop-earrings/11-large-statement-gold-hoops-520.webp 520w, /images/hoop-earrings/11-large-statement-gold-hoops.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/hoop-earrings/11-large-statement-gold-hoops.webp" data-pin-description="Large Statement Gold Hoops — the earring is the outfit." data-pin-url="https://coutureblush.com/articles/hoop-earrings/" />
+  <img src="/images/hoop-earrings/11-large-statement-gold-hoops.webp" alt="Large statement gold hoop earrings, 50 millimeter diameter, bold close-up" width="1000" height="1500" loading="lazy" srcset="/images/hoop-earrings/11-large-statement-gold-hoops-520.webp 520w, /images/hoop-earrings/11-large-statement-gold-hoops.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/hoop-earrings/11-large-statement-gold-hoops.webp" data-pin-description="Large Statement Gold Hoops — the earring is the outfit." data-pin-url="https://coutureblush.com/articles/hoop-earrings/" />
   <figcaption>Large Statement Gold Hoops — the earring is the outfit.</figcaption>
   <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhoop-earrings%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhoop-earrings%2F11-large-statement-gold-hoops.webp&description=Large%20Statement%20Gold%20Hoops%20%E2%80%94%20the%20earring%20is%20the%20outfit.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Large Statement Gold Hoops to Pinterest">Save</a>
 </figure>
 
-Large statement gold hoops are 40 to 60 millimetres across, and they are the earring, not an accessory: they frame the whole face, catch the light from across the room, and need nothing else. They suit evenings, occasions, and sleek hair pulled back, where the full circle is visible. Because large hoops are heavy, choose a hollow tube and a secure hinged clasp, and keep the rest of the jewelry minimal. Try them on for an hour at home first.
+Large statement gold hoops are 40 to 60 millimeters across, and they are the earring, not an accessory: they frame the whole face, catch the light from across the room, and need nothing else. They suit evenings, occasions, and sleek hair pulled back, where the full circle is visible. Because large hoops are heavy, choose a hollow tube and a secure hinged clasp, and keep the rest of the jewelry minimal. Try them on for an hour at home first.
 
 ### 12. Chunky Resin Hoops
 
 <figure class="design-photo">
   <img src="/images/hoop-earrings/12-chunky-resin-hoops.webp" alt="Chunky resin hoop earrings in tortoiseshell, bold modern close-up" width="1000" height="1500" loading="lazy" srcset="/images/hoop-earrings/12-chunky-resin-hoops-520.webp 520w, /images/hoop-earrings/12-chunky-resin-hoops.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/hoop-earrings/12-chunky-resin-hoops.webp" data-pin-description="Chunky Resin Hoops — color and shape, no metal needed." data-pin-url="https://coutureblush.com/articles/hoop-earrings/" />
   <figcaption>Chunky Resin Hoops — color and shape, no metal needed.</figcaption>
-  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhoop-earrings%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhoop-earrings%2F12-chunky-resin-hoops.webp&description=Chunky%20Resin%20Hoops%20%E2%80%94%20colour%20and%20shape%2C%20no%20metal%20needed.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Chunky Resin Hoops to Pinterest">Save</a>
+  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhoop-earrings%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhoop-earrings%2F12-chunky-resin-hoops.webp&description=Chunky%20Resin%20Hoops%20%E2%80%94%20color%20and%20shape%2C%20no%20metal%20needed.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Chunky Resin Hoops to Pinterest">Save</a>
 </figure>
 
 Chunky resin hoops are thick hoops made from colored resin — tortoiseshell, cream, black, or bright color — instead of metal. They are light for their size, which is why they work so large, and they add color to a plain outfit without any stones. They suit summer dresses, bold prints, and anyone who wants a statement earring that is not gold or silver. Resin scratches more easily than metal, so keep them in a separate pouch, away from keys and other jewelry.
@@ -193,7 +193,7 @@ Square geometric hoops are hoops with corners: a square or rectangular outline i
 <figure class="design-photo">
   <img src="/images/hoop-earrings/15-tassel-hoops.webp" alt="Tassel hoop earrings with silk tassels hanging from gold hoops, close-up" width="1000" height="1500" loading="lazy" srcset="/images/hoop-earrings/15-tassel-hoops-520.webp 520w, /images/hoop-earrings/15-tassel-hoops.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/hoop-earrings/15-tassel-hoops.webp" data-pin-description="Tassel Hoops — movement, color, and a little drama." data-pin-url="https://coutureblush.com/articles/hoop-earrings/" />
   <figcaption>Tassel Hoops — movement, color, and a little drama.</figcaption>
-  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhoop-earrings%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhoop-earrings%2F15-tassel-hoops.webp&description=Tassel%20Hoops%20%E2%80%94%20movement%2C%20colour%2C%20and%20a%20little%20drama.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Tassel Hoops to Pinterest">Save</a>
+  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhoop-earrings%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhoop-earrings%2F15-tassel-hoops.webp&description=Tassel%20Hoops%20%E2%80%94%20movement%2C%20color%2C%20and%20a%20little%20drama.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Tassel Hoops to Pinterest">Save</a>
 </figure>
 
 Tassel hoops are gold hoops with silk tassels hanging from the bottom, so the earring moves with every step. They add color and drama to a plain outfit, and they suit summer dresses, festivals, and holidays. The tassels come in every color — match them to the outfit or pick a contrast color for a bolder look. Keep tassels away from water and perfume, and store them hanging or flat, never crushed in a pouch, so the threads stay smooth.
@@ -301,7 +301,7 @@ Leather hoops are hoops made from leather — usually brown or black, in a mediu
 <figure class="design-photo">
   <img src="/images/hoop-earrings/25-beaded-hoops.webp" alt="Beaded hoop earrings with small colorful beads threaded on the hoop, close-up" width="1000" height="1500" loading="lazy" srcset="/images/hoop-earrings/25-beaded-hoops-520.webp 520w, /images/hoop-earrings/25-beaded-hoops.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/hoop-earrings/25-beaded-hoops.webp" data-pin-description="Beaded Hoops — color, threaded on a hoop." data-pin-url="https://coutureblush.com/articles/hoop-earrings/" />
   <figcaption>Beaded Hoops — color, threaded on a hoop.</figcaption>
-  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhoop-earrings%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhoop-earrings%2F25-beaded-hoops.webp&description=Beaded%20Hoops%20%E2%80%94%20colour%2C%20threaded%20on%20a%20hoop.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Beaded Hoops to Pinterest">Save</a>
+  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhoop-earrings%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhoop-earrings%2F25-beaded-hoops.webp&description=Beaded%20Hoops%20%E2%80%94%20color%2C%20threaded%20on%20a%20hoop.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Beaded Hoops to Pinterest">Save</a>
 </figure>
 
 Beaded hoops thread small beads onto the hoop — glass, wood, or stone beads in one color or many — so the earring has color and texture. They suit summer, holidays, and bohemian outfits, and they are an easy way to add color without a large earring. Match the bead color to the outfit, or pick a neutral bead that goes with everything. Beads can chip, so keep them in a separate pouch and handle them gently.
@@ -314,7 +314,7 @@ Beaded hoops thread small beads onto the hoop — glass, wood, or stone beads in
   <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhoop-earrings%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhoop-earrings%2F26-mens-hoop-earrings.webp&description=Men%27s%20Hoop%20Earrings%20%E2%80%94%20small%2C%20clean%2C%20and%20confident.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Men's Hoop Earrings to Pinterest">Save</a>
 </figure>
 
-Men's hoop earrings are small, clean hoops — usually 10 to 15 millimetres, in silver, black, or gold — worn in one ear or both. They suit short hair and clean lines, and they read as confident rather than flashy. The most popular men's styles are small silver hoops and tiny black hoops, which suit every outfit. Choose a hinged clasp for security, a smooth finish, and a size that sits close to the ear — large hoops on men are a statement, small hoops are the everyday choice.
+Men's hoop earrings are small, clean hoops — usually 10 to 15 millimeters, in silver, black, or gold — worn in one ear or both. They suit short hair and clean lines, and they read as confident rather than flashy. The most popular men's styles are small silver hoops and tiny black hoops, which suit every outfit. Choose a hinged clasp for security, a smooth finish, and a size that sits close to the ear — large hoops on men are a statement, small hoops are the everyday choice.
 
 ## How to Wear and Care for Hoop Earrings
 
@@ -334,11 +334,11 @@ If you liked these hoops, see our [24 Wedding Earrings That Complete the Look](/
 
 ### What are hoop earrings?
 
-Hoop earrings are earrings shaped as a circle — a thin ring of metal, or another material, that passes through the earlobe and closes with a clasp. They range from tiny huggies about 10 millimetres across, which hug the lobe, to large statement hoops of 50 millimetres or more. The shape is one of the oldest in jewelry, and it suits every face and almost every occasion.
+Hoop earrings are earrings shaped as a circle — a thin ring of metal, or another material, that passes through the earlobe and closes with a clasp. They range from tiny huggies about 10 millimeters across, which hug the lobe, to large statement hoops of 50 millimeters or more. The shape is one of the oldest in jewelry, and it suits every face and almost every occasion.
 
 ### How do I choose the right hoop size?
 
-Start medium — about 25 millimetres — because it suits most faces and most occasions, then go smaller or larger from there. Small hoops (10 to 20 millimetres) suit minimal looks and office wear, medium hoops (25 to 35) suit everyday wear, and large hoops (40 and above) suit evenings and occasions. A round face usually suits longer, slimmer hoops, and a long face usually suits rounder, wider hoops.
+Start medium — about 25 millimeters — because it suits most faces and most occasions, then go smaller or larger from there. Small hoops (10 to 20 millimeters) suit minimal looks and office wear, medium hoops (25 to 35) suit everyday wear, and large hoops (40 and above) suit evenings and occasions. A round face usually suits longer, slimmer hoops, and a long face usually suits rounder, wider hoops.
 
 ### How do I wear hoop earrings?
 
@@ -350,10 +350,10 @@ Yes, if you choose the right metal: implant-grade titanium, niobium, or solid 14
 
 ### What is the difference between hoops and huggies?
 
-Huggies are a type of hoop — the smallest kind. A huggie is a tiny hoop, about 10 to 12 millimetres across, that hugs the earlobe and sits close against the ear, with a hinged clasp. A regular hoop is larger and hangs away from the lobe. Huggies suit minimal looks and second piercings; larger hoops suit occasions and statement looks.
+Huggies are a type of hoop — the smallest kind. A huggie is a tiny hoop, about 10 to 12 millimeters across, that hugs the earlobe and sits close against the ear, with a hinged clasp. A regular hoop is larger and hangs away from the lobe. Huggies suit minimal looks and second piercings; larger hoops suit occasions and statement looks.
 
 ### Can men wear hoop earrings?
 
-Yes — men's hoop earrings are usually small, clean hoops, about 10 to 15 millimetres, in silver, black, or gold, worn in one ear or both. Small silver hoops are the most popular men's style, and they suit short hair and clean lines. Choose a hinged clasp, a smooth finish, and a size that sits close to the ear.
+Yes — men's hoop earrings are usually small, clean hoops, about 10 to 15 millimeters, in silver, black, or gold, worn in one ear or both. Small silver hoops are the most popular men's style, and they suit short hair and clean lines. Choose a hinged clasp, a smooth finish, and a size that sits close to the ear.
 
 Twenty-six hoops, one decision: the right pair is the one that suits your face, suits your day, and feels comfortable from morning to midnight. Pick the pair you keep reaching for in the mirror, and let it finish the look.

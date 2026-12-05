@@ -20,9 +20,9 @@ A note on the photos: the images in this gallery are AI-generated inspiration ph
 
 - [What Are Chrome Nails?](#what-are-chrome-nails)
 - [Classic Mirror Chrome](#classic-mirror-chrome)
-- [Glazed & Pearl Chrome](#glazed-pearl-chrome)
+- [Glazed & Pearl Chrome](#glazed--pearl-chrome)
 - [Colored Chrome](#colored-chrome)
-- [Chrome Art & Accents](#chrome-art-accents)
+- [Chrome Art & Accents](#chrome-art--accents)
 - [How to Choose the Right Chrome Nails](#how-to-choose-the-right-chrome-nails)
 - [Chrome Nail Care Tips](#chrome-nail-care-tips)
 - [Frequently Asked Questions](#frequently-asked-questions)
@@ -146,7 +146,7 @@ Vanilla glaze chrome is glazed donut nails with warmth: creamy ivory with a soft
 <figure class="design-photo">
  <img src="/images/chrome-nail-designs/11-iridescent-pearl-chrome.webp" alt="Iridescent pearl chrome nails shifting between pink, lilac and pale blue" width="1000" height="1500" loading="lazy" srcset="/images/chrome-nail-designs/11-iridescent-pearl-chrome-520.webp 520w, /images/chrome-nail-designs/11-iridescent-pearl-chrome.webp 1000w" sizes="(max-width: 560px) 100vw, 520px" data-pin-media="https://coutureblush.com/images/chrome-nail-designs/11-iridescent-pearl-chrome.webp" data-pin-description="Iridescent Pearl Chrome — opal-like color that shifts in the light." data-pin-url="https://coutureblush.com/articles/chrome-nail-designs/" />
  <figcaption>Iridescent Pearl Chrome — opal-like color that shifts in the light.</figcaption>
- <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fchrome-nail-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fchrome-nail-designs%2F11-iridescent-pearl-chrome.webp&description=Iridescent%20Pearl%20Chrome%20%E2%80%94%20opal-like%20colour%20that%20shifts%20in%20the%20light.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Iridescent Pearl Chrome to Pinterest">Save</a>
+ <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fchrome-nail-designs%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fchrome-nail-designs%2F11-iridescent-pearl-chrome.webp&description=Iridescent%20Pearl%20Chrome%20%E2%80%94%20opal-like%20color%20that%20shifts%20in%20the%20light.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Iridescent Pearl Chrome to Pinterest">Save</a>
 </figure>
 
 Iridescent pearl chrome is the most magical finish here: an opal-like surface that shifts between pink, lilac, and pale blue as the light changes. It suits medium coffin nails, where the flat surface shows the color shift best, and it is made for spring and festivals. A white base gives the brightest shift; pale pink warms it. In a salon, ask for an iridescent or unicorn chrome powder over white; at home, the same powder over white gives the full opal effect.

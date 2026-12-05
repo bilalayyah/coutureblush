@@ -68,7 +68,7 @@ Titanium and surgical steel are the workhorses of sensitive-ear jewelry: no nick
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhypoallergenic-earrings-sensitive-ears%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhypoallergenic-earrings-sensitive-ears%2F01-implant-grade-titanium-ball-studs.webp&description=Implant-Grade%20Titanium%20Ball%20Studs%20%E2%80%94%20the%20gentlest%20earring%20you%20can%20wear.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Implant-Grade Titanium Ball Studs to Pinterest">Save</a>
 </figure>
 
-Implant-grade titanium is the metal dermatologists point to first for sensitive ears: it contains no nickel, and the same grade is used for medical implants. A polished ball stud is the purest way to wear it — a smooth sphere on a titanium post, with no coating to wear off. Choose a 4 to 5 millimetre ball for everyday wear.
+Implant-grade titanium is the metal dermatologists point to first for sensitive ears: it contains no nickel, and the same grade is used for medical implants. A polished ball stud is the purest way to wear it — a smooth sphere on a titanium post, with no coating to wear off. Choose a 4 to 5 millimeter ball for everyday wear.
 
 ### 2. Titanium Flat-Back Studs
 
@@ -88,7 +88,7 @@ A flat-back stud replaces the usual butterfly back with a small smooth disc that
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhypoallergenic-earrings-sensitive-ears%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhypoallergenic-earrings-sensitive-ears%2F03-titanium-bezel-crystal-studs.webp&description=Titanium%20Bezel-Set%20Crystal%20Studs%20%E2%80%94%20one%20sparkle%2C%20set%20in%20safe%20metal.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Titanium Bezel-Set Crystal Studs to Pinterest">Save</a>
 </figure>
 
-A bezel-set crystal stud gives sensitive ears a little sparkle without a single risky metal: the crystal sits in a smooth rim of implant-grade titanium, and the post and back are titanium too. The bezel wraps the stone completely, so there are no prongs to snag. Choose a 4 millimetre crystal for work, or a 6 millimetre one for evening.
+A bezel-set crystal stud gives sensitive ears a little sparkle without a single risky metal: the crystal sits in a smooth rim of implant-grade titanium, and the post and back are titanium too. The bezel wraps the stone completely, so there are no prongs to snag. Choose a 4 millimeter crystal for work, or a 6 millimeter one for evening.
 
 ### 4. Surgical Steel Dome Studs
 
@@ -98,7 +98,7 @@ A bezel-set crystal stud gives sensitive ears a little sparkle without a single 
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhypoallergenic-earrings-sensitive-ears%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhypoallergenic-earrings-sensitive-ears%2F04-surgical-steel-dome-studs.webp&description=Surgical%20Steel%20Dome%20Studs%20%E2%80%94%20a%20soft%20curve%2C%20a%20calm%20ear.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Surgical Steel Dome Studs to Pinterest">Save</a>
 </figure>
 
-A dome stud is a smooth half-sphere of polished surgical steel that sits gently on the earlobe, reflecting light softly rather than flashing it. Surgical steel is the affordable hypoallergenic workhorse: the same grade used for surgical instruments, it resists tarnish and suits ears that react to cheap alloys. Choose a 6 millimetre dome, or a 4 millimetre one for everyday.
+A dome stud is a smooth half-sphere of polished surgical steel that sits gently on the earlobe, reflecting light softly rather than flashing it. Surgical steel is the affordable hypoallergenic workhorse: the same grade used for surgical instruments, it resists tarnish and suits ears that react to cheap alloys. Choose a 6 millimeter dome, or a 4 millimeter one for everyday.
 
 ### 5. Titanium Bar Studs
 
@@ -108,7 +108,7 @@ A dome stud is a smooth half-sphere of polished surgical steel that sits gently 
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhypoallergenic-earrings-sensitive-ears%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhypoallergenic-earrings-sensitive-ears%2F05-titanium-bar-studs.webp&description=Titanium%20Bar%20Studs%20%E2%80%94%20a%20clean%20line%2C%20nothing%20more.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Titanium Bar Studs to Pinterest">Save</a>
 </figure>
 
-The bar stud is the minimalist of the titanium group: a slim horizontal bar of polished implant-grade titanium, about 10 millimetres long, lying flat along the earlobe. It is modern, architectural, and deliberately plain — the shape is the whole design. Because it is a single piece of titanium with no stones and no coating, there is nothing to react with.
+The bar stud is the minimalist of the titanium group: a slim horizontal bar of polished implant-grade titanium, about 10 millimeters long, lying flat along the earlobe. It is modern, architectural, and deliberately plain — the shape is the whole design. Because it is a single piece of titanium with no stones and no coating, there is nothing to react with.
 
 ### 6. Surgical Steel Heart Studs
 
@@ -118,7 +118,7 @@ The bar stud is the minimalist of the titanium group: a slim horizontal bar of p
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhypoallergenic-earrings-sensitive-ears%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhypoallergenic-earrings-sensitive-ears%2F06-surgical-steel-heart-studs.webp&description=Surgical%20Steel%20Heart%20Studs%20%E2%80%94%20sweet%2C%20and%20safe%20for%20sensitive%20ears.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Surgical Steel Heart Studs to Pinterest">Save</a>
 </figure>
 
-A tiny polished heart in surgical steel is the sweetest stud in this list, and one of the kindest to sensitive ears. The heart is small — about 6 millimetres — smooth on every edge, and made from a single piece of steel, so there is no plating to flake. Heart studs suit romantic outfits and spring days. They are light enough to wear all day.
+A tiny polished heart in surgical steel is the sweetest stud in this list, and one of the kindest to sensitive ears. The heart is small — about 6 millimeters — smooth on every edge, and made from a single piece of steel, so there is no plating to flake. Heart studs suit romantic outfits and spring days. They are light enough to wear all day.
 
 ### 7. Titanium Star Studs
 
@@ -142,7 +142,7 @@ Gold is the warm, classic safe metal, and gold-filled is the affordable way in. 
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhypoallergenic-earrings-sensitive-ears%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhypoallergenic-earrings-sensitive-ears%2F08-14k-yellow-gold-petal-studs.webp&description=14k%20Yellow%20Gold%20Petal%20Studs%20%E2%80%94%20a%20flower%2C%20in%20solid%20gold.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save 14k Yellow Gold Petal Studs to Pinterest">Save</a>
 </figure>
 
-A five-petal flower in solid 14k yellow gold is the warmest stud in this list: the gold is soft, the petals are smooth, and the whole earring is one metal, with no plating and no nickel. Fourteen-karat gold is the threshold that matters for sensitive ears — below it, the alloy can carry enough nickel to irritate. Choose a petal size of about 8 millimetres.
+A five-petal flower in solid 14k yellow gold is the warmest stud in this list: the gold is soft, the petals are smooth, and the whole earring is one metal, with no plating and no nickel. Fourteen-karat gold is the threshold that matters for sensitive ears — below it, the alloy can carry enough nickel to irritate. Choose a petal size of about 8 millimeters.
 
 ### 9. 14k White Gold Milgrain Studs
 
@@ -162,7 +162,7 @@ Milgrain is a fine beaded edge, borrowed from vintage jewelry, that turns a plai
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhypoallergenic-earrings-sensitive-ears%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhypoallergenic-earrings-sensitive-ears%2F10-gold-filled-bead-studs.webp&description=Gold-Filled%20Bead%20Studs%20%E2%80%94%20solid%20gold%20on%20the%20outside%2C%20kind%20to%20ears.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Gold-Filled Bead Studs to Pinterest">Save</a>
 </figure>
 
-Gold-filled is not gold-plated: a thick layer of real gold is bonded to a jeweller's brass core, so the surface your ear touches is solid gold, many times thicker than a plating. That is why gold-filled bead studs suit sensitive ears that react to plated earrings but tolerate gold. A smooth bead — 4 to 6 millimetres — is the simplest shape to wear.
+Gold-filled is not gold-plated: a thick layer of real gold is bonded to a jeweler's brass core, so the surface your ear touches is solid gold, many times thicker than a plating. That is why gold-filled bead studs suit sensitive ears that react to plated earrings but tolerate gold. A smooth bead — 4 to 6 millimeters — is the simplest shape to wear.
 
 ### 11. 14k Rose Gold Crescent Moon Studs
 
@@ -182,7 +182,7 @@ A small crescent moon in solid 14k rose gold is the most romantic stud in the go
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhypoallergenic-earrings-sensitive-ears%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhypoallergenic-earrings-sensitive-ears%2F12-14k-gold-open-circle-studs.webp&description=14k%20Gold%20Open%20Circle%20Studs%20%E2%80%94%20a%20circle%2C%20drawn%20in%20gold.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save 14k Gold Open Circle Studs to Pinterest">Save</a>
 </figure>
 
-An open circle stud is a thin ring of solid 14k gold with nothing inside it — a single line, drawn on the ear. It is the most modern stud in the gold group: one piece of solid gold, with no stones, no glue, and no hidden alloy. Choose a 10 millimetre circle for a visible outline, or an 8 millimetre one for everyday.
+An open circle stud is a thin ring of solid 14k gold with nothing inside it — a single line, drawn on the ear. It is the most modern stud in the gold group: one piece of solid gold, with no stones, no glue, and no hidden alloy. Choose a 10 millimeter circle for a visible outline, or an 8 millimeter one for everyday.
 
 ### 13. 14k Gold Sunburst Studs
 
@@ -192,7 +192,7 @@ An open circle stud is a thin ring of solid 14k gold with nothing inside it — 
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhypoallergenic-earrings-sensitive-ears%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhypoallergenic-earrings-sensitive-ears%2F13-14k-gold-sunburst-studs.webp&description=14k%20Gold%20Sunburst%20Studs%20%E2%80%94%20a%20little%20sun%2C%20on%20the%20ear.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save 14k Gold Sunburst Studs to Pinterest">Save</a>
 </figure>
 
-A sunburst stud is a small disc of solid 14k gold with fine rays radiating outwards, like a tiny sun. It is the most cheerful stud in the gold group, and a safe one for sensitive ears: the whole earring is a single casting of solid gold. Sunburst studs suit summer days and warm outfits. Choose a sunburst of about 10 millimetres across.
+A sunburst stud is a small disc of solid 14k gold with fine rays radiating outwards, like a tiny sun. It is the most cheerful stud in the gold group, and a safe one for sensitive ears: the whole earring is a single casting of solid gold. Sunburst studs suit summer days and warm outfits. Choose a sunburst of about 10 millimeters across.
 
 ### 14. 14k White Gold Pavé Studs
 
@@ -202,7 +202,7 @@ A sunburst stud is a small disc of solid 14k gold with fine rays radiating outwa
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhypoallergenic-earrings-sensitive-ears%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhypoallergenic-earrings-sensitive-ears%2F14-14k-white-gold-pave-studs.webp&description=14k%20White%20Gold%20Pav%C3%A9%20Studs%20%E2%80%94%20a%20disc%20of%20sparkle%2C%20in%20solid%20gold.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save 14k White Gold Pavé Studs to Pinterest">Save</a>
 </figure>
 
-A pavé stud covers a small round disc with a field of tiny sparkling stones, set so closely that the metal almost disappears. In solid 14k white gold it is the most glamorous hypoallergenic stud here: the stones give the sparkle, and the solid gold setting and post keep the ear calm. Pavé studs suit evenings and formal days. Choose a 7 millimetre disc.
+A pavé stud covers a small round disc with a field of tiny sparkling stones, set so closely that the metal almost disappears. In solid 14k white gold it is the most glamorous hypoallergenic stud here: the stones give the sparkle, and the solid gold setting and post keep the ear calm. Pavé studs suit evenings and formal days. Choose a 7 millimeter disc.
 
 ## Sterling Silver and Nickel-Free
 
@@ -216,7 +216,7 @@ Sterling silver and nickel-free metals bring cool tones and geometric shapes to 
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhypoallergenic-earrings-sensitive-ears%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhypoallergenic-earrings-sensitive-ears%2F15-sterling-silver-cube-studs.webp&description=Sterling%20Silver%20Cube%20Studs%20%E2%80%94%20geometry%2C%20in%20polished%20silver.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Sterling Silver Cube Studs to Pinterest">Save</a>
 </figure>
 
-A small polished cube in sterling silver is the most architectural stud in this list: sharp edges, flat faces, and a clean geometric shape that suits modern outfits and minimal jewelry. Sterling silver is 92.5 percent pure silver, and a nickel-free pair is a safe choice for ears that tolerate silver but react to cheap alloys. Keep the cube at 5 millimetres.
+A small polished cube in sterling silver is the most architectural stud in this list: sharp edges, flat faces, and a clean geometric shape that suits modern outfits and minimal jewelry. Sterling silver is 92.5 percent pure silver, and a nickel-free pair is a safe choice for ears that tolerate silver but react to cheap alloys. Keep the cube at 5 millimeters.
 
 ### 16. Sterling Silver Triangle Studs
 
@@ -226,7 +226,7 @@ A small polished cube in sterling silver is the most architectural stud in this 
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhypoallergenic-earrings-sensitive-ears%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhypoallergenic-earrings-sensitive-ears%2F16-sterling-silver-triangle-studs.webp&description=Sterling%20Silver%20Triangle%20Studs%20%E2%80%94%20a%20sharp%20little%20shape.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Sterling Silver Triangle Studs to Pinterest">Save</a>
 </figure>
 
-A small triangle in polished sterling silver is the boldest minimal stud here: three clean edges, one clear shape, and nothing else. Nickel-free sterling silver keeps it safe for sensitive ears, and the triangle's flat faces catch the light from every angle. Triangle studs suit modern outfits and anyone who wants their earrings to make a quiet statement. Choose a 7 millimetre triangle.
+A small triangle in polished sterling silver is the boldest minimal stud here: three clean edges, one clear shape, and nothing else. Nickel-free sterling silver keeps it safe for sensitive ears, and the triangle's flat faces catch the light from every angle. Triangle studs suit modern outfits and anyone who wants their earrings to make a quiet statement. Choose a 7 millimeter triangle.
 
 ### 17. Nickel-Free Oval Studs
 
@@ -266,7 +266,7 @@ A shield stud is a small emblem shape — a rounded top, a pointed base — in p
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhypoallergenic-earrings-sensitive-ears%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhypoallergenic-earrings-sensitive-ears%2F20-sterling-silver-leaf-studs.webp&description=Sterling%20Silver%20Leaf%20Studs%20%E2%80%94%20a%20leaf%2C%20in%20polished%20silver.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Sterling Silver Leaf Studs to Pinterest">Save</a>
 </figure>
 
-A small leaf in polished sterling silver is the most natural stud in this list: organic, light, and quietly detailed. Nickel-free sterling silver keeps it safe for sensitive ears, and the leaf is a single casting. Leaf studs suit autumn outfits. They look best with hair worn up, where the leaf is fully visible. Choose a leaf of about 10 millimetres long.
+A small leaf in polished sterling silver is the most natural stud in this list: organic, light, and quietly detailed. Nickel-free sterling silver keeps it safe for sensitive ears, and the leaf is a single casting. Leaf studs suit autumn outfits. They look best with hair worn up, where the leaf is fully visible. Choose a leaf of about 10 millimeters long.
 
 ### 21. Nickel-Free Marquise Studs
 
@@ -276,7 +276,7 @@ A small leaf in polished sterling silver is the most natural stud in this list: 
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhypoallergenic-earrings-sensitive-ears%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhypoallergenic-earrings-sensitive-ears%2F21-nickel-free-marquise-studs.webp&description=Nickel-Free%20Marquise%20Studs%20%E2%80%94%20long%2C%20elegant%2C%20and%20easy%20on%20ears.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Nickel-Free Marquise Studs to Pinterest">Save</a>
 </figure>
 
-A marquise stone is an elongated oval with pointed ends, and in a nickel-free setting it makes the most elegant stud in the silver group: the long shape flatters the earlobe and draws the eye, while the smooth bezel setting keeps the stone secure. Marquise studs suit evening wear and long faces. Choose a marquise of about 8 by 4 millimetres.
+A marquise stone is an elongated oval with pointed ends, and in a nickel-free setting it makes the most elegant stud in the silver group: the long shape flatters the earlobe and draws the eye, while the smooth bezel setting keeps the stone secure. Marquise studs suit evening wear and long faces. Choose a marquise of about 8 by 4 millimeters.
 
 ## Pearl and Gemstone Hypoallergenic
 
@@ -300,7 +300,7 @@ A pearl jacket stud turns the usual pearl stud around: a small crystal sits on t
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhypoallergenic-earrings-sensitive-ears%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhypoallergenic-earrings-sensitive-ears%2F23-moonstone-studs-titanium-posts.webp&description=Moonstone%20Studs%20on%20Titanium%20Posts%20%E2%80%94%20a%20stone%20that%20glows%2C%20on%20a%20safe%20post.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Moonstone Studs on Titanium Posts to Pinterest">Save</a>
 </figure>
 
-Moonstone is a milky white-blue stone with a soft glow, and on a titanium post it is a beautiful stud for sensitive ears. The stone is set in a smooth titanium bezel, and the post and back are titanium too, so the whole earring is one safe metal. Moonstone studs suit evening wear. They look best in low light. Choose a 7 millimetre cabochon.
+Moonstone is a milky white-blue stone with a soft glow, and on a titanium post it is a beautiful stud for sensitive ears. The stone is set in a smooth titanium bezel, and the post and back are titanium too, so the whole earring is one safe metal. Moonstone studs suit evening wear. They look best in low light. Choose a 7 millimeter cabochon.
 
 ### 24. Rose Quartz Studs on Gold-Filled Posts
 
@@ -310,7 +310,7 @@ Moonstone is a milky white-blue stone with a soft glow, and on a titanium post i
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhypoallergenic-earrings-sensitive-ears%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhypoallergenic-earrings-sensitive-ears%2F24-rose-quartz-studs-gold-filled-posts.webp&description=Rose%20Quartz%20Studs%20on%20Gold-Filled%20Posts%20%E2%80%94%20soft%20pink%2C%20on%20solid%20gold.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Rose Quartz Studs on Gold-Filled Posts to Pinterest">Save</a>
 </figure>
 
-Rose quartz is a soft pink stone with a gentle glow, and on a gold-filled post it makes the warmest gemstone stud in this list. The stone sits in a gold-filled setting, and the post that touches the ear is gold-filled too, so the surface against the skin is real gold. Rose quartz studs suit spring outfits. Choose a 7 millimetre cabochon.
+Rose quartz is a soft pink stone with a gentle glow, and on a gold-filled post it makes the warmest gemstone stud in this list. The stone sits in a gold-filled setting, and the post that touches the ear is gold-filled too, so the surface against the skin is real gold. Rose quartz studs suit spring outfits. Choose a 7 millimeter cabochon.
 
 ### 25. Amethyst Studs on Surgical Steel Posts
 
@@ -320,7 +320,7 @@ Rose quartz is a soft pink stone with a gentle glow, and on a gold-filled post i
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhypoallergenic-earrings-sensitive-ears%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhypoallergenic-earrings-sensitive-ears%2F25-amethyst-studs-surgical-steel-posts.webp&description=Amethyst%20Studs%20on%20Surgical%20Steel%20Posts%20%E2%80%94%20deep%20purple%2C%20on%20safe%20steel.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Amethyst Studs on Surgical Steel Posts to Pinterest">Save</a>
 </figure>
 
-Amethyst is a deep purple stone with a cool, regal color, and on a surgical steel post it is the boldest gemstone stud in this list. The faceted stone sits in a smooth steel setting, and the post and back are the same surgical steel, so the whole earring is one hypoallergenic metal. Amethyst studs suit evening wear. Choose a 6 millimetre stone.
+Amethyst is a deep purple stone with a cool, regal color, and on a surgical steel post it is the boldest gemstone stud in this list. The faceted stone sits in a smooth steel setting, and the post and back are the same surgical steel, so the whole earring is one hypoallergenic metal. Amethyst studs suit evening wear. Choose a 6 millimeter stone.
 
 ### 26. Aquamarine Studs on Titanium Posts
 
@@ -330,7 +330,7 @@ Amethyst is a deep purple stone with a cool, regal color, and on a surgical stee
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhypoallergenic-earrings-sensitive-ears%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhypoallergenic-earrings-sensitive-ears%2F26-aquamarine-studs-titanium-posts.webp&description=Aquamarine%20Studs%20on%20Titanium%20Posts%20%E2%80%94%20pale%20blue%2C%20fresh%20as%20sea%20water.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Aquamarine Studs on Titanium Posts to Pinterest">Save</a>
 </figure>
 
-Aquamarine is a pale blue stone the color of shallow sea water, and on a titanium post it makes the freshest gemstone stud in this list. The faceted stone sits in a smooth titanium bezel, and the post and back are titanium, so the whole earring is one safe metal. Aquamarine studs suit summer days. Choose a 6 millimetre stone.
+Aquamarine is a pale blue stone the color of shallow sea water, and on a titanium post it makes the freshest gemstone stud in this list. The faceted stone sits in a smooth titanium bezel, and the post and back are titanium, so the whole earring is one safe metal. Aquamarine studs suit summer days. Choose a 6 millimeter stone.
 
 ### 27. Turquoise Studs on Sterling Silver Posts
 
@@ -340,7 +340,7 @@ Aquamarine is a pale blue stone the color of shallow sea water, and on a titaniu
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhypoallergenic-earrings-sensitive-ears%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhypoallergenic-earrings-sensitive-ears%2F27-turquoise-studs-sterling-silver-posts.webp&description=Turquoise%20Studs%20on%20Sterling%20Silver%20Posts%20%E2%80%94%20bright%20blue-green%2C%20full%20of%20personality.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Turquoise Studs on Sterling Silver Posts to Pinterest">Save</a>
 </figure>
 
-Turquoise is a bright blue-green stone with a warm, earthy character, and on a sterling silver post it makes the most colorful stud in this list. The cabochon stone sits in a smooth silver bezel, and the post and back are nickel-free sterling silver, so the metal that touches the ear is safe. Turquoise studs suit summer outfits. Choose a 7 millimetre stone.
+Turquoise is a bright blue-green stone with a warm, earthy character, and on a sterling silver post it makes the most colorful stud in this list. The cabochon stone sits in a smooth silver bezel, and the post and back are nickel-free sterling silver, so the metal that touches the ear is safe. Turquoise studs suit summer outfits. Choose a 7 millimeter stone.
 
 ### 28. Pearl and Crystal Duo Studs on Gold Posts
 
@@ -350,7 +350,7 @@ Turquoise is a bright blue-green stone with a warm, earthy character, and on a s
  <a class="pin-save" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fcoutureblush.com%2Farticles%2Fhypoallergenic-earrings-sensitive-ears%2F&media=https%3A%2F%2Fcoutureblush.com%2Fimages%2Fhypoallergenic-earrings-sensitive-ears%2F28-pearl-crystal-duo-studs-gold-posts.webp&description=Pearl%20and%20Crystal%20Duo%20Studs%20on%20Gold%20Posts%20%E2%80%94%20two%20small%20beauties%2C%20one%20safe%20post.%20%E2%80%94%20CoutureBlush" target="_blank" rel="noopener" aria-label="Save Pearl and Crystal Duo Studs on Gold Posts to Pinterest">Save</a>
 </figure>
 
-The pearl and crystal duo stud pairs a tiny pearl with a tiny crystal, side by side on a single gold post, so one earring holds two small beauties. The pairing is the design: the pearl's soft glow beside the crystal's sharp sparkle. The post and setting are solid 14k gold, so the part that touches the ear is gold through and through. Keep each stone at 4 millimetres.
+The pearl and crystal duo stud pairs a tiny pearl with a tiny crystal, side by side on a single gold post, so one earring holds two small beauties. The pairing is the design: the pearl's soft glow beside the crystal's sharp sparkle. The post and setting are solid 14k gold, so the part that touches the ear is gold through and through. Keep each stone at 4 millimeters.
 
 ## How to Care for Hypoallergenic Earrings
 
