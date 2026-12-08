@@ -1,0 +1,92 @@
+CoutureBlush article validation
+Config: /home/hatch/workspace/coutureblush/site/scripts/validation-config.json
+Articles checked: 38
+
+60s-hairstyles-for-women.md: PASS (0 critical, 0 warnings)
+
+70s-hairstyles.md: PASS (0 critical, 0 warnings)
+
+80s-hairstyles-for-women.md: PASS (0 critical, 0 warnings)
+
+almond-nail-designs.md: PASS (0 critical, 0 warnings)
+
+amethyst-stud-earrings.md: PASS (0 critical, 0 warnings)
+
+arabic-mehndi-designs.md: PASS with warnings (0 critical, 1 warnings)
+  [WARNING ] duplicate-content: FAQ question duplicates article 'mehndi-designs-of-full-hand': 'What is Arabic mehndi design?' [src/content/articles/arabic-mehndi-designs.md]
+
+braided-hairstyles.md: PASS (0 critical, 0 warnings)
+
+bridal-mehndi-designs.md: PASS (0 critical, 0 warnings)
+
+chrome-nail-designs.md: PASS (0 critical, 0 warnings)
+
+classy-nail-designs.md: PASS with warnings (0 critical, 1 warnings)
+  [WARNING ] keyword-relevance: primary keyword 'classy nails' appears in neither title nor description [src/content/articles/classy-nail-designs.md]
+
+clip-on-earrings-for-women.md: PASS with warnings (0 critical, 1 warnings)
+  [WARNING ] keyword-relevance: primary keyword 'clip on earrings for women' appears in neither title nor description [src/content/articles/clip-on-earrings-for-women.md]
+
+finger-henna-designs.md: PASS (0 critical, 0 warnings)
+
+floral-henna-designs.md: PASS (0 critical, 0 warnings)
+
+floral-nail-art-designs.md: PASS (0 critical, 0 warnings)
+
+french-tip-nails.md: PASS (0 critical, 0 warnings)
+
+hairstyles-for-women-long-hair.md: PASS with warnings (0 critical, 1 warnings)
+  [WARNING ] keyword-relevance: primary keyword 'long hair hairstyles' appears in neither title nor description [src/content/articles/hairstyles-for-women-long-hair.md]
+
+half-up-half-down-hairstyles.md: PASS (0 critical, 0 warnings)
+
+henna-designs-for-beginners.md: PASS with warnings (0 critical, 2 warnings)
+  [WARNING ] duplicate-content: FAQ question duplicates article 'mehndi-designs-back-hand': 'How do I make my henna darker?' [src/content/articles/henna-designs-for-beginners.md]
+  [WARNING ] duplicate-content: FAQ question duplicates article 'simple-mehndi-designs': 'How long does henna last on hands?' [src/content/articles/henna-designs-for-beginners.md]
+
+henna-designs-for-feet.md: PASS (0 critical, 0 warnings)
+
+hoop-earrings.md: PASS (0 critical, 0 warnings)
+
+hypoallergenic-earrings-sensitive-ears.md: PASS (0 critical, 0 warnings)
+
+mandala-mehndi-designs.md: PASS (0 critical, 0 warnings)
+
+mehndi-designs-back-hand.md: PASS with warnings (0 critical, 1 warnings)
+  [WARNING ] duplicate-content: FAQ question duplicates article 'henna-designs-for-beginners': 'How do I make my henna darker?' [src/content/articles/mehndi-designs-back-hand.md]
+
+mehndi-designs-of-full-hand.md: PASS with warnings (0 critical, 1 warnings)
+  [WARNING ] duplicate-content: FAQ question duplicates article 'arabic-mehndi-designs': 'What is Arabic mehndi design?' [src/content/articles/mehndi-designs-of-full-hand.md]
+
+messy-bun-hairstyles.md: PASS (0 critical, 0 warnings)
+
+nude-nail-designs.md: PASS (0 critical, 0 warnings)
+
+pearl-stud-earrings.md: PASS (0 critical, 0 warnings)
+
+rose-gold-earrings.md: PASS (0 critical, 0 warnings)
+
+short-coffin-nail-designs.md: PASS (0 critical, 0 warnings)
+
+short-hairstyles-for-fine-hair.md: PASS (0 critical, 0 warnings)
+
+short-hairstyles-women-over-50.md: PASS (0 critical, 0 warnings)
+
+short-square-nail-designs.md: PASS (0 critical, 0 warnings)
+
+simple-mehndi-designs.md: PASS with warnings (0 critical, 1 warnings)
+  [WARNING ] duplicate-content: FAQ question duplicates article 'henna-designs-for-beginners': 'How long does henna last on hands?' [src/content/articles/simple-mehndi-designs.md]
+
+sterling-silver-earrings.md: PASS (0 critical, 0 warnings)
+
+toe-nail-art-designs.md: PASS with warnings (0 critical, 1 warnings)
+  [WARNING ] keyword-relevance: primary keyword 'nail art for toe nails' appears in neither title nor description [src/content/articles/toe-nail-art-designs.md]
+
+wedding-earrings.md: PASS (0 critical, 0 warnings)
+
+wedding-hairstyles-for-short-hair.md: PASS (0 critical, 0 warnings)
+
+wedding-nail-designs.md: PASS (0 critical, 0 warnings)
+
+TOTAL: 0 critical, 10 warnings across 38 article(s)
+RESULT: OK to publish
